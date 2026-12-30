@@ -1,0 +1,10 @@
+epoch_no = 677
+protocol_major = 11
+protocol_minor = 0
+min_fee_a = 44
+min_fee_b = 155381
+max_block_size = 90112
+max_tx_size = 16384
+optimal_pool_count = 500
+proposed_epoch=637 ratified_epoch=643 enacted_epoch=644 dropped_epoch=None expired_epoch=None {"tag": "HardForkInitiation", "contents": [{"txId": "0b19476e40bbbb5e1e8ce153523762e2b6859e7ecacbaf06eae0ee6a447e79b9", "govActionIx": 0}, {"major": 11, "minor"
+proposed_epoch=529 ratified_epoch=536 enacted_epoch=537 dropped_epoch=None expired_epoch=None {"tag": "HardForkInitiation", "contents": [null, {"major": 10, "minor": 0}]}

@@ -1,0 +1,29 @@
+Thời điểm đầu chuỗi (UTC): 30/12/2026 22:44:40
+Đầu chuỗi: {'epoch_no': 677, 'epoch_slot': 3589, 'abs_slot': 207104389, 'block_height': 14397955}
+
+Mốc đổi phiên bản giao thức: epoch, bắt đầu (UTC), phiên bản
+ 208  29/07/2020 21:44:51  2.0
+ 236  16/12/2020 21:44:51  3.0
+ 251  01/03/2021 21:44:51  4.0
+ 290  12/09/2021 21:44:51  5.0
+ 298  22/10/2021 21:44:51  6.0
+ 365  22/09/2022 21:44:51  7.0
+ 394  14/02/2023 21:44:51  8.0
+ 507  01/09/2024 21:44:51  9.0
+ 537  29/01/2025 21:44:51  10.0
+ 644  18/07/2026 21:44:51  11.0
+
+Cung ADA ở epoch 677
+  supply        39,086,186,671.781598
+  reserves       5,913,813,328.218402
+  treasury       1,458,765,116.230623
+  circulation   36,873,708,345.374049
+  reward           748,304,413.135453
+  supply + reserves = 45000000000000000 lovelace
+
+1000 khối 14396960..14397959
+  khoảng cách slot: trung bình 20.88, lớn nhất 184, nhỏ nhất 1
+  theo mô hình f = 0,05: kỳ vọng 20, sai số chuẩn của trung bình 0.617, lệch 1.43 lần sai số chuẩn
+  giao dịch mỗi khối: trung bình 7.98
+  kích thước khối: trung bình 9204 byte, lớn nhất 88953
+  số pool khác nhau: 438

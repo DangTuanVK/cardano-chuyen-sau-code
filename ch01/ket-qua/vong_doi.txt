@@ -1,0 +1,19 @@
+Trước khi gửi: {'era': 'Conway', 'epoch': 0, 'slot': 34, 'block': 2}
+Đầu vào: 649148f90f38a3f37bf4a3a9f3cef202208562f1feb04a78dac130ccbd8c762e#0 15000003000000 lovelace
+Mã giao dịch: a133f4ae18dd3a179048d857dea47aa4cdd9665c5d55607261c9a92c8f0790bf
+Kích thước: 236 byte; phí: 336 Lovelace
+Tham số phí của mạng: a = 1 , b = 0
+Phí nếu lệnh build giả định 1 chữ ký: 336 Lovelace
+Phí nếu lệnh build giả định 2 chữ ký: 437 Lovelace
+Gửi: {"txhash":"a133f4ae18dd3a179048d857dea47aa4cdd9665c5d55607261c9a92c8f0790bf"}
+Đầu ra mới: a133f4ae18dd…#0 {'lovelace': 5000000}
+Đầu ra mới: a133f4ae18dd…#1 {'lovelace': 14999997999664}
+Sau khi vào khối: {'era': 'Conway', 'epoch': 0, 'slot': 38, 'block': 3}
+
+Nhật ký của nút (từ lúc nhận giao dịch):
+22:49:05.702 Mempool.AddedTx {}
+22:49:05.800 Forge.Loop.NodeIsLeader {"slot": 38}
+22:49:05.801 Forge.Loop.ForgedBlock {"block": "5640ebaa5cd57a6fadd4fa19381ddcc4a8b85050df75dc7dae0567fef47759ef", "blockNo": 3, "slot": 38}
+22:49:05.802 ChainDB.AddBlockEvent.AddedToCurrentChain {"newtip": "5640ebaa5cd57a6fadd4fa19381ddcc4a8b85050df75dc7dae0567fef47759ef@38"}
+22:49:05.802 Forge.Loop.AdoptedBlock {"slot": 38}
+22:49:05.802 Mempool.RemoveTxs {}

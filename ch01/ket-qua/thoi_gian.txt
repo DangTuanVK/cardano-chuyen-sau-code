@@ -1,0 +1,17 @@
+slot          0: epoch   0, slot trong epoch      0, 23/09/2017 21:44:51 UTC
+slot    4492800: epoch 208, slot trong epoch      0, 29/07/2020 21:44:51 UTC
+slot   39916975: epoch 290, slot trong epoch    175, 12/09/2021 21:47:46 UTC
+slot  192845302: epoch 644, slot trong epoch    502, 18/07/2026 21:53:13 UTC
+slot  207104389: epoch 677, slot trong epoch   3589, 30/12/2026 22:44:40 UTC
+slot đầu tiên của epoch 290: 39916800
+slot đầu tiên của epoch 644: 192844800
+xác suất 20 slot liền không có khối: 0.358486
+xác suất 60 slot liền không có khối: 0.046070
+xác suất 120 slot liền không có khối: 0.002122
+xác suất 184 slot liền không có khối: 0.000080
+số khối kỳ vọng mỗi epoch: 21600; 3k/f = 129600 slot = 36 giờ; k/f = 12 giờ
+phi(0.001) = 0.00005129; số slot kỳ vọng mỗi epoch 22.16
+phi(0.01) = 0.00051280; số slot kỳ vọng mỗi epoch 221.53
+phi(0.5) = 0.02532057; số slot kỳ vọng mỗi epoch 10938.48
+phi(1) = 0.05000000; số slot kỳ vọng mỗi epoch 21600.00
+1-(1-phi(0.5))^2 = 0.050000
