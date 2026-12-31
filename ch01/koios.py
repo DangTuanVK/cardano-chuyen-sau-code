@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Đọc mạng chính qua Koios: các mốc đổi phiên bản giao thức, cung ADA, 100 khối gần nhất.
+"""Đọc mạng chính qua Koios: các mốc đổi phiên bản giao thức, cung ADA, 1000 khối gần nhất.
 Chạy: python3 koios.py (nếu lỗi chứng chỉ TLS, đặt SSL_CERT_FILE trỏ tới kho chứng chỉ của hệ thống)  -> ket-qua/koios.txt (số liệu đổi theo thời điểm chạy)"""
 import json, os, urllib.request, datetime as dt
 U = 'https://api.koios.rest/api/v1/'

@@ -1,0 +1,36 @@
+[1] Giá thực thi ở hạn mức (mạng chính, epoch 677)
+    một giao dịch: mem 16500000, cpu 10000000000: 1673050 lovelace; thế chấp tương ứng ít nhất 2509575
+    một khối: mem 72000000, cpu 20000000000: 5596400 lovelace; thế chấp tương ứng ít nhất 8394600
+    số giao dịch dùng hết hạn mức mà một khối chứa được: 2
+
+[2] Thế chấp cho phí 287613
+    150 * 287613 = 43141950; mức nhỏ nhất 431420: 100 * 431420 = 43142000; với 431419: 43141900, đạt: False
+    đầu vào thế chấp 5000000, đầu ra hoàn 4568580; mất khi hỏng 431420, trả khi đạt 287613, chênh 143807
+
+[3] Phần language views với mô hình chi phí rút gọn [100, 1]
+    V1: a14100459f186401ff
+    V2: a10182186401
+    V3: a10282186401
+    V1 và V3: a202821864014100459f186401ff
+    mạng chính, V1: 900 byte, bắt đầu bằng a1410059037e9f1a
+    mạng chính, V2: 897 byte, bắt đầu bằng a10199014c1a0001
+    mạng chính, V3: 963 byte, bắt đầu bằng a10299015e1a0001
+    redeemer 42 với đơn vị [200000, 100000000] : a182000082182a821a00030d401a05f5e100
+    mã toàn vẹn với mô hình V3 rút gọn: 8d8ff73bf7ac3d30ffd9cbd61847f11606a2d878ec741276d9870b4322e005ea
+
+[4] Kỳ vọng khi kẻ tấn công gửi giao dịch hỏng dùng hết hạn mức
+    trung bình 4320 khối mỗi ngày, mỗi khối 2 giao dịch: 21683 ADA mỗi ngày, chưa kể phí theo kích thước
+
+[5] Kịch bản tham chiếu hay kịch bản trong nhân chứng (44 lovelace mỗi byte giao dịch, 15 mỗi byte kịch bản tham chiếu)
+    trường 18 với một đầu vào: 41 byte; kịch bản 166 byte trong nhân chứng: 173 byte, 3025 byte: 3033 byte
+    s = 51: phí giảm -17
+    s = 52: phí giảm 12
+    s = 166: phí giảm 3318
+    s = 3025: phí giảm 86273
+    s = 16000: phí giảm 462548
+    s nhỏ nhất có lợi: 52
+    đầu ra giữ kịch bản 3025 byte: 3075 byte, khóa ít nhất 13942850 lovelace; phí đưa lên chuỗi 135300, bù lại sau 2 lần dùng
+
+[6] Chân trời và thời gian trên mạng chính
+    vùng an toàn 129600 slot; đỉnh 207125112, chân trời 207532800, cách 407688 slot; slot đỉnh ứng với 1798691403 giây
+    khoảng cách từ đỉnh tới chân trời trong một epoch: 129601 đến 561600 slot, tức 36.0 đến 156.0 giờ

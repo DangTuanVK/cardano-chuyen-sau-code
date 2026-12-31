@@ -1,0 +1,6 @@
+== maxTxSize = 16384
+giao dịch dài 236 byte, phí 1000 lovelace
+nút nhận, giao dịch vào khối
+== maxTxSize = 220
+giao dịch dài 236 byte, phí 1000 lovelace
+nút từ chối: Command failed: transaction submit Error: Error while submitting tx: ShelleyTxValidationError ShelleyBasedEraConway (ConwayApplyTxError (ConwayUtxowFailure (UtxoFailure (MaxTxSizeUTxO Mismatch (RelLTEQ) {supplied: 235, expected: 220})) :| [])) CallStack (from HasCallStack): fromExceptTCli, called at src/Cardano/CLI/EraBased/Transaction/Run.hs:110:36 in cardano-cli-11.7.0.0-F7vHA5ed7B0GVVEjjIZLDa:C

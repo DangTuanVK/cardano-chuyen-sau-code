@@ -1,0 +1,16 @@
+1. Phí kịch bản tham chiếu theo bậc, giá 15 lovelace/byte
+  bậc 1: từ byte      0, giá   15.0000; phí tới hết bậc   384000
+  bậc 2: từ byte  25600, giá   18.0000; phí tới hết bậc   844800
+  bậc 3: từ byte  51200, giá   21.6000; phí tới hết bậc  1397760
+  bậc 4: từ byte  76800, giá   25.9200; phí tới hết bậc  2061312
+  bậc 5: từ byte 102400, giá   31.1040; phí tới hết bậc  2857574
+  bậc 6: từ byte 128000, giá   37.3248; phí tới hết bậc  3813089
+  bậc 7: từ byte 153600, giá   44.7898; phí tới hết bậc  4959707
+  bậc 8: từ byte 179200, giá   53.7477; phí tới hết bậc  6335648
+  một phần:  {1000: 15000, 25599: 383985, 25600: 384000, 30000: 463200, 60000: 1034880, 204800: 6335648}
+2. Phí tính tay: 234 byte -> 165677 ; 700 byte, (mem 500000, bước 200000000), kịch bản tham chiếu 30000 byte -> 186181 + 43270 + 463200 = 692651
+3. Mạng chính, khối 14398064 14398093 : 246 giao dịch, 701 đầu vào và đầu vào tham chiếu, tra được 701 ; có kịch bản: 27
+  không redeemer: 181 giao dịch; phí thiếu so với công thức: 0; đúng bằng: 12; thừa dưới 1000: 85; thừa từ 1000: 84; thừa lớn nhất: 704968
+     tổng phí 35848795, tổng tối thiểu 32838957, kích thước trung vị 587 byte, kịch bản tham chiếu lớn nhất 0 byte
+  có redeemer: 65 giao dịch; phí thiếu so với công thức: 0; đúng bằng: 0; thừa dưới 1000: 47; thừa từ 1000: 18; thừa lớn nhất: 26505
+     tổng phí 26866559, tổng tối thiểu 26593431, kích thước trung vị 1147 byte, kịch bản tham chiếu lớn nhất 30222 byte

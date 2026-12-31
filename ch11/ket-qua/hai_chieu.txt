@@ -1,0 +1,17 @@
+[1] Kết nối do nút mở tới máy 0; máy 0 khởi xướng ChainSync trên cùng ổ cắm (bit chiều 0)
+   FindIntersect -> IntersectFound đỉnh: khối 13
+   RequestNext x 4 -> RollBackward, RollForward 0, RollForward 1, RollForward 2
+   cổng nguồn của nút trên kết nối này: cổng máy chủ của nút
+[2] PeerSharing trên một kết nối mới, bật cờ chia sẻ
+   ShareRequest 10 -> máy 5 0 4 2 3 1
+   ShareRequest  3 -> máy 5 4 3
+   ShareRequest 10 -> máy 5 4 3 1 2 0
+   ShareRequest  1 -> máy 5
+   kết nối khác, 10 -> máy 5 4 3 1 2 0
+[3] Kết thúc có trật tự: gửi Done cho mọi giao thức đã chạy, sau đó im lặng
+   một chiều (chỉ khởi xướng)   nút đóng sau 5.00 s
+   hai chiều                    nút đóng sau 5.00 s
+[4] Trạng thái của ba kết nối ở bộ quản lý kết nối (giây kể từ lúc bắt đầu mạng)
+   máy 0 (nút mở): UnknownConnectionSt -> ReservedOutboundSt (0.01) -> UnnegotiatedSt Outbound (0.01) -> OutboundDupSt Ticking (0.01) -> DuplexSt (2.52)
+   một chiều (chỉ khởi xướng): UnknownConnectionSt -> UnnegotiatedSt Inbound (2.53) -> InboundIdleSt Unidirectional (2.53) -> InboundSt Unidirectional (2.53) -> InboundIdleSt Unidirectional (2.53) -> TerminatingSt (7.53)
+   hai chiều: UnknownConnectionSt -> UnnegotiatedSt Inbound (2.53) -> InboundIdleSt Duplex (2.53) -> InboundSt Duplex (2.53) -> InboundIdleSt Duplex (2.53) -> TerminatingSt (7.53)

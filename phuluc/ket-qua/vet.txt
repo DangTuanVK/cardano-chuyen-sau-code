@@ -1,0 +1,16 @@
+sẵn sàng
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Ledger_conwayLedgerTransitionTRC
+  800 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+  808 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+  864 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+  920 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1104 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_validateValueNotConservedUTxO
+ 1512 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1520 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1576 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_doValidateVRFSignature
+    0 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$cupdateChainDepState
+  168 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  416 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Extended_applyHelper
+  472 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Abstract_tickThenApplyLedgerResult

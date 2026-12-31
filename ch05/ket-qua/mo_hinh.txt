@@ -1,0 +1,38 @@
+epoch 677 | giao thức 11 | số tham số: {'PlutusV1': 332, 'PlutusV2': 332, 'PlutusV3': 350} | tên trong V3/ParamName.hs: 369
+giới hạn giao dịch: 16500000 mem, 10000000000 cpu | khối: 72000000 mem, 20000000000 cpu | giá: 0.0577 lovelace/mem, 7.21e-05 lovelace/cpu
+tham số mạng chính khác giá trị trong kho mã (biến thể E): 15
+   InsertCoin'cpu'arguments'intercept 390841 -> 356924
+   InsertCoin'cpu'arguments'slope 30257 -> 18413
+   InsertCoin'memory'arguments'intercept 47 -> 45
+   InsertCoin'memory'arguments'slope 27 -> 21
+   UnionValue'cpu'arguments'c10 284948 -> 172116
+   UnionValue'cpu'arguments'c01 143815 -> 183150
+   UnionValue'cpu'arguments'c11 4 -> 6
+   UnionValue'memory'arguments'intercept 26 -> 24
+   UnionValue'memory'arguments'slope 29 -> 21
+   UnValueData'cpu'arguments'c1 128595 -> 95933
+   UnValueData'memory'arguments'intercept 14 -> 1
+   UnValueData'memory'arguments'slope 18 -> 11
+   ScaleValue'cpu'arguments'slope 383231 -> 277577
+   ScaleValue'memory'arguments'intercept 14 -> 12
+   ScaleValue'memory'arguments'slope 29 -> 21
+hàm dựng sẵn có chi phí: 101 ; trong kho nhưng chưa có trên mạng: ['assetCount', 'dropPolicies', 'keepPolicies', 'multiIndexArray', 'policies']
+dạng hàm cpu: {'constant_cost': 43, 'linear_in_x': 24, 'min_size': 6, 'linear_in_y': 5, 'const_above_diagonal': 3, 'linear_in_y_and_z': 3, 'max_size': 2, 'added_sizes': 2, 'above_and_below_diagonal': 2, 'linear_on_diagonal': 2, 'linear_in_z': 2, 'quadratic_in_y': 1, 'quadratic_in_z': 1, 'multiplied_sizes': 1, 'exp_mod_cost': 1, 'quadratic_in_x': 1, 'linear_in_u': 1, 'with_interaction_in_x_and_y': 1}
+dạng hàm memory: {'constant_cost': 70, 'linear_in_x': 11, 'added_sizes': 5, 'linear_in_y': 4, 'linear_in_max_yz': 3, 'max_size': 2, 'subtracted_sizes': 2, 'linear_in_z': 2, 'literal_in_y_or_linear_in_z': 1, 'linear_in_u': 1}
+chi phí máy: {'cekStartupCost': (100, 100), 'cekVarCost': (16000, 100), 'cekConstCost': (16000, 100), 'cekLamCost': (16000, 100), 'cekDelayCost': (16000, 100), 'cekForceCost': (16000, 100), 'cekApplyCost': (16000, 100), 'cekBuiltinCost': (16000, 100), 'cekConstrCost': (16000, 100), 'cekCaseCost': (16000, 100)}
+addInteger: cpu max_size {intercept: 100788, slope: 420} | mem max_size {intercept: 1, slope: 1}
+multiplyInteger: cpu multiplied_sizes {intercept: 90434, slope: 519} | mem added_sizes {intercept: 0, slope: 1}
+equalsInteger: cpu min_size {intercept: 51775, slope: 558} | mem constant_cost 1
+lessThanEqualsInteger: cpu min_size {intercept: 43285, slope: 552} | mem constant_cost 1
+divideInteger: cpu above_and_below_diagonal {constant: 85848, model: {arguments: {c00: 123203, c01: 7305, c02: -900, c10: 1716, c11: 960, c20: 57, minimum: 85848}, type: quadratic_in_x_and_y}} | mem subtracted_sizes {intercept: 0, minimum: 1, slope: 1}
+ifThenElse: cpu constant_cost 76049 | mem constant_cost 1
+appendByteString: cpu added_sizes {intercept: 1000, slope: 173} | mem added_sizes {intercept: 0, slope: 1}
+equalsByteString: cpu linear_on_diagonal {constant: 30623, intercept: 28755, slope: 75} | mem constant_cost 1
+sha2_256: cpu linear_in_x {intercept: 270652, slope: 22588} | mem constant_cost 4
+blake2b_256: cpu linear_in_x {intercept: 201305, slope: 8356} | mem constant_cost 4
+verifyEd25519Signature: cpu linear_in_y {intercept: 53384111, slope: 14333} | mem constant_cost 10
+equalsData: cpu min_size {intercept: 898148, slope: 27279} | mem constant_cost 1
+serialiseData: cpu linear_in_x {intercept: 955506, slope: 213312} | mem linear_in_x {intercept: 0, slope: 2}
+unIData: cpu constant_cost 20744 | mem constant_cost 32
+headList: cpu constant_cost 83150 | mem constant_cost 32
+mkCons: cpu constant_cost 72362 | mem constant_cost 32

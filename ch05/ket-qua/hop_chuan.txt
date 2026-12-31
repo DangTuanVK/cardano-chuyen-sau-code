@@ -1,0 +1,10 @@
+số ca: 1009
+  không hỗ trợ: 663
+  đạt: evaluation failure: 67
+  đạt: giá trị và ngân sách: 250
+  đạt: parse/decode error: 29
+không hỗ trợ theo nhóm: {'hàm bls12': 105, 'hàm expModInteger': 86, 'kiểu bls12': 74, 'kiểu value': 71, 'hàm writeBits': 48, 'hàm integerToByteString': 32, 'hàm unValueData': 27, 'hàm verifyEcdsaSecp256k1Signature': 25, 'hàm verifySchnorrSecp256k1Signature': 23, 'hàm readBit': 22, 'hàm rotateByteString': 18, 'hàm dropList': 16, 'hàm shiftByteString': 15, 'hàm andByteString': 14, 'hàm orByteString': 14, 'hàm xorByteString': 14, 'kiểu array': 10, 'hàm replicateByte': 10, 'hàm byteStringToInteger': 9, 'hàm countSetBits': 8, 'hàm findFirstSetBit': 7, 'hàm complementByteString': 5, 'hàm blake2b': 2, 'hàm keccak': 2, 'hàm listToArray': 2, 'hàm ripemd': 2, 'ký tự thoát \\DEL': 1, 'hàm valueData': 1}
+flat: {'mã hóa trùng từng byte': 290, 'giải mã trùng': 290}
+rút gọn từng bước so với máy CEK: {'trùng máy CEK': 317}
+các ca lệch: 0
+tăng hệ số cpu của addInteger thêm 1: số ca lệch ngân sách: 13

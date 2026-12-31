@@ -1,0 +1,18 @@
+Băm của tệp lý do: e158c5d168c3bad8c34c15d57bb8edfe3e79a3038a87de2298ede71064a40633; Blake2b-256 tính bằng Python: khớp
+[epoch 1, slot 0] nOpt = 10; đề xuất đang mở: 0; đã duyệt, chờ thi hành: 0; nOpt dự kiến: 10; futurePParams: PotentialPParamsUpdate; cổ phần D1: 700 000 000 000; số dư thưởng của An: 0; tiền cọc của sổ cái: 1 510 000 000
+$ cardano-cli conway governance action create-protocol-parameters-update --testnet --governance-action-deposit 1000000000 --deposit-return-stake-key-hash 5bc199f8… --anchor-url http://127.0.0.1:38679/ly-do.json --anchor-data-hash e158c5d1… --number-of-pools 20 --out-file doi.action
+$ cardano-cli conway transaction build ... --proposal-file doi.action
+Mã hành động: 1c14d96f…#0, gửi ở epoch 1
+[epoch 1, slot 2] nOpt = 10; đề xuất đang mở: 1; đã duyệt, chờ thi hành: 0; nOpt dự kiến: 10; futurePParams: PotentialPParamsUpdate; cổ phần D1: 700 000 000 000; số dư thưởng của An: 0; tiền cọc của sổ cái: 2 510 000 000
+$ cardano-cli conway governance vote create --yes --governance-action-tx-id 1c14d96f… --governance-action-index 0 --cc-hot-key-hash 2e483697… --out-file phieu0
+$ cardano-cli conway governance vote create --yes --governance-action-tx-id 1c14d96f… --governance-action-index 0 --drep-key-hash cf4a9235… --out-file phieu3
+$ cardano-cli conway transaction build ... --vote-file phieu0 --vote-file phieu1 --vote-file phieu2 --vote-file phieu3
+Phiếu vào khối ở epoch 1
+[epoch 1, slot 6] nOpt = 10; đề xuất đang mở: 1; đã duyệt, chờ thi hành: 0; nOpt dự kiến: 10; futurePParams: PotentialPParamsUpdate; cổ phần D1: 700 000 000 000; số dư thưởng của An: 0; tiền cọc của sổ cái: 2 510 000 000
+[epoch 2, slot 1] nOpt = 10; đề xuất đang mở: 1; đã duyệt, chờ thi hành: 1; nOpt dự kiến: 20; futurePParams: PotentialPParamsUpdate; cổ phần D1: 701 000 000 000; số dư thưởng của An: 0; tiền cọc của sổ cái: 2 510 000 000
+$ cardano-cli conway transaction build ... --vote-file doi-y
+D1 đổi sang phiếu chống ở epoch 2: nút chấp nhận, phiếu đang ghi: ['VoteNo']
+[epoch 2, slot 4] nOpt = 10; đề xuất đang mở: 1; đã duyệt, chờ thi hành: 1; nOpt dự kiến: 20; futurePParams: PotentialPParamsUpdate; cổ phần D1: 701 000 000 000; số dư thưởng của An: 0; tiền cọc của sổ cái: 2 510 000 000
+[epoch 2, slot 52] nOpt = 10; đề xuất đang mở: 1; đã duyệt, chờ thi hành: 1; nOpt dự kiến: 20; futurePParams: DefinitePParamsUpdate; cổ phần D1: 701 000 000 000; số dư thưởng của An: 0; tiền cọc của sổ cái: 2 510 000 000
+[epoch 3, slot 1] nOpt = 20; đề xuất đang mở: 0; đã duyệt, chờ thi hành: 0; nOpt dự kiến: 20; futurePParams: PotentialPParamsUpdate; cổ phần D1: 701 000 000 000; số dư thưởng của An: 1 000 000 000; tiền cọc của sổ cái: 1 510 000 000
+[epoch 4, slot 0] nOpt = 20; đề xuất đang mở: 0; đã duyệt, chờ thi hành: 0; nOpt dự kiến: 20; futurePParams: PotentialPParamsUpdate; cổ phần D1: 701 000 000 000; số dư thưởng của An: 1 000 000 000; tiền cọc của sổ cái: 1 510 000 000

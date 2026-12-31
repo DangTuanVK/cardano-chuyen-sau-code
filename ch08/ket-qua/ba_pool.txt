@@ -1,0 +1,13 @@
+614 slot được cả ba nút kiểm quyền (0..613); f = 0.5, phi(1/3) = 0.2063
+  0 pool trúng:  296 slot, lý thuyết  307.0 ± 12.4
+  1 pool trúng:  254 slot, lý thuyết  239.4 ± 12.1
+  2 pool trúng:   59 slot, lý thuyết   62.2 ± 7.5
+  3 pool trúng:    5 slot, lý thuyết    5.4 ± 2.3
+  pool 1: trúng 135 slot, lý thuyết 126.7
+  pool 2: trúng 110 slot, lý thuyết 126.7
+  pool 3: trúng 142 slot, lý thuyết 126.7
+
+Khối đã tạo: 387; trên chuỗi dài nhất: 318; bị loại: 69; slot có khối: 318
+Slot có khối nhưng chuỗi không mang khối nào của slot đó: 0
+Khoảng cách từ đỉnh của từng nút tới khối chung với chuỗi dài nhất: [(0, 3), (0, 3), (0, 0)]
+Số lần đổi nhánh theo (số khối phải quay lui, lý do): {"(1, 'VRFTiebreak')": 109}

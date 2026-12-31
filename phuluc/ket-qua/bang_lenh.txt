@@ -1,0 +1,38 @@
+37 lệnh, 79 tùy chọn, 14945 lần gọi; mọi lệnh và tùy chọn có trong --help
+ 10443 query tip
+  1106 query utxo
+   934 transaction submit
+   497 transaction sign
+   497 transaction txid
+   467 transaction build-raw
+   286 query era-history
+   189 query protocol-state
+   152 query ledger-state
+   136 address build
+    42 transaction build
+    24 transaction calculate-plutus-script-cost online
+    23 query protocol-parameters
+    21 query tx-mempool info
+    20 byron genesis print-genesis-hash
+    19 hash genesis-file
+    11 query stake-address-info
+    10 transaction calculate-min-required-utxo
+     8 node key-gen-KES
+     8 query drep-stake-distribution
+     7 node issue-op-cert
+     7 node new-counter
+     6 query gov-state
+     6 key derive-from-mnemonic
+     5 governance vote create
+     4 stake-pool id
+     3 debug transaction view
+     2 address key-hash
+     2 query constitution
+     2 query leadership-schedule
+     2 transaction policyid
+     1 compatible babbage governance action create-protocol-parameters-update
+     1 compatible babbage transaction signed-transaction
+     1 address key-gen
+     1 governance action create-protocol-parameters-update
+     1 query stake-snapshot
+     1 hash anchor-data

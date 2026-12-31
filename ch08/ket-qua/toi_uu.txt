@@ -1,0 +1,11 @@
+1. A* trên hHAhAAh (bảy slot hoạt động của ví dụ mười slot); mỗi đỉnh trung thực: slot(độ sâu, cha, tầm với)
+   sau h        nối vào [0]      0(0, -, -1) 1(1, 0, 0)  rho, mu = (0, -1)
+   sau hH       nối vào [1, 1]   0(0, -, -2) 1(1, 0, -1) 2(2, 1, 0) 2(2, 1, 0)  rho, mu = (0, -2)
+   sau hHA      nối vào []       0(0, -, -1) 1(1, 0, 0) 2(2, 1, 1) 2(2, 1, 1)  rho, mu = (1, -1)
+   sau hHAh     nối vào [1]      0(0, -, -2) 1(1, 0, -1) 2(2, 1, 0) 2(2, 1, 0) 4(3, 1, 0)  rho, mu = (0, -2)
+   sau hHAhA    nối vào []       0(0, -, -1) 1(1, 0, 0) 2(2, 1, 1) 2(2, 1, 1) 4(3, 1, 1)  rho, mu = (1, -1)
+   sau hHAhAA   nối vào []       0(0, -, 0) 1(1, 0, 1) 2(2, 1, 2) 2(2, 1, 2) 4(3, 1, 2)  rho, mu = (2, 0)
+   sau hHAhAAh  nối vào [0]      0(0, -, -1) 1(1, 0, 0) 2(2, 1, 1) 2(2, 1, 1) 4(3, 1, 1) 7(4, 0, 0)  rho, mu = (1, 0)
+2. 9840 xâu, 83652 cách tách: 0 chỗ A* khác công thức truy hồi; 0 chỗ (lề < 0) khác (có rào cản trong y)
+   giữ nguyên Hình 4 (một nhánh tầm với 0 thì slot H chỉ nối một khối): 8612 chỗ khác, ngắn nhất H: truy hồi (0, 0)
+   4356 xâu có bước không nhánh nào có tầm với 0, ngắn nhất Ah: khi đó nối vào nhánh có tầm với lớn nhất

@@ -1,0 +1,44 @@
+Kịch bản V3 30 byte, mã băm b5af3285d404bf7ebb3fb5cb60a027c130cd709040f2c1793e638abc; hiến pháp khai cùng mã băm: True
+Khóa redeemer (loại, chỉ số): [(0, 1), (0, 2), (1, 1), (2, 1), (3, 0), (4, 0), (5, 1)] | kịch bản gốc trong trường đúc có mã băm 135ab580
+
+[1] Redeemer 1 ở mọi mục đích, cờ = true: mọi lần chạy đều hỏng
+    ValidationTagMismatch FailedUnexpectedly | số ngữ cảnh trong thông báo: 7
+    TxInfo giống nhau ở mọi lần chạy: True
+    1. ProposingScript  5(1, 0(1000000, 0(#7b27a98e…), 0(1(), {8: 100}, 0(#S))))
+    2. VotingScript     4(1(1(#S)))
+    3. MintingScript    0(#S)
+    4. CertifyingScript 3(1, 5(1(#S)))
+    5. RewardingScript  2(1(#S))
+    6. SpendingScript   1(0(#7862c2b9…, 3), 1())
+    7. SpendingScript   1(0(#7862c2b9…, 2), 0(1764))
+    khóa của txInfoRedeemers, theo thứ tự: 1(0(#7862c2b9…, 2)) | 1(0(#7862c2b9…, 3)) | 0(#S) | 3(1, 5(1(#S))) | 2(1(#S)) | 4(1(1(#S))) | 5(1, 0(1000000, 0(#7b27a98e…), 0(1(), {8: 100}
+    khóa của txInfoWdrl: 1(#S) | 0(#7b27a98e…) | byte địa chỉ: tài khoản khóa e0…, tài khoản kịch bản f0…
+
+[2] Chỉ một mục đích có redeemer 1
+    ValidationTagMismatch FailedUnexpectedly | số ngữ cảnh: 1 | 2(1(#S))
+
+[3] Đặt sai chỉ số (redeemer 0)
+    rút thưởng: 1 thay cho 0 (xếp theo byte địa chỉ)
+        CollectErrors: NoRedeemer + MissingRedeemers + ExtraRedeemers
+    chứng chỉ: 0 thay cho 1
+        CollectErrors: NoRedeemer + MissingRedeemers + ExtraRedeemers
+    đề xuất: 0 thay cho 1
+        CollectErrors: NoRedeemer + MissingRedeemers + ExtraRedeemers
+    bỏ phiếu: 1 thay cho 0
+        CollectErrors: NoRedeemer + MissingRedeemers + ExtraRedeemers
+
+[4] Chỉ số đúng, redeemer 0
+    nhận và vào khối; 1406 byte, 7 lần chạy, khai 1400000 mem và 700000000 cpu
+
+[5] Kịch bản V2 ở mục đích đúc, giao dịch có phần mà V2 không mô tả được
+    chứng chỉ loại 7, đăng ký tài khoản có ghi tiền cọc
+        ValidationTagMismatch PassedUnexpectedly
+    chứng chỉ loại 18, cập nhật DRep
+        CertificateNotSupported
+    chứng chỉ loại 9, ủy phiếu
+        CertificateNotSupported
+    một phiếu bầu
+        VotingProceduresFieldNotSupported
+
+[6] Giao dịch không có kịch bản nhưng ghi cờ = false
+    ValidationTagMismatch PassedUnexpectedly

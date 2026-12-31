@@ -1,0 +1,30 @@
+A. Mỗi epoch 100 slot. Epoch 4, 303 tài khoản trong ảnh go; dừng nút sau khối đầu tiên từ slot 53, chạy lại ở khoảng slot 80
+  slot  40, khối 202: chưa bắt đầu
+  slot  44, khối 203: mỗi khối 16, còn 303 tài khoản chưa tính
+  slot  46, khối 204: mỗi khối 16, còn 287 tài khoản chưa tính
+  slot  47, khối 205: mỗi khối 16, còn 271 tài khoản chưa tính
+  slot  48, khối 206: mỗi khối 16, còn 255 tài khoản chưa tính
+  slot  49, khối 207: mỗi khối 16, còn 239 tài khoản chưa tính
+  slot  51, khối 208: mỗi khối 16, còn 223 tài khoản chưa tính
+  slot  55, khối 209: mỗi khối 16, còn 207 tài khoản chưa tính
+  (nút dừng từ slot 55.6 tới slot 80.4)
+  slot  81, khối 210: xong, 304 tài khoản có thưởng
+  khối quanh khoảng dừng theo nhật ký của nút (khối, slot): (206,48) (207,49) (208,51) (209,55) (210,81)
+  bản cập nhật của nút so với phép tính lại: khớp từng lovelace (304 khoản, tổng 24 178 046 283)
+
+B. Mỗi epoch 85 slot. Epoch 4, 303 tài khoản trong ảnh go; dừng nút sau khối đầu tiên từ slot 58, chạy lại ở khoảng slot 85
+  slot  40, khối 200: chưa bắt đầu
+  slot  41, khối 201: mỗi khối 16, còn 303 tài khoản chưa tính
+  slot  43, khối 202: mỗi khối 16, còn 287 tài khoản chưa tính
+  slot  45, khối 203: mỗi khối 16, còn 271 tài khoản chưa tính
+  slot  47, khối 204: mỗi khối 16, còn 255 tài khoản chưa tính
+  slot  48, khối 205: mỗi khối 16, còn 239 tài khoản chưa tính
+  slot  52, khối 206: mỗi khối 16, còn 223 tài khoản chưa tính
+  slot  53, khối 207: mỗi khối 16, còn 207 tài khoản chưa tính
+  slot  54, khối 208: mỗi khối 16, còn 191 tài khoản chưa tính
+  slot  56, khối 209: mỗi khối 16, còn 175 tài khoản chưa tính
+  slot  61, khối 210: mỗi khối 16, còn 159 tài khoản chưa tính
+  (nút dừng từ slot 61.6 tới slot 85.5)
+  slot  87, khối 211: chưa bắt đầu
+  khối quanh khoảng dừng theo nhật ký của nút (khối, slot): (207,53) (208,54) (209,56) (210,61) (211,87)
+  sau ranh giới (epoch 5): dự trữ -63351940719, tính lại -63351940719; ngân khố +39217868181, tính lại +39217868181; tài khoản lệch số dư: 0/303

@@ -8,7 +8,7 @@ a + (-a) = (0, {}) | (a+b)+c == a+(b+c): True | a+b == b+a: True
 
 2. Dạng nén, ví dụ trong chú thích của Value.hs
 thứ tự: [('Snark', 'f820a82c', 1), ('Boojum', 'f820a82c', 1), ('', 'a519f84e', 42)]
-B = [36, 36, 64] C = [92, 97, 103] | dài 103 byte, đệm thành 104
+B = [64, 64, 36] C = [92, 97, 103] | dài 103 byte
 trần 44n + 28p <= 65535: một chính sách, n tối đa = 1488 ; mỗi token một chính sách, n tối đa = 910
 maxValueSize 5000 byte: tên 4 byte, một chính sách, nhiều nhất 826 loại token trong một đầu ra
 maxValueSize 5000 byte: tên 32 byte, một chính sách, nhiều nhất 141 loại token trong một đầu ra

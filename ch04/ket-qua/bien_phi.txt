@@ -1,0 +1,23 @@
+1. Tiền thừa sát ngưỡng 2^32
+  thử      0: tiền thừa 2^32 +165865, 236 byte, cần 165765
+  thử 165765: tiền thừa 2^32 +100, 240 byte, cần 165941
+  thử 165941: tiền thừa 2^32 -76, 236 byte, cần 165765
+  trả về 165941 ; phí nhỏ nhất hợp lệ (dò từng giá trị từ 165000): 165866 ; thừa 75
+2. Phí thực thi: cộng trước, làm tròn một lần
+  mỗi redeemer: 187.5 -> tổng 375.0 -> làm tròn lên 375 ; nếu làm tròn từng redeemer: 376
+3. Tách một giao dịch làm hai, mỗi nửa một nửa số byte kịch bản
+   25600 byte: R = 384000, 2 R(nửa) = 384000, chênh 0; phần cố định thêm 168581
+   51200 byte: R = 844800, 2 R(nửa) = 768000, chênh 76800; phần cố định thêm 168581
+   76800 byte: R = 1397760, 2 R(nửa) = 1228800, chênh 168960; phần cố định thêm 168581
+  102400 byte: R = 2061312, 2 R(nửa) = 1689600, chênh 371712; phần cố định thêm 168581
+  204800 byte: R = 6335648, 2 R(nửa) = 4122624, chênh 2213024; phần cố định thêm 168581
+  số byte chẵn nhỏ nhất mà tách có lợi: 76696
+4. Phí của một khối đầy theo từng loại tài nguyên (tham số mạng chính)
+  max_tx_ex_mem = 16500000, của khối 72000000, tỷ số 4.36
+  max_tx_ex_steps = 10000000000, của khối 20000000000, tỷ số 2.00
+  kích thước, giao dịch 16384 byte               6 giao dịch, tổng phí   4851102, mỗi ngày     20957 ADA
+  kích thước, giao dịch 300 byte               293 giao dịch, tổng phí  49394233, mỗi ngày    213383 ADA
+  kịch bản tham chiếu, giao dịch 700 byte        5 giao dịch, tổng phí  32609145, mỗi ngày    140872 ADA
+    như trên, nếu giá không đổi 15               5 giao dịch, tổng phí  16290905, mỗi ngày     70377 ADA
+  đơn vị thực thi, 5 giao dịch 700 byte          5 giao dịch, tổng phí   6527305, mỗi ngày     28198 ADA
+  số giao dịch 300 byte mỗi giây: 14.65

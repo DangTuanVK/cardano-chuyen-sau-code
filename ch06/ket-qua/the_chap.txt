@@ -1,0 +1,47 @@
+Kịch bản: 166 byte, mã băm 61be2d8a362fe3922a79e5b766e6916abe2a014bec5493ceca4c433d; collateralPercentage = 150, maxCollateralInputs = 3
+
+[1] Redeemer 41 với datum 1764, cờ hợp lệ = true
+    ValidationTagMismatch FailedUnexpectedly
+    kèm theo: phiên bản giao thức 11 | ngôn ngữ 2 | đơn vị khai báo [200000, 100000000] | số đối số 1
+
+[2] Giao dịch đầy đủ, cờ = false, có đầu ra hoàn thế chấp (khóa 16) và tổng thế chấp (khóa 17), kèm đúc 1 token
+    trả lời khi gửi: nhận
+    đầu vào kịch bản     5000000 ->    5000000
+    đầu vào thế chấp    10000000 ->         --
+    đầu ra thường #0          -- ->         --
+    đầu ra thường #1          -- ->         --
+    đầu ra hoàn #2            -- ->    8500000
+    quỹ phí               400000 ->    1900000
+    gửi lại đúng giao dịch này: InsufficientCollateral + IncorrectTotalCollateralField + NoCollateralInputs + BadInputsUTxO
+
+[3] Cờ khai sai theo chiều ngược lại: redeemer 42, cờ = false
+    ValidationTagMismatch PassedUnexpectedly
+
+[4] Điều kiện của phần thế chấp; redeemer 42, cờ = true, phí 1000000 => cần ít nhất 1500000
+    thế chấp 1 499 999 (thiếu 1 lovelace)
+        InsufficientCollateral (DeltaCoin 1499999 Coin 1500000)
+    không có trường thế chấp
+        InsufficientCollateral (DeltaCoin 0 Coin 1500000) + NoCollateralInputs
+    bốn đầu vào thế chấp
+        TooManyCollateralInputs (RelLTEQ {4, expected: 3})
+    thế chấp là đầu ra khóa bằng kịch bản
+        ScriptsNotPaidUTxO
+    có token, không có đầu ra hoàn
+        CollateralContainsNonADA
+    có token, đầu ra hoàn thiếu token
+        CollateralContainsNonADA
+    khóa 17 ghi 1 500 001, số dư thật 1 500 000
+        IncorrectTotalCollateralField (DeltaCoin 1500000 Coin 1500001)
+    đầu ra hoàn 500 000, dưới mức tối thiểu
+        BabbageOutputTooSmallUTxO (đầu ra có 500000, cần 849070)
+    đơn vị thực thi khai báo vượt trần giao dịch
+        ExUnitsTooBigUTxO
+    đơn vị thực thi khai báo quá ít cho kịch bản
+        ValidationTagMismatch FailedUnexpectedly
+        còn lại khi máy dừng: {cpu: -40901 mem: 546}
+    thế chấp 10 000 000, có đầu ra hoàn 8 500 001 (ròng thiếu 1 lovelace)
+        InsufficientCollateral (DeltaCoin 1499999 Coin 1500000)
+    có token, đầu ra hoàn trả đủ token; thế chấp ròng 1 500 000
+        nhận
+    một đầu vào có mặt ở cả khóa 0 và khóa 13
+        nhận

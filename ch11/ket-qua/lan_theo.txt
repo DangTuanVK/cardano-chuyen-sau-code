@@ -1,0 +1,68 @@
+== mở kết nối và bắt tay
+    0.29 ms  luồng 247  Net.Mux.Bearer.RecvHeaderEnd                       giao thức 0 17 byte
+    0.32 ms  luồng 247  Net.Handshake.Receive.ProposeVersions
+    0.37 ms  luồng 247  Net.Mux.Bearer.SendEnd
+    0.37 ms  luồng 247  Net.Handshake.Send.AcceptVersion
+    0.39 ms  luồng 247  Net.ConnectionManager.ConnectionHandler.HandshakeSuccess
+    0.40 ms  luồng 247  Net.Mux.NewMux
+    0.42 ms  luồng 247  Net.Mux.Starting
+    0.67 ms  luồng  49  Net.InboundGovernor.NewConnection
+== FindIntersect(gốc)
+    0.22 ms  luồng 249  Net.Mux.Bearer.RecvHeaderEnd                       giao thức 2 4 byte
+    0.24 ms  luồng 247  Net.Mux.StartedOnDemand                            giao thức 2
+    0.28 ms  luồng  49  Net.InboundGovernor.PromotedToWarmRemote
+    0.30 ms  luồng  49  Net.InboundGovernor.PromotedToHotRemote
+    0.36 ms  luồng 251  Net.Mux.Channel.ChannelRecvEnd                     giao thức 2 4 byte
+    0.37 ms  luồng 251  ChainSync.Receive.FindIntersect
+    0.40 ms  luồng 251  Net.Mux.Channel.ChannelSendEnd                     giao thức 2 41 byte
+    0.41 ms  luồng 251  ChainSync.Send.IntersectFound
+    0.41 ms  luồng 247  Net.Mux.StartedOnDemand                            giao thức 8
+    0.47 ms  luồng 248  Net.Mux.Bearer.SendEnd
+== RequestNext
+    0.23 ms  luồng 249  Net.Mux.Bearer.RecvHeaderEnd                       giao thức 2 2 byte
+    0.25 ms  luồng 251  Net.Mux.Channel.ChannelRecvEnd                     giao thức 2 2 byte
+    0.26 ms  luồng 251  ChainSync.Receive.RequestNext
+    0.38 ms  luồng 251  ChainSync.ServerHeader.Update
+    0.40 ms  luồng 251  Net.Mux.Channel.ChannelSendEnd                     giao thức 2 41 byte
+    0.40 ms  luồng 251  ChainSync.Send.RollBackward
+    0.40 ms  luồng 251  ChainSync.ServerHeader.Update
+    0.45 ms  luồng 248  Net.Mux.Bearer.SendEnd
+== RequestNext
+    0.08 ms  luồng 249  Net.Mux.Bearer.RecvHeaderEnd                       giao thức 2 2 byte
+    0.10 ms  luồng 251  Net.Mux.Channel.ChannelRecvEnd                     giao thức 2 2 byte
+    0.11 ms  luồng 251  ChainSync.Receive.RequestNext
+    0.15 ms  luồng 251  ChainSync.ServerHeader.Update
+    0.18 ms  luồng 251  Net.Mux.Channel.ChannelSendEnd                     giao thức 2 861 byte
+    0.19 ms  luồng 251  ChainSync.Send.RollForward
+    0.19 ms  luồng 251  ChainSync.ServerHeader.Update
+    0.24 ms  luồng 248  Net.Mux.Bearer.SendEnd
+== RequestRange(một khối)
+    0.24 ms  luồng 249  Net.Mux.Bearer.RecvHeaderEnd                       giao thức 3 74 byte
+    0.27 ms  luồng 247  Net.Mux.StartedOnDemand                            giao thức 3
+    0.31 ms  luồng 253  Net.Mux.Channel.ChannelRecvEnd                     giao thức 3 74 byte
+    0.33 ms  luồng 253  BlockFetch.Receive.RequestRange
+    0.44 ms  luồng 253  Net.Mux.Channel.ChannelSendEnd                     giao thức 3 2 byte
+    0.44 ms  luồng 253  BlockFetch.Send.StartBatch
+    0.49 ms  luồng 253  BlockFetch.Server.SendBlock
+    0.52 ms  luồng 253  Net.Mux.Channel.ChannelSendEnd                     giao thức 3 828 byte
+    0.52 ms  luồng 253  BlockFetch.Send.Block
+    0.53 ms  luồng 253  Net.Mux.Channel.ChannelSendEnd                     giao thức 3 2 byte
+    0.53 ms  luồng 253  BlockFetch.Send.BatchDone
+    0.61 ms  luồng 248  Net.Mux.Bearer.SendEnd
+== KeepAlive
+    0.25 ms  luồng 249  Net.Mux.Bearer.RecvHeaderEnd                       giao thức 8 3 byte
+    0.27 ms  luồng 252  Net.Mux.Channel.ChannelRecvEnd                     giao thức 8 3 byte
+    0.29 ms  luồng 252  Net.Mux.Channel.ChannelSendEnd                     giao thức 8 3 byte
+    0.34 ms  luồng 248  Net.Mux.Bearer.SendEnd
+== TxSubmission Init
+    0.19 ms  luồng 249  Net.Mux.Bearer.RecvHeaderEnd                       giao thức 4 2 byte
+    0.21 ms  luồng 247  Net.Mux.StartedOnDemand                            giao thức 4
+    0.26 ms  luồng 259  Net.Mux.Channel.ChannelRecvEnd                     giao thức 4 2 byte
+    0.27 ms  luồng 259  TxSubmission.Receive.MsgInit
+    0.29 ms  luồng 259  Net.Mux.Channel.ChannelSendEnd                     giao thức 4 5 byte
+    0.30 ms  luồng 259  TxSubmission.Send.RequestTxIds
+    0.34 ms  luồng 248  Net.Mux.Bearer.SendEnd
+== đóng ổ cắm
+ 1001.29 ms  luồng  49  Net.InboundGovernor.MuxErrored
+ 1001.57 ms  luồng 247  Net.ConnectionManager.ConnectionHandler.Error
+ 1001.58 ms  luồng 247  Net.ConnectionManager.ConnectionCleanup

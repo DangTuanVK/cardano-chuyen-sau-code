@@ -1,0 +1,20 @@
+sẵn sàng
+== cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_$wrunPlutusScriptWithLogs
+    0 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_runPlutusScriptWithLogs
+   24 cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.Plutus.Evaluate_$wevalPlutusScriptsWithLogs
+== plutus-ledger-api-1.71.0.0_PlutusLedgerApi.Common.Eval_evaluateScriptRestricting
+   16 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_$wrunPlutusScriptWithLogs
+   80 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_runPlutusScriptWithLogs
+  104 cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.Plutus.Evaluate_$wevalPlutusScriptsWithLogs
+== plutus-ledger-api-1.71.0.0_PlutusLedgerApi.Common.Eval_toMachineParameters
+  192 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_$fMonoidScriptResult_$c<>
+== plutus-ledger-api-1.71.0.0_PlutusLedgerApi.Common.Eval_defaultCaserBuiltinFor
+    0 plutus-ledger-api-1.71.0.0_PlutusLedgerApi.Common.Eval_toMachineParameters
+  208 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_$fMonoidScriptResult_$c<>
+== plutus-ledger-api-1.71.0.0_PlutusLedgerApi.Common.Eval_defaultCaserBuiltinFor3
+    0 plutus-ledger-api-1.71.0.0_PlutusLedgerApi.Common.Eval_toMachineParameters
+  208 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_$fMonoidScriptResult_$c<>
+== plutus-core-1.71.0.0_UntypedPlutusCore.Evaluation.Machine.Cek.Internal_$wrunCekDeBruijn
+  184 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_$fMonoidScriptResult_$c<>
+== plutus-core-1.71.0.0_UntypedPlutusCore.Evaluation.Machine.Cek.Internal_dischargeCekValue
+  184 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_$fMonoidScriptResult_$c<>

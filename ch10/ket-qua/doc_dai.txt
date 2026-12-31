@@ -1,0 +1,57 @@
+cặp 0: nút 1 ở khối 80, slot 163 khi mở nút 2 với kho rỗng; {'StreamFromImmutableDB': 9, 'StreamFromVolatileDB': 41}
+    16.868 s  StreamFromImmutableDB  slot    0 tới   21,  11 khối; đỉnh bất biến lúc đó: slot 156
+    16.882 s  StreamFromImmutableDB  slot   22 tới   45,  10 khối; đỉnh bất biến lúc đó: slot 156
+    16.891 s  StreamFromImmutableDB  slot   46 tới   60,   8 khối; đỉnh bất biến lúc đó: slot 156
+    16.901 s  StreamFromImmutableDB  slot   63 tới   71,   4 khối; đỉnh bất biến lúc đó: slot 156
+    16.912 s  StreamFromImmutableDB  slot   73 tới   84,   7 khối; đỉnh bất biến lúc đó: slot 156
+    16.924 s  StreamFromImmutableDB  slot   85 tới  102,  10 khối; đỉnh bất biến lúc đó: slot 156
+    16.937 s  StreamFromImmutableDB  slot  104 tới  120,   9 khối; đỉnh bất biến lúc đó: slot 156
+    16.947 s  StreamFromImmutableDB  slot  121 tới  135,  11 khối; đỉnh bất biến lúc đó: slot 156
+    16.958 s  StreamFromImmutableDB  slot  139 tới  149,   6 khối; đỉnh bất biến lúc đó: slot 156
+    16.968 s  StreamFromVolatileDB   slot  151 tới  159,   4 khối; đỉnh bất biến lúc đó: slot 156
+    16.978 s  StreamFromVolatileDB   slot  163 tới  167,   4 khối; đỉnh bất biến lúc đó: slot 156
+    17.003 s  StreamFromVolatileDB   slot  170 tới  170,   1 khối; đỉnh bất biến lúc đó: slot 159
+    17.303 s  StreamFromVolatileDB   slot  173 tới  173,   1 khối; đỉnh bất biến lúc đó: slot 163
+cặp 1: nút 1 ở khối 83, slot 147 khi mở nút 2 với kho rỗng; {'StreamFromImmutableDB': 10, 'StreamFromVolatileDB': 39}
+    15.280 s  StreamFromImmutableDB  slot    1 tới   13,   7 khối; đỉnh bất biến lúc đó: slot 144
+    15.290 s  StreamFromImmutableDB  slot   15 tới   42,  16 khối; đỉnh bất biến lúc đó: slot 144
+    15.301 s  StreamFromImmutableDB  slot   43 tới   49,   5 khối; đỉnh bất biến lúc đó: slot 144
+    15.318 s  StreamFromImmutableDB  slot   50 tới   61,   6 khối; đỉnh bất biến lúc đó: slot 144
+    15.329 s  StreamFromImmutableDB  slot   64 tới   68,   4 khối; đỉnh bất biến lúc đó: slot 144
+    15.339 s  StreamFromImmutableDB  slot   74 tới   83,   5 khối; đỉnh bất biến lúc đó: slot 144
+    15.349 s  StreamFromImmutableDB  slot   85 tới   95,   8 khối; đỉnh bất biến lúc đó: slot 144
+    15.361 s  StreamFromImmutableDB  slot   96 tới  113,  12 khối; đỉnh bất biến lúc đó: slot 144
+    15.372 s  StreamFromImmutableDB  slot  116 tới  125,   6 khối; đỉnh bất biến lúc đó: slot 144
+    15.383 s  StreamFromImmutableDB  slot  126 tới  134,   5 khối; đỉnh bất biến lúc đó: slot 144
+    15.393 s  StreamFromVolatileDB   slot  135 tới  147,  10 khối; đỉnh bất biến lúc đó: slot 144
+    15.403 s  StreamFromVolatileDB   slot  149 tới  152,   3 khối; đỉnh bất biến lúc đó: slot 144
+    15.803 s  StreamFromVolatileDB   slot  158 tới  158,   1 khối; đỉnh bất biến lúc đó: slot 145
+    16.103 s  StreamFromVolatileDB   slot  161 tới  161,   1 khối; đỉnh bất biến lúc đó: slot 147
+cặp 2: nút 1 ở khối 86, slot 175 khi mở nút 2 với kho rỗng; {'StreamFromImmutableDB': 10, 'StreamFromVolatileDB': 50}
+    18.059 s  StreamFromImmutableDB  slot    4 tới   15,   9 khối; đỉnh bất biến lúc đó: slot 167
+    18.070 s  StreamFromImmutableDB  slot   17 tới   43,  10 khối; đỉnh bất biến lúc đó: slot 167
+    18.083 s  StreamFromImmutableDB  slot   44 tới   56,   6 khối; đỉnh bất biến lúc đó: slot 167
+    18.092 s  StreamFromImmutableDB  slot   59 tới   68,   7 khối; đỉnh bất biến lúc đó: slot 167
+    18.103 s  StreamFromImmutableDB  slot   71 tới   89,   7 khối; đỉnh bất biến lúc đó: slot 170
+    18.119 s  StreamFromImmutableDB  slot   90 tới  116,  18 khối; đỉnh bất biến lúc đó: slot 170
+    18.128 s  StreamFromImmutableDB  slot  119 tới  123,   4 khối; đỉnh bất biến lúc đó: slot 170
+    18.139 s  StreamFromImmutableDB  slot  129 tới  137,   6 khối; đỉnh bất biến lúc đó: slot 170
+    18.149 s  StreamFromImmutableDB  slot  138 tới  152,   8 khối; đỉnh bất biến lúc đó: slot 170
+    18.160 s  StreamFromImmutableDB  slot  155 tới  167,   9 khối; đỉnh bất biến lúc đó: slot 170
+    18.172 s  StreamFromVolatileDB   slot  170 tới  181,   6 khối; đỉnh bất biến lúc đó: slot 170
+    18.204 s  StreamFromVolatileDB   slot  182 tới  182,   1 khối; đỉnh bất biến lúc đó: slot 172
+    18.303 s  StreamFromVolatileDB   slot  183 tới  183,   1 khối; đỉnh bất biến lúc đó: slot 175
+cặp 3: nút 1 ở khối 89, slot 177 khi mở nút 2 với kho rỗng; {'StreamFromImmutableDB': 10, 'StreamFromVolatileDB': 41}
+    18.306 s  StreamFromImmutableDB  slot    3 tới   23,  11 khối; đỉnh bất biến lúc đó: slot 175
+    18.319 s  StreamFromImmutableDB  slot   24 tới   48,  15 khối; đỉnh bất biến lúc đó: slot 175
+    18.329 s  StreamFromImmutableDB  slot   52 tới   57,   4 khối; đỉnh bất biến lúc đó: slot 175
+    18.339 s  StreamFromImmutableDB  slot   61 tới   61,   1 khối; đỉnh bất biến lúc đó: slot 175
+    18.350 s  StreamFromImmutableDB  slot   64 tới   81,   9 khối; đỉnh bất biến lúc đó: slot 175
+    18.363 s  StreamFromImmutableDB  slot   84 tới   96,   8 khối; đỉnh bất biến lúc đó: slot 175
+    18.371 s  StreamFromImmutableDB  slot   97 tới  115,  12 khối; đỉnh bất biến lúc đó: slot 175
+    18.381 s  StreamFromImmutableDB  slot  117 tới  122,   5 khối; đỉnh bất biến lúc đó: slot 175
+    18.397 s  StreamFromImmutableDB  slot  131 tới  139,   5 khối; đỉnh bất biến lúc đó: slot 175
+    18.407 s  StreamFromImmutableDB  slot  146 tới  166,  14 khối; đỉnh bất biến lúc đó: slot 177
+    18.419 s  StreamFromVolatileDB   slot  167 tới  182,  10 khối; đỉnh bất biến lúc đó: slot 177
+    18.429 s  StreamFromVolatileDB   slot  184 tới  184,   1 khối; đỉnh bất biến lúc đó: slot 177
+    18.603 s  StreamFromVolatileDB   slot  186 tới  186,   1 khối; đỉnh bất biến lúc đó: slot 179

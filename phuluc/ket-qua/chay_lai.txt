@@ -1,0 +1,119 @@
+ch01 tinh  thoi_gian            0.0 giây  thoi_gian.txt: trùng
+ch01 tinh  phan_bo              0.0 giây  phan_bo.txt: trùng
+ch01 mang  vong_doi            26.6 giây  vong_doi.txt: trùng dạng
+ch02 tinh  bam_ky               0.1 giây  bam_ky.txt: trùng
+ch02 tinh  duong_cong_nho       0.0 giây  duong_cong_nho.txt: trùng
+ch02 tinh  tien_hoa_kes         1.0 giây  tien_hoa_kes.txt: trùng
+ch02 tinh  vi_hd                0.2 giây  vi_hd.txt: trùng
+ch02 tinh  dia_chi              0.1 giây  dia_chi.txt: trùng
+ch02 tinh  giao_dich            0.1 giây  giao_dich.txt: trùng
+ch02 koios mang_chinh           0.7 giây  mang_chinh.txt: trùng
+ch02 tinh  khoi                 0.1 giây  khoi.txt: trùng
+ch03 tinh  gia_tri              2.6 giây  gia_tri.txt: trùng
+ch03 mang  tai_san             22.7 giây  tai_san.txt: 11/41 dòng khác dạng
+ch03 mang  bo_dem              46.7 giây  bo_dem.txt: 3/31 dòng khác dạng
+ch03 gdb   lan_theo            34.6 giây  ngan_xep.txt: trùng
+ch03 koios mang_chinh           0.2 giây  mang_chinh.txt: trùng
+ch04 koios phi                  0.2 giây  phi.txt: trùng
+ch04 mang  loi                 31.2 giây  dung_tay.txt: trùng dạng; loi.txt: trùng dạng
+ch04 tinh  sts                  0.2 giây  sts.txt: trùng
+ch04 mang  phi_kich_ban        31.0 giây  phi_kich_ban.txt: trùng
+ch04 mang  bao_toan            57.5 giây  bao_toan.txt: trùng dạng
+ch04 mang  bo_nho_cho          52.4 giây  bo_nho_cho.txt: 1/70 dòng khác dạng
+ch04 gdb   lan_theo            33.6 giây  ngan_xep.txt: trùng
+ch05 tinh  vi_du                2.3 giây  vi_du.txt: trùng
+ch05 tinh  hop_chuan            1.0 giây  hop_chuan.txt: trùng
+ch05 tinh  chi_phi              0.1 giây  chi_phi.txt: trùng
+ch05 koios mo_hinh              0.2 giây  mo_hinh.txt: trùng
+ch05 koios mang_chinh           1.7 giây  mang_chinh.txt: trùng
+ch05 mang  nut                 31.3 giây  nut.txt: trùng
+ch05 gdb   lan_theo            38.8 giây  ngan_xep.txt: trùng
+ch06 mang  the_chap            28.4 giây  the_chap.txt: trùng
+ch06 mang  loi_pha_1           20.5 giây  loi_pha_1.txt: trùng
+ch06 mang  ngu_canh            22.7 giây  ngu_canh.txt: 5/52 dòng khác dạng
+ch06 mang  tu_xa               85.9 giây  tu_xa.txt: trùng
+ch06 gdb   dem_chay            92.5 giây  dem_chay.txt: trùng
+ch06 gdb   lan_theo            30.5 giây  ngan_xep.txt: trùng
+ch06 koios mang_chinh           0.2 giây  mang_chinh.txt: trùng
+ch06 tinh  bai_toan             0.1 giây  bai_toan.txt: trùng
+ch07 tinh  bien_the            23.7 giây  bien_the.txt: trùng
+ch07 tinh  kiem_thu             3.9 giây  kiem_thu.txt: trùng
+ch07 tinh  rut_gon              0.0 giây  rut_gon.txt: trùng
+ch07 mang  vong_doi            60.2 giây  vong_doi.txt: trùng dạng
+ch07 mang  may                 20.9 giây  may.txt: trùng
+ch07 mang  tan_cong            32.5 giây  tan_cong.txt: trùng
+ch07 mang  datum_hong          23.4 giây  datum_hong.txt: trùng
+ch07 mang  gom_chi_phi         26.9 giây  gom_chi_phi.txt: trùng
+ch07 gdb   lan_theo             4.4 giây  ngan_xep.txt: trùng
+ch07 koios mang_chinh           0.2 giây  mang_chinh.txt: trùng
+ch07 tinh  bai_toan             0.0 giây  bai_toan.txt: trùng
+ch08 koios mang_chinh           0.2 giây  mang_chinh.txt: trùng
+ch08 tinh  nguong               2.6 giây  nguong.txt: trùng
+ch08 tinh  xau                  7.9 giây  xau.txt: trùng
+ch08 tinh  chot                17.2 giây  chot.txt: trùng
+ch08 tinh  mo_phong             1.5 giây  mo_phong.txt: trùng
+ch08 mang  ba_pool             76.8 giây  ba_pool.txt: trùng dạng
+ch08 mang  tre                 78.9 giây  tre.txt: trùng dạng
+ch08 mang  chia_cat            73.0 giây  chia_cat.txt: trùng dạng
+ch08 gdb   lan_theo            21.8 giây  ngan_xep.txt: 18/23 dòng khác dạng
+ch08 tinh  bai_toan             1.0 giây  bai_toan.txt: trùng
+ch09 mang  nonce              178.3 giây  nonce.txt: 18/34 dòng khác dạng
+ch09 mang  boc_tham            79.6 giây  boc_tham.txt: trùng dạng
+ch09 mang  kiem_dau             3.7 giây  kiem_dau.txt: trùng dạng
+ch09 mang  chung_chi          103.0 giây  chung_chi.txt: 5/77 dòng khác dạng
+ch09 tinh  so_chuoi             0.0 giây  so_chuoi.txt: 8/37 dòng khác dạng
+ch09 mang  hoa                 87.8 giây  hoa.txt: 20/32 dòng khác dạng
+ch09 tinh  chon_chuoi           5.0 giây  chon_chuoi.txt: trùng
+ch09 gdb   lan_theo            21.6 giây  ngan_xep.txt: 56/92 dòng khác dạng
+ch09 koios mang_chinh           0.2 giây  mang_chinh.txt: trùng
+ch09 tinh  bai_toan             0.2 giây  bai_toan.txt: trùng
+ch10 mang  dinh_dang           15.6 giây  dinh_dang.txt: 2/17 dòng khác dạng
+ch10 mang  chuyen_kho         208.8 giây  chuyen_kho.txt: 2/37 dòng khác dạng
+ch10 mang  phuc_hoi            28.5 giây  phuc_hoi.txt: trùng dạng
+ch10 mang  anh_chup            66.5 giây  anh_chup.txt: 1/42 dòng khác dạng
+ch10 mang  hieu                37.9 giây  hieu.txt: 7/20 dòng khác dạng
+ch10 mang  ky_nguyen           21.6 giây  ky_nguyen.txt: trùng dạng
+ch10 mang  chan_troi           19.9 giây  chan_troi.txt: 1/14 dòng khác dạng
+ch10 gdb   lan_theo            81.8 giây  ngan_xep.txt: 5/33 dòng khác dạng
+ch10 koios moc_mainnet          7.8 giây  moc_mainnet.txt: trùng dạng
+ch10 tinh  bai_toan             0.0 giây  bai_toan.txt: trùng
+ch11 mang  chuoi               38.4 giây  chuoi.txt: 3/36 dòng khác dạng
+ch11 mang  tre_khoi            33.5 giây  tre_khoi.txt: trùng dạng
+ch11 mang  sai                 43.5 giây  sai.txt: trùng dạng
+ch11 mang  giao_dich            8.1 giây  giao_dich.txt: 5/45 dòng khác dạng
+ch11 mang  ngang_hang          31.7 giây  ngang_hang.txt: 10/45 dòng khác dạng
+ch11 mang  lan_theo             7.8 giây  lan_theo.txt: 4/68 dòng khác dạng
+ch11 koios mang_chinh           0.2 giây  mang_chinh.txt: trùng
+ch11 tinh  bai_toan             0.0 giây  bai_toan.txt: trùng
+ch12 mang  mang_thuong         85.5 giây  mang_thuong.txt: 19/62 dòng khác dạng
+ch12 mang  vong_doi_pool       74.7 giây  vong_doi_pool.txt: trùng dạng
+ch12 mang  nhip                54.7 giây  nhip.txt: 5/32 dòng khác dạng
+ch12 tinh  can_bang             0.6 giây  can_bang.txt: trùng
+ch12 koios mang_chinh           0.2 giây  mang_chinh.txt: trùng
+ch12 gdb   lan_theo            98.8 giây  ngan_xep.txt: trùng
+ch12 tinh  bai_toan             0.0 giây  bai_toan.txt: trùng
+ch13 mang  phan_quyet          70.6 giây  phan_quyet.txt: trùng
+ch13 mang  doi_tham_so         39.9 giây  doi_tham_so.txt: trùng dạng
+ch13 mang  loi                 28.8 giây  loi.txt: trùng
+ch13 mang  drep_han            64.3 giây  drep_han.txt: trùng
+ch13 mang  hang_rao            19.0 giây  hang_rao.txt: trùng
+ch13 gdb   lan_theo           104.3 giây  ngan_xep.txt: 38/95 dòng khác dạng
+ch13 koios mang_chinh           0.2 giây  mang_chinh.txt: trùng
+ch13 tinh  bai_toan             0.0 giây  bai_toan.txt: trùng
+ch14 mang  long                20.7 giây  long.txt: trùng dạng
+ch14 mang  tai_khoan           20.0 giây  tai_khoan.txt: trùng
+ch14 mang  kich_ban            19.8 giây  kich_ban.txt: trùng dạng
+ch14 mang  chuyen              56.5 giây  chuyen.txt: trùng dạng
+ch14 gdb   lan_theo            66.9 giây  ngan_xep.txt: 36/68 dòng khác dạng
+ch14 tinh  peras                0.5 giây  peras.txt: trùng
+ch14 tinh  leios                0.3 giây  leios.txt: trùng
+ch14 tinh  mithril              0.3 giây  mithril.txt: trùng
+ch14 tinh  hydra                0.1 giây  hydra.txt: trùng
+ch14 mang  bai_toan            18.2 giây  bai_toan.txt: trùng
+
+14 chương song song, máy 96 lõi, hết 8.1 phút
+112 chương trình, 0 lỗi; tổng thời gian của các chương trình 52.5 phút
+tinh   36 chương trình    1.2 phút, 0 lỗi
+koios  13 chương trình    0.2 phút, 0 lỗi
+mang   51 chương trình   40.6 phút, 0 lỗi
+gdb    12 chương trình   10.5 phút, 0 lỗi

@@ -1,0 +1,66 @@
+A. giới hạn hàng đợi vào (byte): bên khởi xướng / bên trả lời
+   ChainSync         464 640      72 141
+   BlockFetch     23 083 962      78 586
+   TxSubmission      101 926     722 084
+   KeepAlive           1 416       1 416
+   PeerSharing         5 760       1 584
+   số RequestNext 10 byte lọt vào hàng đợi ChainSync của bên trả lời: 7214
+B. các khoảng lùi khi tìm điểm giao
+   Fibonacci, k = 2160: 18 điểm: 0 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2160
+      tải lại thừa nhiều nhất: 609 header; tỷ số khoảng lùi thử / độ sâu thật lớn nhất 1.62
+   lũy thừa 2, k = 2160: 14 điểm: 0 1 2 4 8 16 32 64 128 256 512 1024 2048 2160
+      tải lại thừa nhiều nhất: 1023 header; tỷ số khoảng lùi thử / độ sâu thật lớn nhất 2.00
+   cỡ FindIntersect với 18 điểm trên mạng chính (slot 4 byte): 723 byte
+C. xác suất chuỗi trung thực không có khối trong t giây, f = 0,05
+   t =  10: 0.599
+   t = 120: 0.00212
+   t = 601: 4.09e-14
+   t = 911: 5.08e-21
+   số lần báo nhầm mỗi năm của một kết nối nếu hạn cố định: 601 s: 6.5e-08; 911 s: 8e-15
+D. tải tuần tự và gửi dồn, trễ một chiều d = 75 ms, 1 triệu header
+   w =   1:   41.667 giờ,        7 header/giây
+   w = 200:    0.208 giờ,     1333 header/giây
+   w = 300:    0.139 giờ,     2000 header/giây
+   băng thông cần cho w = 300, header 850 byte: 13.7 Mbit/s
+E. lan một khối 90 kB qua h chặng: 3d mỗi chặng cộng thời gian phát thân, d = 75 ms, 50 Mbit/s
+   h = 1: 0.24 s; một pha (header và thân cùng lúc): 0.09 s
+   h = 3: 0.72 s; một pha (header và thân cùng lúc): 0.27 s
+   h = 5: 1.20 s; một pha (header và thân cùng lúc): 0.45 s
+   h = 6: 1.44 s; một pha (header và thân cùng lúc): 0.54 s
+   dữ liệu nhận với 20 nút hot: hai pha 107112 byte; đẩy cả thân từ mọi nút 1819240 byte
+F. xác suất cả 20 nút nóng đều thuộc đối thủ, tỷ lệ đối thủ p trong nguồn chọn:  p=0.2: 1e-14 p=0.5: 9.5e-07 p=0.9: 0.12
+G. khung 00003039 8002 0002 8101: giờ 12345 micro giây, chiều 1 , giao thức 2 , độ dài 2 , bản tin AwaitReply
+H. RequestNext cắt thành hai khung một byte: hàng đợi chịu được 4007 yêu cầu; cửa sổ 300 dùng 3000 tới 5400 byte
+I. thân khối lớn nhất để 5 chặng không quá 5 giây (75 ms, 50 Mbit/s): 4843750 byte
+J. đối thủ giữ 10% stake chia thành   1 pool: xác suất được chọn theo căn bậc hai 3.23%, theo stake 10%
+J. đối thủ giữ 10% stake chia thành 100 pool: xác suất được chọn theo căn bậc hai 25.00%, theo stake 10%
+K. churn: 20% hoặc ít nhất 1 (hoặc ít nhất u)
+   nút thường: nóng 20 -> 16, đã nối 30 -> 26, đã biết 150 -> 126
+   nút sổ cái lớn: nóng 5 -> 4, đã nối 10 -> 9, đã biết 15 -> 14
+   20 nút nóng đều xấu; mỗi chu kỳ thay 4, nút mới xấu với xác suất p: xác suất còn bị che khuất sau t chu kỳ là p^4t, số chu kỳ trung bình 1/(1 - p^4)
+   p = 0.2: sau 1, 5, 24 chu kỳ: 0.0016 1e-14 7.9e-68 ; trung bình 1.00 chu kỳ
+   p = 0.5: sau 1, 5, 24 chu kỳ: 0.062 9.5e-07 1.3e-29 ; trung bình 1.07 chu kỳ
+   p = 0.9: sau 1, 5, 24 chu kỳ: 0.66 0.12 4e-05 ; trung bình 2.91 chu kỳ
+L. ước lượng thời gian tải: 2G + (100 + byte đang chờ + byte xin) x 2 micro giây; hạn 2 giây
+   G = 75 ms, đang chờ 0, xin 90112: 0.3304 s
+   G = 75 ms, đang chờ 901120, xin 90112: 2.1327 s
+   G = 900 ms, đang chờ 0, xin 90112: 1.9804 s
+   G = 920 ms, đang chờ 0, xin 90112: 2.0204 s
+   G lớn nhất để một thân 90112 byte kịp hạn: 0.9098 s; số thân dồn tối đa kịp hạn khi G = 75 ms: 10
+   mức thấp, mức cao khi G = 10 ms: 196608, 393216 byte
+   mức thấp, mức cao khi G = 75 ms: 196608, 393216 byte
+   mức thấp, mức cao khi G = 300 ms: 310000, 620000 byte
+   G bắt đầu nâng mức thấp: 186.6 ms
+M. trễ một chiều tăng từ 20,4 lên 500 ms, mẫu mỗi 11 giây: số mẫu để G vượt 41,4 ms, vượt 250 ms
+   5 mẫu (55 s) 59 mẫu (649 s)
+N. xô rò: C = 100000, 500 mỗi giây
+   nhận 0 header mới mỗi giây: cạn sau 200.0 s, nhận 0 header
+   nhận 1 header mới mỗi giây: cạn sau 200.4 s, nhận 200 header
+   nhận 250 header mới mỗi giây: cạn sau 400.0 s, nhận 100000 header
+   nhận 499 header mới mỗi giây: cạn sau 100000.0 s, nhận 49900000 header
+   thời gian tối đa để đưa n header mà không cạn: n = 2160: 204.32 s; n = 10^7: 5.61 giờ
+   RTT lớn nhất để cửa sổ 200, 300 đạt 500 header mỗi giây: 0.4 s, 0.6 s
+O. trễ nhận kết nối vào: 0 tới 384, tuyến tính tới 5 s ở 512: 384: 0.00 s 400: 0.62 s 448: 2.50 s 511: 4.96 s
+P. nút nóng có trễ một chiều (ms) nhỏ hơn 3 lần trễ nhỏ nhất: còn kịp được yêu cầu thân khối
+   (30, 50, 85, 100, 200): ngưỡng 90, kịp [30, 50, 85]
+   (50, 85, 100, 200): ngưỡng 150, kịp [50, 85, 100]

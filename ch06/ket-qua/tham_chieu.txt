@@ -1,0 +1,29 @@
+[1] Phí nhỏ nhất của cùng một lần tiêu; đơn vị khai [200000, 100000000] tốn 18750 lovelace; 44 lovelace mỗi byte giao dịch, 15 mỗi byte kịch bản tham chiếu
+    kịch bản dài 166 byte
+        kịch bản và datum trong nhân chứng                 472 byte  phí  194899   nút: phí này -> đủ; bớt 1 -> FeeTooSmallUTxO
+        kịch bản trong nhân chứng, datum gắn trực tiếp     464 byte  phí  194547   nút: phí này -> đủ; bớt 1 -> FeeTooSmallUTxO
+        kịch bản tham chiếu, datum trong nhân chứng        340 byte  phí  191581   nút: phí này -> đủ; bớt 1 -> FeeTooSmallUTxO
+        kịch bản tham chiếu, datum gắn trực tiếp           332 byte  phí  191229   nút: phí này -> đủ; bớt 1 -> FeeTooSmallUTxO
+    kịch bản dài 3025 byte
+        kịch bản và datum trong nhân chứng                3331 byte  phí  320695   nút: phí này -> đủ; bớt 1 -> FeeTooSmallUTxO
+        kịch bản trong nhân chứng, datum gắn trực tiếp    3323 byte  phí  320343   nút: phí này -> đủ; bớt 1 -> FeeTooSmallUTxO
+        kịch bản tham chiếu, datum trong nhân chứng        339 byte  phí  234422   nút: phí này -> đủ; bớt 1 -> FeeTooSmallUTxO
+        kịch bản tham chiếu, datum gắn trực tiếp           331 byte  phí  234070   nút: phí này -> đủ; bớt 1 -> FeeTooSmallUTxO
+
+[2] Bốn giao dịch cùng đọc một đầu ra, sau đó bốn giao dịch cùng tiêu đầu ra đó
+    đọc: nhận | nhận | nhận | nhận
+    tiêu: nhận | (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been include | (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been include | (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been include
+    đọc, gửi sau khi giao dịch tiêu đã vào bộ nhớ chờ: BadInputsUTxO
+    sau khi vào khối, đầu ra của bốn giao dịch đọc: 4 | của giao dịch tiêu thứ nhất: 1
+
+[3] Datum kèm thêm trong nhân chứng, giao dịch tiêu một đầu ra có datum gắn trực tiếp
+    không đầu ra nào nhắc tới datum 7
+        NotAllowedSupplementalDatums
+    một đầu ra mới ghi mã băm của 7
+        ValidationTagMismatch PassedUnexpectedly
+    một đầu ra được tham chiếu ghi mã băm của 7
+        ValidationTagMismatch PassedUnexpectedly
+    kèm datum 1764, đã gắn trực tiếp ở đầu ra bị tiêu
+        NotAllowedSupplementalDatums
+    đầu vào khóa bằng khóa ghi mã băm của 7
+        NotAllowedSupplementalDatums

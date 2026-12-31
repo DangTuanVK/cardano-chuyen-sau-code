@@ -1,0 +1,15 @@
+khối 14398064 14398093 | giao dịch: 246 | có redeemer: 65 | giao dịch chứa đầu vào hoặc đầu vào tham chiếu đã tải: 196
+kịch bản Plutus khác nhau: 32 Counter({'V3': 18, 'V2': 12, 'V1': 2})
+phiên bản Plutus Core: {('V2', '1.0.0'): 12, ('V3', '1.1.0'): 17, ('V1', '1.0.0'): 2, ('V3', '1.0.0'): 1}
+giải mã được: 32 | mã hóa lại trùng byte gốc: 32 | hạng đóng: 32
+kích thước byte: nhỏ nhất 143 , trung vị 2739.5 , lớn nhất 15728 | số nút: trung vị 2987.0 , lớn nhất 16061 | tổng byte / tổng nút: 1.006
+loại nút: app 43687 (35.0%), var 36548 (29.2%), lam 12717 (10.2%), builtin 9659 (7.7%), delay 7122 (5.7%), force 6093 (4.9%), con 3239 (2.6%), case 2206 (1.8%), constr 2206 (1.8%), error 1515 (1.2%)
+kiểu hằng: {'integer': 1315, 'bool': 804, 'unit': 371, 'data': 306, '(list data)': 243, 'bytestring': 114, '(list (pair data data))': 63, 'string': 23}
+hàm dựng sẵn (số lần xuất hiện trong mã / số kịch bản có dùng): unConstrData 2436/32, unIData 1115/28, unBData 777/31, equalsInteger 682/31, unListData 550/32, addInteger 387/25, unMapData 303/28, equalsData 263/27, multiplyInteger 253/12, ifThenElse 247/32, iData 232/17, subtractInteger 228/19, headList 227/32, equalsByteString 222/27, lessThanEqualsInteger 212/25, lessThanInteger 173/26, tailList 153/32, bData 146/17, sndPair 130/32, mkPairData 121/13
+số hàm khác nhau: 55
+đơn vị thực thi khai trong 65 giao dịch, 126 redeemer
+  mem mỗi giao dịch: trung vị 1002035, lớn nhất 6454106 (39.1% hạn mức)
+  cpu mỗi giao dịch: trung vị 324794475, lớn nhất 1385847469 (13.9% hạn mức)
+  cpu/mem: nhỏ nhất 187 , trung vị 339 , lớn nhất 380 ; tỷ lệ hai hạn mức 606 ; tỷ lệ của một bước máy 160
+  giao dịch dùng tỷ lệ hạn mức mem cao hơn cpu: 65 trên 65
+  phí thực thi (lovelace): trung vị 81235 , lớn nhất 460631

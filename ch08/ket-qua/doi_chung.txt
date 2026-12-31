@@ -1,0 +1,10 @@
+Ba pool cổ phần bằng nhau, f = 0,2, slot 0,1 giây; cắt nút 3 khỏi nút 1 và 2, nối lại khi nhánh ngắn hơn có N khối
+k =  5, N = 3: cắt  7.5 giây, tách sau khối 6, hai nhánh 12 và 3 khối; nối lại 0.02 giây thì nhánh ngắn bị bỏ 3 khối
+k =  5, N = 3: cắt  8.7 giây, tách sau khối 13, hai nhánh 9 và 3 khối; nối lại 0.02 giây thì nhánh ngắn bị bỏ 3 khối
+k =  5, N = 3: cắt  7.1 giây, tách sau khối 11, hai nhánh 9 và 3 khối; nối lại 0.02 giây thì nhánh ngắn bị bỏ 3 khối
+k =  5, N = 7: cắt  9.8 giây, tách sau khối 6, hai nhánh 13 và 7 khối; nối lại 12 giây: không nút nào bỏ khối, hai nhánh 30 và 13 khối
+k =  5, N = 7: cắt  6.4 giây, tách sau khối 3, hai nhánh 8 và 7 khối; nối lại 12 giây: không nút nào bỏ khối, hai nhánh 23 và 15 khối
+k =  5, N = 7: cắt 12.4 giây, tách sau khối 5, hai nhánh 18 và 7 khối; nối lại 12 giây: không nút nào bỏ khối, hai nhánh 33 và 14 khối
+k = 40, N = 7: cắt  8.3 giây, tách sau khối 6, hai nhánh 15 và 7 khối; nối lại 0.04 giây thì nhánh ngắn bị bỏ 7 khối
+k = 40, N = 7: cắt 12.5 giây, tách sau khối 9, hai nhánh 17 và 7 khối; nối lại 0.04 giây thì nhánh ngắn bị bỏ 7 khối
+k = 40, N = 7: cắt 17.5 giây, tách sau khối 6, hai nhánh 19 và 7 khối; nối lại 0.04 giây thì nhánh ngắn bị bỏ 7 khối

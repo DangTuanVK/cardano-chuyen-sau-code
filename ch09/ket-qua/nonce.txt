@@ -1,0 +1,34 @@
+mạng: k = 3, f = 0.2, epoch 300 slot; 3k/f = 45, 4k/f = 60; chuỗi 282 khối, tới slot 1302
+nonce gốc = Blake2b-256 của tệp genesis Shelley: b3788f3d
+
+Mẫu protocol-state lấy khi nút chạy: 85
+  mã nguồn: cửa sổ 4k/f, khối áp chót: 85 mẫu; khớp evolvingNonce 85, candidateNonce 85, epochNonce 85, labNonce 85, lastEpochBlockNonce 85
+  cửa sổ 3k/f: 85 mẫu; khớp evolvingNonce 85, candidateNonce 73, epochNonce 40, labNonce 85, lastEpochBlockNonce 85
+  khối cuối của epoch: 85 mẫu; khớp evolvingNonce 85, candidateNonce 85, epochNonce 39, labNonce 0, lastEpochBlockNonce 20
+
+Diễn biến ở hai đầu cửa sổ và ở ranh giới epoch 1 -> 2:
+khối  slot  trong epoch  tiến hóa  ứng viên  epoch     lab       cuối epoch trước
+ 110   524          224  ffa01194  ffa01194  fa0f919a  5bd50fb5  b9e14fa7
+ 111   525          225  875c4a64  875c4a64  fa0f919a  973f8228  b9e14fa7
+ 112   526          226  27144621  27144621  fa0f919a  f9281b94  b9e14fa7
+ 113   535          235  c5ff9581  c5ff9581  fa0f919a  ec2cbfb8  b9e14fa7
+ 114   541          241  1b95defa  c5ff9581  fa0f919a  311a7203  b9e14fa7  đóng băng
+ 115   543          243  d89c7749  c5ff9581  fa0f919a  193b41f5  b9e14fa7  đóng băng
+ 116   545          245  e74cf43b  c5ff9581  fa0f919a  e0c19999  b9e14fa7  đóng băng
+ 117   547          247  94617104  c5ff9581  fa0f919a  749be0db  b9e14fa7  đóng băng
+ 118   548          248  ecd88726  c5ff9581  fa0f919a  7eaa1d4c  b9e14fa7  đóng băng
+ 119   553          253  080c13e6  c5ff9581  fa0f919a  d0513942  b9e14fa7  đóng băng
+ 127   579          279  ab7942e4  c5ff9581  fa0f919a  6bb35a8f  b9e14fa7  đóng băng
+ 128   587          287  4dd588dd  c5ff9581  fa0f919a  bacf57a6  b9e14fa7  đóng băng
+ 129   599          299  f0dbad00  c5ff9581  fa0f919a  636c1a89  b9e14fa7  đóng băng
+ 130   604            4  719eb656  719eb656  905e480a  fd2d6b55  636c1a89
+ 131   606            6  e14bc5c0  e14bc5c0  905e480a  92625f2e  636c1a89
+ 132   607            7  bea316a1  bea316a1  905e480a  51d7c0aa  636c1a89
+
+Nonce của từng epoch = ứng viên ⭒ băm ghi ở ranh giới epoch trước đó:
+  epoch 1: fa0f919a ⭒ Neutral  = fa0f919a
+  epoch 2: c5ff9581 ⭒ b9e14fa7 = 905e480a; băm đó là mã của khối 70, khối cuối của epoch 0 là khối 71
+  epoch 3: 3a91065b ⭒ 636c1a89 = 9e56667a; băm đó là mã của khối 128, khối cuối của epoch 1 là khối 129
+  epoch 4: 5f30af6f ⭒ 88abe425 = 43b1c6d0; băm đó là mã của khối 199, khối cuối của epoch 2 là khối 200
+
+Bộ đếm chứng chỉ vận hành: nút trả [0, 0] | tính lại [0, 0] | khóa trùng: True

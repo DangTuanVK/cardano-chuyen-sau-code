@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Vòng đời một giao dịch trên mạng cục bộ (Conway, giao thức 11): gửi 5 ADA, lần theo nhật ký của nút.
 Chạy: python3 vong_doi.py <thư mục trống>  -> ket-qua/vong_doi.txt
-Mã băm, slot và thời gian khác nhau giữa các lần chạy; thứ tự sự kiện thì không."""
+Mã băm, slot và thời gian khác nhau giữa các lần chạy; ba sự kiện cuối do các luồng khác nhau ghi nên có thể đổi thứ tự."""
 import glob, json, os, signal, subprocess, sys, time
 G = os.path.dirname(os.path.abspath(__file__)); D = os.path.abspath(sys.argv[1]); S = D + '/socket/node1/sock'
 out = []

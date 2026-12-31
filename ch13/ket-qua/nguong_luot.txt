@@ -1,0 +1,15 @@
+epoch 1: ngưỡng hiện hành kỹ thuật 0.67, chi ngân khố 0.67; nOpt 10; so với nút: khớp
+epoch 2: ngưỡng hiện hành kỹ thuật 0.67, chi ngân khố 0.67; nOpt 10; so với nút: khớp
+  A: hai ngưỡng lên 0,80             DRep 800/1 000, ngưỡng khi xét 0.75 -> DUYỆT
+  B: nOpt = 20, con của A            DRep 700/1 000, ngưỡng khi xét 0.80 -> thiếu phiếu DRep
+  C: chi 1000                        DRep 700/1 000, ngưỡng khi xét 0.80 -> thiếu phiếu DRep
+  D: chi 2000                        DRep 800/1 000, ngưỡng khi xét 0.80 -> DUYỆT
+epoch 3: ngưỡng hiện hành kỹ thuật 0.80, chi ngân khố 0.80; nOpt 10; so với nút: khớp
+  B: nOpt = 20, con của A            DRep 700/1 000, ngưỡng khi xét 0.80 -> thiếu phiếu DRep
+  C: chi 1000                        DRep 700/1 000, ngưỡng khi xét 0.80 -> thiếu phiếu DRep
+epoch 4: ngưỡng hiện hành kỹ thuật 0.80, chi ngân khố 0.80; nOpt 10; so với nút: khớp
+  B: nOpt = 20, con của A            DRep 700/1 000, ngưỡng khi xét 0.80 -> thiếu phiếu DRep
+  E: hai ngưỡng xuống 0,55, con của A DRep 800/1 000, ngưỡng khi xét 0.75 -> DUYỆT
+  F: nOpt = 30, con của E            DRep 550/1 000, ngưỡng khi xét 0.55 -> DUYỆT
+  C: chi 1000                        DRep 700/1 000, ngưỡng khi xét 0.55 -> DUYỆT
+epoch 5: ngưỡng hiện hành kỹ thuật 0.55, chi ngân khố 0.55; nOpt 30; so với nút: khớp

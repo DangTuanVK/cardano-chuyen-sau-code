@@ -1,0 +1,31 @@
+[1] Hai đơn 50 ADA quá hạn của An; Mai hủy cả hai, chỉ trả An một lần, lấy 50 ADA
+    bản gốc  : từ chối, ValidationTagMismatch FailedUnexpectedly
+    bản hở   : NHẬN
+[2] Bình báo giao hai đơn giống nhau, chỉ tạo lại một đầu ra, lấy 50 ADA
+    bản gốc  : từ chối, ValidationTagMismatch FailedUnexpectedly
+    bản hở   : NHẬN
+[3] An hủy trước hạn giao bằng cận trên đặt xa
+    bản gốc  : từ chối, ValidationTagMismatch FailedUnexpectedly
+    bản hở   : NHẬN
+[4] Bình báo giao với cận dưới lùi về quá khứ, hạn kiểm 5 giây đã hết ngay khi vào khối
+    bản gốc  : từ chối, ValidationTagMismatch FailedUnexpectedly
+    bản hở   : NHẬN
+    bước sau, HetKiem ngay lập tức: NHẬN
+[5] Bình báo giao và gắn khóa ủy thác của mình vào đầu ra tiếp nối
+    bản gốc  : từ chối, ValidationTagMismatch FailedUnexpectedly
+    bản hở   : NHẬN
+[6] Bình báo giao và thay bên mua bằng chính mình, hạn kiểm trong quá khứ
+    bản gốc  : từ chối, ValidationTagMismatch FailedUnexpectedly
+    bản hở   : NHẬN
+[7] An khiếu nại sau hạn kiểm bằng cận dưới lùi về quá khứ
+    bản gốc  : từ chối, ValidationTagMismatch FailedUnexpectedly
+    bản hở   : NHẬN
+[8] Một giao dịch vừa Nhan đơn ký quỹ của Bình, vừa mua món hàng 50 ADA của Bình ở chợ
+    ký quỹ đếm đầu vào  chợ không nhãn  trả Bình 1 lần: NHẬN
+    ký quỹ đếm đầu vào  chợ không nhãn  trả Bình 2 lần: NHẬN
+    ký quỹ đếm đầu vào  chợ gắn nhãn    trả Bình 1 lần: NHẬN
+    ký quỹ đếm đầu vào  chợ gắn nhãn    trả Bình 2 lần: NHẬN
+    ký quỹ gắn nhãn     chợ không nhãn  trả Bình 1 lần: NHẬN
+    ký quỹ gắn nhãn     chợ không nhãn  trả Bình 2 lần: NHẬN
+    ký quỹ gắn nhãn     chợ gắn nhãn    trả Bình 1 lần: từ chối, ValidationTagMismatch FailedUnexpectedly
+    ký quỹ gắn nhãn     chợ gắn nhãn    trả Bình 2 lần: NHẬN

@@ -1,0 +1,68 @@
+== MEMPOOL và phép đo
+m1 mọi đầu vào đã tiêu [238 byte]
+    (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been included" :| []))
+m2 giao dịch quá 16384 byte, phí 0, chữ ký thiếu [16872 byte]
+    (ConwayUtxowFailure (UtxoFailure (MaxTxSizeUTxO Mismatch (RelLTEQ) {supplied: 16871, expected: 16384})) :| []))
+== LEDGER
+l1 khai sai số dư ngân khố [240 byte]
+    (ConwayTreasuryValueMismatch Mismatch (RelEQ) {supplied: Coin 1, expected: Coin 0} :| []))
+l2 rút thưởng từ tài khoản chưa đăng ký [272 byte]
+    (ConwayWdrlNotDelegatedToDRep (KeyHash {unKeyHash = "5325a1b8…"} :| []) :| [ConwayWithdrawalsMissingAccounts (Withdrawals {unWithdrawals = fromList [(AccountAddress {aaNetworkId = Testnet, aaId = AccountId {unAccountId = KeyHashObj (KeyHash {unKeyHash = "5325a1b8…"})}},Coin 0)]}),ConwayUtxowFailure (MissingVKeyWitnessesUTXOW (NonEmptySet (fromList [KeyHash {unKeyHash = "5325a1b8…"}])))]))
+l3 rút thưởng 7 lovelace, khác số dư [373 byte]
+    (ConwayIncompleteWithdrawals (NonEmptyMap (fromList [(AccountAddress {aaNetworkId = Testnet, aaId = AccountId {unAccountId = KeyHashObj (KeyHash {unKeyHash = "9cf098a5…"})}},Mismatch (RelEQ) {supplied: Coin 7, expected: Coin 0})])) :| []))
+l4 rút thưởng khi chưa ủy quyền cho DRep [373 byte]
+    (ConwayWdrlNotDelegatedToDRep (KeyHash {unKeyHash = "8b218424…"} :| []) :| []))
+l5 đăng ký tài khoản, khai sai tiền đặt cọc [346 byte]
+    (ConwayCertsFailure (CertFailure (DelegFailure (DepositIncorrectDELEG Mismatch (RelEQ) {supplied: Coin 400001, expected: Coin 400000}))) :| [ConwayUtxowFailure (UtxoFailure (ValueNotConservedUTxO Mismatch (RelEQ) {supplied: MaryValue (Coin 14999997199766) (MultiAsset (fromList [])), expected: MaryValue (Coin 14999997199765) (MultiAsset (fromList []))}))]))
+== UTXOW
+w1 thiếu chữ ký của An [238 byte]
+    (ConwayUtxowFailure (MissingVKeyWitnessesUTXOW (NonEmptySet (fromList [KeyHash {unKeyHash = "dc1d2efb…"}]))) :| []))
+w2 chữ ký bị lật một bit [238 byte]
+    (ConwayUtxowFailure (InvalidWitnessesUTXOW (VKey (VerKeyEd25519DSIGN "8c725c5d…") :| [])) :| []))
+w3 yêu cầu thêm người ký 14, thiếu chữ ký [273 byte]
+    (ConwayUtxowFailure (MissingVKeyWitnessesUTXOW (NonEmptySet (fromList [KeyHash {unKeyHash = "0fab7d8e…"}]))) :| []))
+w4 có dữ liệu phụ, thân không có mã băm [257 byte]
+    (ConwayUtxowFailure (MissingTxBodyMetadataHash (TxAuxDataHash {unTxAuxDataHash = SafeHash "d7828d2f…"})) :| []))
+w5 thân có mã băm, thiếu dữ liệu phụ [273 byte]
+    (ConwayUtxowFailure (MissingTxMetadata (TxAuxDataHash {unTxAuxDataHash = SafeHash "d7828d2f…"})) :| []))
+w6 mã băm dữ liệu phụ sai [292 byte]
+    (ConwayUtxowFailure (ConflictingMetadataHash Mismatch (RelEQ) {supplied: TxAuxDataHash {unTxAuxDataHash = SafeHash "0e5751c0…"}, expected: TxAuxDataHash {unTxAuxDataHash = SafeHash "d7828d2f…"}}) :| []))
+w7 đúc bằng kịch bản không đính kèm [310 byte]
+    (ConwayUtxowFailure (MissingScriptWitnessesUTXOW (NonEmptySet (fromList [ScriptHash "e0c90e08…"]))) :| []))
+w8 kịch bản thừa [275 byte]
+    (ConwayUtxowFailure (ExtraneousScriptWitnessesUTXOW (NonEmptySet (fromList [ScriptHash "e0c90e08…"]))) :| []))
+w9 có mã băm toàn vẹn kịch bản nhưng không có kịch bản [273 byte]
+    (ConwayUtxowFailure (ScriptIntegrityHashMismatch Mismatch (RelEQ) {supplied: SJust (SafeHash "d161d711…"), expected: SNothing} SNothing) :| []))
+== UTXO
+u1 phí nhỏ hơn mức tối thiểu [235 byte]
+    (ConwayUtxowFailure (UtxoFailure (FeeTooSmallUTxO Mismatch (RelGTEQ) {supplied: Coin 100, expected: Coin 234})) :| []))
+u2 hết hạn (khóa 3) [241 byte]
+    (ConwayUtxowFailure (UtxoFailure (OutsideValidityIntervalUTxO (ValidityInterval {invalidBefore = SNothing, invalidHereafter = SJust (SlotNo 61)}) (SlotNo 67))) :| []))
+u3 chưa tới hạn (khóa 8) [242 byte]
+    (ConwayUtxowFailure (UtxoFailure (OutsideValidityIntervalUTxO (ValidityInterval {invalidBefore = SJust (SlotNo 5066), invalidHereafter = SNothing}) (SlotNo 67))) :| []))
+u4 tập đầu vào rỗng [202 byte]
+    (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been included" :| []))
+u5 đầu vào không tồn tại cạnh đầu vào còn [274 byte]
+    (ConwayUtxowFailure (UtxoFailure (BadInputsUTxO (NonEmptySet (fromList [TxIn (TxId {unTxId = SafeHash "b40c931b…"}) (TxIx {unTxIx = 0})])))) :| []))
+u6 đầu ra mang địa chỉ mạng chính [238 byte]
+    (ConwayUtxowFailure (UtxoFailure (WrongNetwork Testnet (NonEmptySet (fromList [Addr Mainnet (KeyHashObj (KeyHash {unKeyHash = "0fab7d8e…"})) StakeRefNull])))) :| []))
+u7 khóa 15 ghi mạng chính [240 byte]
+    (ConwayUtxowFailure (UtxoFailure (WrongNetworkInTxBody Mismatch (RelEQ) {supplied: Mainnet, expected: Testnet})) :| []))
+u8 hai vế lệch 1 lovelace [238 byte]
+    (ConwayUtxowFailure (UtxoFailure (ValueNotConservedUTxO Mismatch (RelEQ) {supplied: MaryValue (Coin 14999997199766) (MultiAsset (fromList [])), expected: MaryValue (Coin 14999997199767) (MultiAsset (fromList []))})) :| []))
+u9 đầu ra 800000 lovelace [238 byte]
+    (ConwayUtxowFailure (UtxoFailure (BabbageOutputTooSmallUTxO (((Addr Testnet (KeyHashObj (KeyHash {unKeyHash = "0fab7d8e…"})) StakeRefNull,MaryValue (Coin 800000) (MultiAsset (fromList [])),NoDatum,SNothing),Coin 849070) :| []))) :| []))
+u10 giá trị của đầu ra quá 5000 byte [10806 byte]
+    (ConwayUtxowFailure (UtxoFailure (OutputTooBigUTxO ((5293,5000,(Addr Testnet (KeyHashObj (KeyHash {unKeyHash = "dc1d2efb…"})) StakeRefNull,MaryValue (Coin 14999985199766) (MultiAsset (fromList [(PolicyID {policyID = ScriptHash "e0c90e08…"},fromList [("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030…",1),("30303030
+u11 cờ hợp lệ = false, không có kịch bản Plutus [238 byte]
+    (ConwayUtxowFailure (UtxoFailure (UtxosFailure (ValidationTagMismatch Phase2Invalid PassedUnexpectedly))) :| []))
+== Nhiều lỗi trong một giao dịch
+n1 phí 0, thừa 1 lovelace, đầu ra 1 lovelace, hết hạn, chữ ký của Bình [233 byte]
+    (ConwayUtxowFailure (UtxoFailure (OutsideValidityIntervalUTxO (ValidityInterval {invalidBefore = SNothing, invalidHereafter = SJust (SlotNo 61)}) (SlotNo 73))) :| [ConwayUtxowFailure (UtxoFailure (FeeTooSmallUTxO Mismatch (RelGTEQ) {supplied: Coin 0, expected: Coin 232})),ConwayUtxowFailure (UtxoFailure (ValueNotConservedUTxO Mismatch (RelEQ) {supplied: MaryValue (Coin 14999997199766) (MultiAsset (fromList [])), expected: MaryValue (Coin 14999997199767) (MultiAsset (fromList []))})),ConwayUtxowFailure (UtxoFailure (BabbageOutputTooSmallUTxO (((Addr Testnet (KeyHashObj (KeyHash {unKeyHash = "0fab7d8e…"})) StakeRefNull,MaryValue (Coin 1) (MultiAsset (fromList [])),NoDatum,SNothing),Coin 831830) :| []))),ConwayUtxowFailure (MissingVKeyWitnessesUTXOW (NonEmptySet (fromList [KeyHash {unKeyHash = "dc1d2efb…"}])))]))
+n2 sai ngân khố, tài khoản lạ, thiếu chữ ký [274 byte]
+    (ConwayTreasuryValueMismatch Mismatch (RelEQ) {supplied: Coin 1, expected: Coin 0} :| [ConwayWdrlNotDelegatedToDRep (KeyHash {unKeyHash = "5325a1b8…"} :| []),ConwayWithdrawalsMissingAccounts (Withdrawals {unWithdrawals = fromList [(AccountAddress {aaNetworkId = Testnet, aaId = AccountId {unAccountId = KeyHashObj (KeyHash {unKeyHash = "5325a1b8…"})}},Coin 0)]}),ConwayUtxowFailure (MissingVKeyWitnessesUTXOW (NonEmptySet (fromList [KeyHash {unKeyHash = "5325a1b8…"},KeyHash {unKeyHash = "dc1d2efb…"}])))]))
+== Được nhận
+d1 rút 0 lovelace từ tài khoản đã ủy quyền cho DRep [373 byte]
+    ĐƯỢC NHẬN
+d2 thừa chữ ký của An [302 byte]
+    ĐƯỢC NHẬN

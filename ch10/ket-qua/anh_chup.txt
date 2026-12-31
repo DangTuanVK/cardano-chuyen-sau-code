@@ -1,0 +1,42 @@
+
+== V2InMemory, 0 UTXO thêm ở genesis: dừng ở khối 172, slot 330; RSS 138 MiB
+   11.31 s  TookSnapshot, slot 97, ghi trong 0.8 ms
+   20.80 s  TookSnapshot, slot 199, ghi trong 0.9 ms
+   30.90 s  TookSnapshot, slot 298, ghi trong 0.8 ms
+   30.90 s  DeletedSnapshot
+  thư mục ledger: ['199', '298']
+    meta                 69 byte
+    state             12020 byte
+    tables              650 byte
+    meta: {"backend":"utxohd-mem","checksum":2146570388,"tablesCodecVersion":1}
+  mở lại: ReplayFromSnapshot SlotNo 298 ; số khối áp lại: 16
+  mở lại: StartedOpeningLgrDB -> OpenedLgrDB 0.005 giây; RSS 111 MiB
+
+== V2InMemory, 100000 UTXO thêm ở genesis: dừng ở khối 173, slot 332; RSS 228 MiB
+   10.87 s  TookSnapshot, slot 99, ghi trong 65.9 ms
+   21.15 s  TookSnapshot, slot 199, ghi trong 46.1 ms
+   31.15 s  TookSnapshot, slot 299, ghi trong 47.8 ms
+   31.15 s  DeletedSnapshot
+  thư mục ledger: ['199', '299']
+    meta                 69 byte
+    state             12020 byte
+    tables          7300651 byte
+    meta: {"backend":"utxohd-mem","checksum":2504297314,"tablesCodecVersion":1}
+  mở lại: ReplayFromSnapshot SlotNo 299 ; số khối áp lại: 10
+  mở lại: StartedOpeningLgrDB -> OpenedLgrDB 0.110 giây; RSS 249 MiB
+
+== V2InMemory, 200000 UTXO thêm ở genesis: dừng ở khối 171, slot 330; RSS 299 MiB
+   11.76 s  TookSnapshot, slot 99, ghi trong 151.4 ms
+   21.25 s  TookSnapshot, slot 199, ghi trong 150.9 ms
+   31.17 s  TookSnapshot, slot 299, ghi trong 170.4 ms
+   31.18 s  DeletedSnapshot
+  thư mục ledger: ['199', '299']
+    meta                 69 byte
+    state             12020 byte
+    tables         14600651 byte
+    meta: {"backend":"utxohd-mem","checksum":1320268095,"tablesCodecVersion":1}
+  mở lại: ReplayFromSnapshot SlotNo 299 ; số khối áp lại: 9
+  mở lại: StartedOpeningLgrDB -> OpenedLgrDB 0.250 giây; RSS 285 MiB
+
+== V2LSM: nút dừng, mã 1: cardano-node: setupURing: unsupported operation (Function not implemented)
+nhân Linux 4.18.0-513.18.1.el8_9.x86_64

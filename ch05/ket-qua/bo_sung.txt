@@ -1,0 +1,87 @@
+1. Đệ quy bằng tự áp và bằng tổ hợp Z, tổng 1..n
+  tự áp, n = 10: (con integer 55) | bước 216 | cpu 6055923, mem 21751 | 1691.66 lovelace
+  tự áp, n = 11: (con integer 66) | bước 236 | cpu 6630672, mem 23756 | 1848.79 lovelace
+    mỗi vòng: 20 bước, cpu 574749, mem 2005, 157.13 lovelace
+  Z, n = 10: (con integer 55) | bước 279 | cpu 7063923, mem 28051 | 2127.85 lovelace
+  Z, n = 11: (con integer 66) | bước 305 | cpu 7734672, mem 30656 | 2326.52 lovelace
+    mỗi vòng: 26 bước, cpu 670749, mem 2605, 198.67 lovelace
+  Y, n = 1, hạn mức giao dịch: LỖI HetNganSach: cpu 2640000100, mem 16500100 | bước 165000 | cpu 2640000100, mem 16500100 | 1142399.78 lovelace
+
+2. Phép thế và môi trường: x0 = 0, x(i+1) = constr 0 x(i) x(i)
+  k = 1: nút của chương trình 9, bước máy 9, cpu 144100, mem 1000 | nút của kết quả đã giải nén 3 | nút lớn nhất khi rút gọn bằng phép thế 9
+  k = 2: nút của chương trình 14, bước máy 14, cpu 224100, mem 1500 | nút của kết quả đã giải nén 7 | nút lớn nhất khi rút gọn bằng phép thế 14
+  k = 4: nút của chương trình 24, bước máy 24, cpu 384100, mem 2500 | nút của kết quả đã giải nén 31 | nút lớn nhất khi rút gọn bằng phép thế 34
+  k = 8: nút của chương trình 44, bước máy 44, cpu 704100, mem 4500 | nút của kết quả đã giải nén 511 | nút lớn nhất khi rút gọn bằng phép thế 514
+  k = 12: nút của chương trình 64, bước máy 64, cpu 1024100, mem 6500 | nút của kết quả đã giải nén 8191 | nút lớn nhất khi rút gọn bằng phép thế 8194
+  k = 64: nút của chương trình 324, bước máy 324, cpu 5184100, mem 32500 | nút của kết quả đã giải nén 36893488147419103231 | nút lớn nhất khi rút gọn bằng phép thế -
+
+3. Kích thước đối số
+  integer 0: 1
+  integer 2^64 - 1: 1
+  integer 2^64: 2
+  bytestring rỗng: 1
+  bytestring 28 byte: 4
+  bytestring 32 byte: 4
+  list 5 số: 5
+  unit: 1
+  data I 5: 5
+  data B 28 byte: 8
+  data Constr 0 []: 4
+  data Constr 0 [I 5, B 28 byte]: 17
+  kích thước danh sách data 1000 số: 5004 | equalsData nhỏ-nhỏ (1361891, 1) nhỏ-lớn (1361891, 1) lớn-lớn (137402264, 1) | serialiseData lớn (1068368754, 10008)
+  equalsByteString 32-32: (29055, 1) 32-28: (29055, 1) 32-29: (29055, 1)
+
+4. Chia số nguyên
+  17, 5: divide 3, mod 2, quotient 3, remainder 2
+  -17, 5: divide -4, mod 3, quotient -3, remainder -2
+  17, -5: divide -4, mod -3, quotient -3, remainder 2
+  -17, -5: divide 3, mod -2, quotient 3, remainder -2
+  kích thước 1, 1: divide 132341/1, quotient 132341/1, mod 132341/1
+  kích thước 16, 1: divide 187016/15, quotient 187016/15, mod 187016/1
+  kích thước 1, 16: divide 187016/1, quotient 85848/1, mod 187016/16
+  kích thước 16, 16: divide 297491/1, quotient 297491/1, mod 297491/16
+  kích thước 256, 1: divide 4550216/255, quotient 4550216/255, mod 4550216/1
+  kích thước 256, 128: divide 21944771/128, quotient 21944771/128, mod 21944771/128
+  kích thước 256, 256: divide 10100291/1, quotient 10100291/1, mod 10100291/256
+  kích thước 1, 256: divide 4550216/1, quotient 85848/1, mod 4550216/256
+
+5. Tính lại hoặc gán biến, t = unIData d (3 bước)
+  dùng 2 lần, tính lại: (con integer 10) | bước 12 | cpu 334796, mem 1366 | 102.96 lovelace
+  dùng 2 lần, gán biến: (con integer 10) | bước 13 | cpu 330052, mem 1434 | 106.54 lovelace
+    gán biến trừ tính lại: 3.58 lovelace
+  dùng 3 lần, tính lại: (con integer 15) | bước 18 | cpu 552748, mem 2000 | 155.25 lovelace
+  dùng 3 lần, gán biến: (con integer 15) | bước 17 | cpu 495260, mem 1836 | 141.65 lovelace
+    gán biến trừ tính lại: -13.61 lovelace
+  dùng 4 lần, tính lại: (con integer 20) | bước 24 | cpu 770700, mem 2634 | 207.55 lovelace
+  dùng 4 lần, gán biến: (con integer 20) | bước 21 | cpu 660468, mem 2238 | 176.75 lovelace
+    gán biến trừ tính lại: -30.80 lovelace
+  phí của unIData: 3.3420424 | một bước máy: 6.9236
+
+6. Bình phương liên tiếp từ 2: sau k lần được 2^(2^k)
+  k = 6: (con unit ()) | bước 46 | cpu 1281818, mem 4712 | 364.30 lovelace
+  k = 7: (con unit ()) | bước 53 | cpu 1486328, mem 5416 | 419.67 lovelace
+  k = 10: (con unit ()) | bước 74 | cpu 2153315, mem 7550 | 590.89 lovelace
+  k = 16: (con unit ()) | bước 116 | cpu 185776697, mem 13778 | 14189.49 lovelace
+  k = 17: (con unit ()) | bước 123 | cpu 731253506, mem 16528 | 53677.04 lovelace
+  k = 18: (con unit ()) | bước 130 | cpu 2910426059, mem 21326 | 211072.23 lovelace
+  k = 19: LỖI LoiChay: số nguyên vượt giới hạn | bước 136 | cpu 2908346059, mem 8326 | 210172.16 lovelace
+  k = 18, cộng thêm 0: LỖI LoiChay: số nguyên vượt giới hạn | bước 134 | cpu 2908346059, mem 8326 | 210172.16 lovelace
+  k = 17, cộng thêm 0: (con unit ()) | bước 130 | cpu 732326874, mem 19278 | 53913.11 lovelace
+  một phép nhân 1025 x 1025 từ: 545364809 cpu
+  một phép nhân 2049 x 2049 từ: 2179060553 cpu
+  một phép nhân 4097 x 4097 từ: 8711717705 cpu
+
+7. flat: số tự nhiên, số nguyên, chuỗi byte
+  số tự nhiên 1: 00000001
+  số tự nhiên 127: 01111111
+  số tự nhiên 128: 10000000 00000001
+  số tự nhiên 300: 10101100 00000010
+  số nguyên 0: 00000000
+  số nguyên -1: 00000001
+  số nguyên 1: 00000010
+  số nguyên -2: 00000011
+  số nguyên 150: 10101100 00000010
+  số nguyên -150: 10101011 00000010
+  lam x x: 010100200101 | 00000001 00000001 00000000 00100000 00000001 00000001
+  300 byte 0xab: độ dài mã 309
+  lam x x, chỉ số ghi bằng hai nhóm: 01010020810001 | giải mã: (lam x x) | mã lại trùng: False

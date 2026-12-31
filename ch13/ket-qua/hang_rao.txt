@@ -1,0 +1,12 @@
+Hiến pháp của mạng thử khai kịch bản bbc10750bbee9d5a07bbfb58b4bad6b73d3187b09bf4618a22433c28; kịch bản dài 319 byte, mã băm tính bằng Python khớp
+  nOpt = 20, trong khoảng [5, 50]: CHẤP NHẬN
+  nOpt = 60: kịch bản từ chối (pha 2)
+  nOpt = 50, đúng biên: CHẤP NHẬN
+  minPoolCost = 0, kịch bản không xét tham số này: CHẤP NHẬN
+  nOpt = 20, không ghi mã băm hàng rào: InvalidGuardrailsScriptHash + ExtraRedeemers + ExtraneousScriptWitnessesUTXOW
+  nOpt = 20, thiếu redeemer: MissingRedeemers
+  chi 4000 ADA: CHẤP NHẬN
+  chi 3000 + 3000 ADA trong một đề xuất: kịch bản từ chối (pha 2)
+  hai đề xuất, mỗi đề xuất 3000 ADA: CHẤP NHẬN
+  hiến pháp mới bỏ kịch bản, và đề xuất thông tin, không kèm kịch bản: CHẤP NHẬN
+Số đề xuất đang mở: 8

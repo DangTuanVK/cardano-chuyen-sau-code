@@ -1,0 +1,45 @@
+A. trạng thái sau 120 khối (giây kể từ lúc hệ thống bắt đầu)
+máy 0: kết nối 0.00, bắt tay 0.00, KeepAlive 0.01
+máy 1: kết nối 0.00, bắt tay 0.00, KeepAlive 0.00
+máy 2: kết nối 0.00, bắt tay 0.00, KeepAlive 0.00, Init 0.01, FindIntersect 0.01, RequestNext 0.01
+máy 3: không có kết nối
+máy 4: kết nối 0.00, bắt tay 0.00, KeepAlive 0.01, Init 0.01, FindIntersect 0.01, RequestNext 0.01
+máy 5: không có kết nối
+ProposeVersions của nút: {14: [42, False, 0, False], 15: [42, False, 0, False]}
+B. gửi một giao dịch vào nút bằng cardano-cli (lệnh mất 11 ms)
+máy 0: không nhận gì
+máy 1: không nhận gì
+máy 2: ReplyTxIds mã 9ad8d00d2bbc..., cỡ 207, 0.0 ms; ReplyTxs thân 201 byte, 0.3 ms
+máy 3: không nhận gì
+máy 4: ReplyTxIds mã 9ad8d00d2bbc..., cỡ 207, 0.0 ms; ReplyTxs thân 201 byte, 0.2 ms
+máy 5: không nhận gì
+C. ngắt máy 2 khi đỉnh chuỗi là khối 125: máy 1 nhận FindIntersect sau 1002 ms, 12 điểm
+   số khối của các điểm: 128 127 126 125 123 120 115 107 94 73 39 gốc
+   khoảng lùi so với điểm đầu: 0 1 2 3 5 8 13 21 34 55 89
+   máy 1: Init +1002 ms; FindIntersect +1002 ms
+   máy 2: đóng +0 ms
+   máy 5: kết nối +1003 ms; bắt tay +1004 ms
+D. nhật ký bộ điều khiển (Net.PeerSelection), 3 giây sau khi ngắt
+     1000.9 ms  MonitoringResult
+     1000.9 ms  StatusChanged
+     1001.0 ms  DemoteLocalAsynchronous
+     1001.1 ms  GovernorState
+     1001.1 ms  BigLedgerPeersRequest
+     1001.2 ms  GovernorState
+     1001.3 ms  PromoteWarmLocalPeers
+     1001.3 ms  StatusChanged
+     1001.4 ms  GovernorState
+     1001.4 ms  PromoteWarmDone
+     1001.5 ms  GovernorState
+     1001.9 ms  BigLedgerPeersResults
+     1001.9 ms  GovernorState
+     1002.7 ms  MonitoringResult
+     1002.7 ms  PeerHotDuration
+     1002.7 ms  StatusChanged
+     1002.8 ms  DemoteLocalAsynchronous
+     1002.9 ms  GovernorState
+     1003.0 ms  PromoteColdLocalPeers
+     1003.4 ms  GovernorState
+     1004.0 ms  StatusChanged
+     1004.1 ms  PromoteColdDone
+     1004.1 ms  GovernorState

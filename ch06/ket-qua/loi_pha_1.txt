@@ -1,0 +1,53 @@
+[1] Datum
+    V2, đầu ra chỉ có mã băm datum, không kèm datum
+        MissingRequiredDatums
+    V3, đầu ra chỉ có mã băm datum, không kèm datum
+        MissingRequiredDatums
+    V2, đầu ra không có gì về datum
+        UnspendableUTxONoDatumHash
+    kèm datum không ai cần
+        NotAllowedSupplementalDatums
+    V3, đầu ra không có gì về datum
+        ValidationTagMismatch PassedUnexpectedly
+
+[2] Redeemer và kịch bản
+    thiếu redeemer
+        CollectErrors: NoRedeemer + ScriptIntegrityHashMismatch + MissingRedeemers
+    thừa redeemer cho một lần đúc không có
+        CollectErrors: BadTranslation RedeemerPointerPointsToNothing + ExtraRedeemers
+    không kèm kịch bản
+        ScriptIntegrityHashMismatch + ExtraRedeemers + MissingScriptWitnessesUTXOW
+    V2, kịch bản đọc từ đầu ra được tham chiếu, datum gắn trực tiếp
+        ValidationTagMismatch PassedUnexpectedly
+
+[3] Mã toàn vẹn kịch bản
+    tính với mô hình chi phí V3 lệch một hệ số
+        ScriptIntegrityHashMismatch
+        đúng ra phải là 99090e2bbc0d8354 | dạng byte nút gửi kèm có trong lỗi: True
+
+[4] Ngữ cảnh không dựng được (CollectErrors)
+    V1, đầu vào có datum gắn trực tiếp
+        CollectErrors: BadTranslation InlineDatumsNotSupported
+    V1, tham chiếu một đầu ra có datum gắn trực tiếp
+        CollectErrors: BadTranslation InlineDatumsNotSupported
+    V1, tham chiếu một đầu ra có kịch bản đính kèm
+        ValidationTagMismatch PassedUnexpectedly
+    V2, giao dịch có khoản đóng góp ngân khố
+        CollectErrors: BadTranslation TreasuryDonationFieldNotSupported
+    V3, giao dịch có khoản đóng góp ngân khố
+        ValidationTagMismatch PassedUnexpectedly
+    V3, một đầu ra vừa bị tiêu vừa được tham chiếu
+        CollectErrors: BadTranslation ReferenceInputsNotDisjointFromInputs
+    V1, đầu vào có datum gắn trực tiếp, cờ = false
+        CollectErrors: BadTranslation InlineDatumsNotSupported
+
+[5] Khoảng hiệu lực
+    epoch 4000 slot, 3k/f = 300 slot, slot hiện tại nằm trong epoch 0 | cờ = false để giao dịch qua pha gom ngữ cảnh vẫn không vào khối
+    kịch bản V3, cận trên = slot hiện tại + 2000
+        ValidationTagMismatch PassedUnexpectedly
+    kịch bản V3, cận trên = slot hiện tại + 6000
+        CollectErrors: BadTranslation TimeTranslationPastHorizon
+    kịch bản V3, cận trên = slot hiện tại + 1000000000
+        CollectErrors: BadTranslation TimeTranslationPastHorizon
+    không có kịch bản, cận trên = slot hiện tại + 1000000000
+        nhận

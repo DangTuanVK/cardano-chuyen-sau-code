@@ -1,0 +1,44 @@
+address build	136	ch01 ch03 ch04 ch05 ch06 ch07 ch08 ch09 ch10 ch11 ch12 ch13 ch14	--payment-script-file --payment-verification-key-file --stake-verification-key-file
+address key-hash	1	ch03	--payment-verification-key-file
+byron genesis print-genesis-hash	20	ch10 ch11	--genesis-json
+compatible babbage governance action create-protocol-parameters-update	1	ch10	--epoch --genesis-verification-key-file --out-file --protocol-major-version --protocol-minor-version
+compatible babbage transaction signed-transaction	1	ch10	--fee --out-file --signing-key-file --tx-in --tx-out --update-proposal-file
+conway address key-gen	1	ch02	--signing-key-file --verification-key-file
+conway address key-hash	1	ch02	--payment-verification-key-file
+conway governance action create-protocol-parameters-update	1	ch13	--anchor-data-hash --anchor-url --deposit-return-stake-key-hash --governance-action-deposit --number-of-pools --out-file --testnet
+conway governance vote create	5	ch13	--cc-hot-key-hash --drep-key-hash --governance-action-index --governance-action-tx-id --no --out-file --yes
+conway node issue-op-cert	7	ch09	--cold-signing-key-file --kes-period --kes-verification-key-file --operational-certificate-issue-counter-file --out-file
+conway node key-gen-KES	8	ch02 ch09	--signing-key-file --verification-key-file
+conway node new-counter	7	ch09	--cold-verification-key-file --counter-value --operational-certificate-issue-counter-file
+conway query constitution	2	ch13	--output-json
+conway query drep-stake-distribution	8	ch13	--all-dreps --output-json
+conway query gov-state	6	ch13	--output-json
+conway query leadership-schedule	2	ch09	--current --genesis --output-json --stake-pool-id --vrf-signing-key-file
+conway query ledger-state	151	ch04 ch06 ch12 ch13	--output-json --output-text
+conway query protocol-parameters	18	ch01 ch03 ch04 ch06 ch07 ch13 ch14	
+conway query protocol-state	189	ch09	
+conway query stake-snapshot	1	ch09	--all-stake-pools
+conway query tx-mempool info	17	ch04	
+conway stake-pool id	4	ch09	--cold-verification-key-file --output-hex
+conway transaction build	42	ch01 ch03 ch04 ch05 ch13	--change-address --invalid-hereafter --mint --mint-redeemer-value --mint-script-file --out-file --proposal-file --read-only-tx-in-reference --spending-plutus-script-v3 --spending-reference-tx-in-inline-datum-present --spending-reference-tx-in-redeemer-value --spending-tx-in-reference --tx-in --tx-in-collateral --tx-in-inline-datum-present --tx-in-redeemer-value --tx-in-script-file --tx-out --tx-out-inline-datum-value --tx-out-reference-script-file --vote-file --witness-override
+conway transaction build-raw	467	ch02 ch03 ch05 ch10 ch11	--fee --invalid-hereafter --mint --mint-script-file --out-file --protocol-params-file --read-only-tx-in-reference --tx-in --tx-in-collateral --tx-in-execution-units --tx-in-redeemer-value --tx-in-script-file --tx-out
+conway transaction calculate-min-required-utxo	10	ch03	--protocol-params-file --tx-out --tx-out-datum-hash --tx-out-inline-datum-value --tx-out-reference-script-file
+conway transaction calculate-plutus-script-cost online	24	ch07	--tx-file
+conway transaction policyid	2	ch03	--script-file
+conway transaction sign	497	ch01 ch02 ch03 ch04 ch05 ch10 ch11 ch13	--mainnet --out-file --signing-key-file --tx-body-file
+conway transaction submit	872	ch01 ch03 ch04 ch05 ch06 ch07 ch10 ch11 ch12 ch13 ch14	--tx-file
+conway transaction txid	497	ch01 ch02 ch03 ch04 ch05 ch10 ch11 ch13	--output-text --tx-file
+debug transaction view	3	ch01	--tx-body-file --tx-file
+dijkstra query ledger-state	1	ch14	--output-json
+dijkstra query protocol-parameters	4	ch14	
+dijkstra query stake-address-info	11	ch14	--address
+dijkstra transaction submit	61	ch14	--tx-file
+hash anchor-data	1	ch13	--file-text
+hash genesis-file	19	ch10 ch11	--genesis
+key derive-from-mnemonic	6	ch02	--account-number --cc-cold-key --cc-hot-key --drep-key --key-output-bech32 --mnemonic-from-file --payment-key-with-number --signing-key-file --stake-key-with-number
+latest transaction submit	1	ch10	--tx-file
+query era-history	286	ch10 ch14	--out-file
+query protocol-parameters	1	ch05	
+query tip	10443	ch01 ch03 ch04 ch05 ch06 ch07 ch08 ch09 ch10 ch11 ch12 ch13 ch14	
+query tx-mempool info	4	ch14	
+query utxo	1106	ch01 ch03 ch04 ch05 ch06 ch07 ch10 ch11 ch12 ch13 ch14	--address --output-json --tx-in --whole-utxo

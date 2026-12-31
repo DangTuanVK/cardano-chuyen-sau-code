@@ -1,0 +1,27 @@
+Ví dụ bốn pool: T_inf = 1 500 000, dự trữ 500 000, T = 1 000 000, rho = 0,02, tau = 0,2, a0 = 0,25, n_opt = 4, phí 1000, 90/100 khối
+dr1 = 9000, quỹ 10000, dt1 = 2000, R = 8000, R/(1+a0) = 6400
+  A: sigma 0.3, s 0.05, sigma_a 3/8, beta 36/90, hiệu suất 1.0667, tối đa 1680, thưởng 1792, điều hành 452, các thành viên 1339, trên 1000 cổ phần 5.356
+  B: sigma 0.2, s 0.1, sigma_a 1/4, beta 18/90, hiệu suất 0.8000, tối đa 1395, thưởng 1116, điều hành 633, các thành viên 482, trên 1000 cổ phần 4.820
+  C: sigma 0.2, s 0.02, sigma_a 1/4, beta 27/90, hiệu suất 1.2000, tối đa 0, thưởng 0, điều hành 0, các thành viên 0, trên 1000 cổ phần 0.000
+  D: sigma 0.1, s 0.0, sigma_a 1/8, beta 9/90, hiệu suất 0.8000, tối đa 640, thưởng 512, điều hành 120, các thành viên 391, trên 1000 cổ phần 3.910
+tổng trả 3417; trả lại dự trữ 4583; deltaR = -4417; deltaT = 2000; phí -1000; tổng 0; dự trữ mới 495583; T mới 1004417
+cận: R·Ta/T = 6400
+
+Hàm f(sigma, s) với z0 = 0,25, a0 = 0,25, R = 8000: s=0: (0.0,0) (0.05,320) (0.1,640) (0.15,960) (0.2,1280) (0.25,1600) (0.3,1600) (0.35,1600); s=0.05: (0.05,323) (0.1,662) (0.15,1001) (0.2,1340) (0.25,1680) (0.3,1680) (0.35,1680); s=0.1: (0.1,665) (0.15,1030) (0.2,1395) (0.25,1760) (0.3,1760) (0.35,1760); s=0.25: (0.25,2000) (0.3,2000) (0.35,2000)
+
+Lợi suất thành viên sau phí 100 và biên 5%, cam kết 0,05, trên mỗi 1% cổ phần: (5,42.37) (7,48.59) (10,53.39) (15,57.06) (20,58.90) (25,60.04) (30,50.03) (40,37.52) (50,30.02)
+
+Một pool mạng chính (số tròn): R = 14 200 000 ADA, T = 38 500 000 000, n_opt = 500, a0 = 0,3, hiệu suất 1
+  cổ phần 1000000 ADA: thưởng 283.82 ADA, lợi suất thành viên mỗi epoch 0.01115%, một năm (73 epoch, có ghép) 0.818%
+  cổ phần 3000000 ADA: thưởng 851.47 ADA, lợi suất thành viên mỗi epoch 0.02226%, một năm (73 epoch, có ghép) 1.638%
+  cổ phần 10000000 ADA: thưởng 2838.26 ADA, lợi suất thành viên mỗi epoch 0.02615%, một năm (73 epoch, có ghép) 1.927%
+  cổ phần 77000000 ADA: thưởng 21854.67 ADA, lợi suất thành viên mỗi epoch 0.02760%, một năm (73 epoch, có ghép) 2.035%
+  pool bão hòa: cam kết 0: 21846.15; 1 triệu: 21931.27 (+0.390%); 77 triệu: 28400.00 (+30.00%)
+
+Trả lời bài tập
+  dự trữ giảm nửa: đủ rho 0,003 230.7 epoch; phần trả lại 57% của R: giảm mỗi epoch 0.1632%, 424 epoch
+  chuyển 50 000 cổ phần từ A sang D, hiệu suất coi như bằng 1:
+  A 300000: tối đa 1680, thành viên trên 1000 cổ phần 5.003
+  A 250000: tối đa 1680, thành viên trên 1000 cổ phần 6.004
+  D 100000: tối đa 640, thành viên trên 1000 cổ phần 5.130
+  D 150000: tối đa 960, thành viên trên 1000 cổ phần 5.447

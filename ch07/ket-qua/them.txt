@@ -1,0 +1,40 @@
+[1] kịch bản bổ sung, byte: {'chung_nhan': 3015, 'duyet_chon': 833, 'duyet_het': 769, 'khoa': 176, 'khong_dot': 2984}
+[2] ky_quy theo mức vết
+    silent                            1538 byte  1515 nút   0 lần nhắc hàm trace
+    compact                           1538 byte  1515 nút   0 lần nhắc hàm trace
+    verbose                           2914 byte  1864 nút   1 lần nhắc hàm trace
+    verbose, chỉ vết của người viết   2308 byte  1742 nút   1 lần nhắc hàm trace
+[3] kịch bản khóa của tach.ak, 178 nút, viết lại cho dễ đọc (tên biến do chương trình đặt):
+fn(ma_d) {
+fn(c) {
+let tail = tailList
+let head = headList
+let cons = mkCons
+let chooseList = chooseList
+let snd = sndPair
+let fst = fstPair
+let ifThenElse = ifThenElse
+let ma = unBData(ma_d)
+ifThenElse(let truong = snd(unConstrData(c))
+let sau = tail(truong)
+let rdm = head(sau)
+let muc_dich = head(tail(sau))
+ifThenElse(equalsInteger(1, fst(unConstrData(muc_dich))), let f_md = snd(unConstrData(muc_dich))
+let khoa_tk = constrData(1, cons(bData(ma), []))
+let chua_dung1 = head(f_md)
+let chua_dung2 = head(tail(f_md))
+let tim_ = fn(tim) {
+fn(ds) {
+chooseList(ds, False, ifThenElse(equalsData(khoa_tk, fst(head(ds))), True, tim(tim, tail(ds))))
+}
+}
+let rut = unMapData(head(tail(tail(tail(tail(tail(tail(snd(unConstrData(head(truong)))))))))))
+tim_(tim_, rut), error), (), error(error))
+}
+}
+[4] đột biến ở biên: phép thử hỏng trong bộ 14 phép thử | trong tám ca biên
+    bản gốc           không có | không có
+    Giao: u < H       không có | giao_dung_han
+    Huy: l >= H       không có | huy_dung_han
+    KhieuNai: u < h   không có | khieu_nai_dung_han
+    HetKiem: l >= h   không có | het_kiem_dung_han

@@ -1,0 +1,14 @@
+epoch 1: 4 người hoạt động; so với nút: khớp; 
+  c1 và c2 khai chung khóa n1; c3 bỏ phiếu bằng n3, sau đó khai khóa n3b
+  n3 bỏ phiếu sau khi bị thay: VotersDoNotExist + UnelectedCommitteeVoters
+epoch 2: 4 người hoạt động; so với nút: khớp; w1 2/4 chưa, w2 2/4 chưa, w3 1/2 chưa, w4 2/4 chưa, w5 0/4 chưa
+  c3 khai lại n3
+epoch 3: 4 người hoạt động; so với nút: khớp; w1 2/4 chưa, w2 3/4 DUYỆT, w3 2/2 DUYỆT, w4 2/3 DUYỆT, w5 1/4 chưa
+  c2 khai khóa riêng n2
+epoch 4: 4 người hoạt động; so với nút: khớp; w1 1/4 chưa, w5 1/4 chưa
+epoch 5: 3 người hoạt động; so với nút: khớp; w1 1/3 chưa, w5 1/3 chưa
+  c3 từ chức; n2 thuận w1
+epoch 6: 2 người hoạt động; so với nút: khớp; w1 2/2 DUYỆT, w5 0/2 chưa
+  c2 từ chức; đề xuất w6, n1 thuận
+epoch 7: 1 người hoạt động; so với nút: khớp; w5 0/1 chưa (không đủ người), w6 1/1 chưa (không đủ người)
+epoch 8: 1 người hoạt động; so với nút: khớp; w5 0/1 chưa (không đủ người), w6 1/1 chưa (không đủ người)

@@ -1,4 +1,5 @@
 """Mã hóa và giải mã CBOR (RFC 8949), đủ cho giao dịch và khối Cardano. giai() trả thêm vị trí byte để cắt đúng byte gốc."""
+import struct
 class Tag:
     def __init__(s, so, gt): s.so, s.gt = so, gt
     def __repr__(s): return f'Tag({s.so}, {s.gt!r})'
@@ -25,6 +26,7 @@ def giai(b, i=0):
     loai, m = b[i] >> 5, b[i] & 31; i += 1
     if loai == 7:
         if m in (20, 21, 22): return {20: False, 21: True, 22: None}[m], i
+        if m in (25, 26, 27): k = 1 << m - 24; return struct.unpack({2: '>e', 4: '>f', 8: '>d'}[k], b[i:i + k])[0], i + k
         raise ValueError('chưa hỗ trợ')
     if m < 24: n = m
     elif m < 28: k = 1 << m - 24; n = int.from_bytes(b[i:i + k], 'big'); i += k

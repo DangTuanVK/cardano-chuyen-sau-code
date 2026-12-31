@@ -1,0 +1,19 @@
+[1] Ổ cắm cục bộ
+    redeemer 41, cờ = true: ValidationTagMismatch FailedUnexpectedly
+    redeemer 42, cờ = false: ValidationTagMismatch PassedUnexpectedly
+
+[2] Giao thức nút--nút: redeemer 41, cờ = true, 509 byte
+    bắt tay: nút chọn phiên bản 14
+    nút hỏi mã: chờ=True, đã nhận 0, xin 3
+    nút xin 1 thân
+    nút hỏi mã: chờ=False, đã nhận 0, xin 3
+    nút hỏi mã: chờ=True, đã nhận 1, xin 3
+    trong tập UTXO: thế chấp không | đầu vào kịch bản có | đầu ra thường không | đầu ra hoàn có
+
+[3] Giao thức nút--nút: redeemer 42, cờ = false, 509 byte
+    bắt tay: nút chọn phiên bản 14
+    nút hỏi mã: chờ=True, đã nhận 0, xin 3
+    nút xin 1 thân
+    nút hỏi mã: chờ=False, đã nhận 0, xin 3
+    nút hỏi mã: chờ=True, đã nhận 1, xin 3
+    trong tập UTXO: thế chấp có | đầu vào kịch bản không | đầu ra thường có | đầu ra hoàn không

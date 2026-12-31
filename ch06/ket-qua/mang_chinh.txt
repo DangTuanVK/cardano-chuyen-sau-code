@@ -1,0 +1,9 @@
+khối 14397094 14398093 | 30/12/2026 17:41:03 đến 30/12/2026 23:27:43 UTC
+giao dịch: 7695 | có redeemer: 2954 | cờ hợp lệ = false: 0
+số đầu vào thế chấp của giao dịch có redeemer: {1: 2883, 2: 5, 3: 66} | có thế chấp mà không có redeemer: 0
+có đầu ra hoàn (khóa 16): 2542 | trong đó mang token: 71 | có tổng thế chấp (khóa 17): 2542 | có cả hai: 2542
+tổng thế chấp / phí: nhỏ nhất 1.5000, trung vị 8.2746, lớn nhất 26.10; dưới 1,51: 765
+tổng thế chấp đúng bằng mức nhỏ nhất ⌈1,5 · phí⌉: 756 | hơn mức đó 1 lovelace: 9 | giá trị hay gặp nhất: [(5000000, 1483), (2000000, 188), (343248, 102)]
+phân bố tổng thế chấp / phí: [1.5; 1.6): 801, [1.6; 2): 3, [2; 3): 0, [3; 4): 12, [4; 6): 190, [6; 8): 249, [8; 10): 231, [10; 15): 178, [15; 30): 878
+giao dịch kèm kịch bản trong nhân chứng: 1077 | không kèm, chỉ dựa vào đầu ra tham chiếu hoặc bị tiêu: 1877
+số redeemer mỗi giao dịch: trung vị 1.0 , lớn nhất 30

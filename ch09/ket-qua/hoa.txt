@@ -1,0 +1,25 @@
+6 mạng ba nút, f = 0,1; 21 lần nối lại khi hai đỉnh khác nhau có cùng số khối và không có khối mới trong 0,45 giây sau đó
+bỏ qua: có khối mới trước khi đo xong: 5, không gặp cặp bằng nhau trong 8 giây: 28
+số khối  slot A  slot C  cách  VRF nhỏ hơn  sau khi nối: nút 1, 2, 3 giữ  theo luật
+     15     192     189     3            A                            A A A      A A A
+     30     365     368     3            A                            A A A      A A A
+      8     105     110     5            C                            C C C      C C C
+     11     137     130     7            C                            A A C      A A C
+     28     334     327     7            C                            A A C      A A C
+     19     275     267     8            C                            A A C      A A C
+     17     239     247     8            C                            A A C      A A C
+     32     465     474     9            A                            A A C      A A C
+     34     506     515     9            A                            A A C      A A C
+     23     351     341    10            C                            A A C      A A C
+     30     386     397    11            A                            A A C      A A C
+      4      79      68    11            A                            A A C      A A C
+     37     529     540    11            A                            A A C      A A C
+     39     567     580    13            C                            A A C      A A C
+     13     175     160    15            A                            A A C      A A C
+     25     396     381    15            C                            A A C      A A C
+      8      81      98    17            C                            A A C      A A C
+     37     550     524    26            C                            A A C      A A C
+     13     164     190    26            A                            A A C      A A C
+      9     134     105    29            A                            A A C      A A C
+     15     237     271    34            A                            A A C      A A C
+khớp luật: 21/21; ngoài cửa sổ còn tách: 18, trong cửa sổ hội tụ: 3

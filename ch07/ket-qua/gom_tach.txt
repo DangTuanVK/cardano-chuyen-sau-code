@@ -1,0 +1,16 @@
+byte: khóa 211 | duyệt 769 | duyệt theo redeemer 833
+[1] n | mem, cpu, byte (khóa và duyệt đính kèm giao dịch) | mem của mỗi lần chạy khóa | mem của lần duyệt
+  1 |    102593    39699979   1458 | [17997] | 84596
+  2 |    175858    69598468   1594 | [17997] | 139864
+  5 |    395653   159293935   2002 | [17997] | 305668
+  8 |    615448   248989402   2410 | [17997] | 471472
+ 12 |    908508   368583358   2954 | [17997] | 692544
+ 16 |   1201568   488177314   3498 | [17997] | 913616
+ 20 |   1494628   607771270   4042 | [17997] | 1134688
+gửi thật 20 đơn: nhận
+[2] Bản duyệt theo redeemer: Mai lấy tiền của hai đơn, redeemer chỉ một kịch bản không có mặt trong giao dịch
+    redeemer ghi đúng kịch bản khóa     từ chối, ValidationTagMismatch FailedUnexpectedly
+    redeemer ghi một mã băm khác        NHẬN
+[3] Trả hai đơn và mua một món ở chợ (gắn nhãn) trong cùng giao dịch, đủ ba khoản trả
+    chỉ trả hai đơn                     nhận
+    thêm món hàng ở chợ                 từ chối, ValidationTagMismatch FailedUnexpectedly

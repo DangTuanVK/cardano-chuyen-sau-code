@@ -1,0 +1,11 @@
+k = 5, f = 0.2; mỗi pool giữ 1/3 cổ phần
+
+Lần 1: nối lại khi cả hai nhánh có khối riêng, nhánh dài nhất chưa tới k khối
+  trước khi cắt, số khối riêng của nút 1: 0, của nút 3: 0
+  cắt 2.3 giây; hai nhánh tách sau khối số 26, dài 3 khối (nút 1, 2) và 3 khối (nút 3)
+  sau 8 giây: cùng một chuỗi, khối chung cuối là 45; số khối của nhánh cũ mà nút 1, 2, 3 đã bỏ: [0, 0, 3]
+
+Lần 2: nối lại khi cả hai nhánh dài hơn k khối
+  trước khi cắt, số khối riêng của nút 1: 0, của nút 3: 0
+  cắt 9.8 giây; hai nhánh tách sau khối số 47, dài 14 khối (nút 1, 2) và 8 khối (nút 3)
+  sau 20 giây: vẫn khác chuỗi, tách sau khối số 47, dài 38 và 25 khối; số khối đã bỏ: [0, 0, 0]

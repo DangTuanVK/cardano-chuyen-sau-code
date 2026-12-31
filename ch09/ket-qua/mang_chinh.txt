@@ -1,0 +1,10 @@
+10000 khối kế tiếp, từ 14388876 tới 14398875, epoch 676..677; băm khối cha nối liền: True
+khoảng cách slot trung bình 20.42; lý thuyết 1/f = 20
+  cách nhau <=  1 slot: 4.62%, lý thuyết 5.00%
+  cách nhau <=  5 slot: 21.65%, lý thuyết 22.62%
+  cách nhau <= 20 slot: 63.40%, lý thuyết 64.15%
+  cách nhau <= 60 slot: 95.27%, lý thuyết 95.39%
+khoảng cách lớn nhất: 184 slot; 3k/f = 129600
+806 pool tạo khối; bộ đếm chứng chỉ: nhỏ nhất 0, trung vị 25, lớn nhất 1660589517
+bộ đếm tăng đúng 1 trong đoạn này: 24 lần, tăng hơn 1: 0, giảm: 0
+phiên bản giao thức trong header: {11: 10000}

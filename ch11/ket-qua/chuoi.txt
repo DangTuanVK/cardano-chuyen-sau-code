@@ -1,0 +1,36 @@
+[1] Bắt tay: AcceptVersion phiên bản 15 dữ liệu [42, True, 0, False]
+
+[2] Đồng bộ từ genesis, mỗi lần một yêu cầu
+  IntersectFound     43 byte, đỉnh của nút: khối 125
+  RequestNext thứ 1 -> RollBackward     43 byte  830380828218...
+  RequestNext thứ 2 -> RollForward     863 byte  83028206d818...
+  RequestNext thứ 3 -> RollForward     896 byte  83028206d818...
+  RequestNext thứ 128 -> AwaitReply        2 byte  8101...
+  126 header, khối 0..125, mọi header trỏ đúng băm của header trước; header dài 814 tới 849 byte
+
+[3] Chờ khối mới (nút giữ lượt gửi)
+  RollForward khối 126 ở slot 256, chờ     50 ms; yêu cầu kế tiếp -> AwaitReply
+  RollForward khối 127 ở slot 257, chờ    108 ms; yêu cầu kế tiếp -> AwaitReply
+  RollForward khối 128 ở slot 258, chờ     92 ms; yêu cầu kế tiếp -> AwaitReply
+
+[4] block-fetch: một yêu cầu cho cả đoạn
+  RequestRange(khối 0, khối 99) -> StartBatch, 100 lần Block, BatchDone; băm header trong khối khớp chain-sync: True
+  RequestRange với băm không có thật -> NoBlocks
+
+[5] Tìm giao điểm (kết nối mới)
+  danh sách rỗng               -> IntersectNotFound
+  chỉ một điểm lạ              -> IntersectNotFound
+  điểm lạ, khối 50, khối 10    -> IntersectFound khối 50
+  khối 10, khối 50             -> IntersectFound khối 10
+  RequestNext ngay sau đó        -> RollBackward khối 10
+
+[6] Gửi dồn: 100 header, trễ mỗi chiều d; w là số yêu cầu tối đa đang chờ trả lời
+  d (ms)    w   thời gian (ms)   100/w vòng x 2d (ms)
+  10        1         2072             2000
+  10        5          417              400
+  10       20          106              100
+  10      100           25               20
+  25        1         5074             5000
+  25        5         1018             1000
+  25       20          255              250
+  25      100           54               50

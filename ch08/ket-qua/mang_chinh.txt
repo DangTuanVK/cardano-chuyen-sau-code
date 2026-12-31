@@ -1,0 +1,8 @@
+Epoch 677, đọc ngày 31/12/2026: 2661 pool có cổ phần, tổng 21.447 tỷ ADA
+  pool lớn nhất 0.568% , 10 pool đầu 4.15%, số pool ít nhất để vượt 50%: 156
+Mỗi slot: trống 0.950000; một pool trúng 0.048731; từ hai pool 0.001269
+  trong các slot hoạt động, tỷ lệ slot có từ hai pool trúng: 2.54%; số slot như vậy mỗi epoch: 548
+  số khối được tạo kỳ vọng mỗi epoch 22157, số slot hoạt động kỳ vọng 21600
+
+Số khối trên chuỗi, 60 epoch 617..676: trung bình 21269.7, nhỏ nhất 20817, lớn nhất 21595, độ lệch chuẩn 187.9
+  so với kỳ vọng 21600 ± 143.2: tỷ lệ 0.9847; mật độ 0.04924 khối mỗi slot

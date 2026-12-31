@@ -1,0 +1,14 @@
+Máy siêng: 247 chỉ thị tiến, 43 chỉ thị lùi (không tính lần lùi về genesis lúc mở kết nối); chuỗi cuối có 161 khối
+  số khối bị bỏ mỗi lần lùi -> số lần: {1: 22, 2: 9, 3: 4, 4: 6, 5: 2}
+  tiến - tổng số khối bị bỏ = 161 = độ dài chuỗi cuối: True
+  77 khối khác nhau bị bỏ, đều do nút trong mạng tạo: True
+  sự kiện SwitchedToAFork của nút 1 từ lúc mở mạng: 45
+Máy chậm, mỗi 6 giây một loạt:
+  đỉnh trước  số chỉ thị lùi  số khối bỏ  số chỉ thị tiến  đỉnh sau  là tiền tố chuỗi của máy siêng
+          30               1           1               20        49  True
+          49               0           0               21        70  True
+          70               0           0               15        85  True
+          85               0           0               21       106  True
+         106               1           2               25       129  True
+         129               0           0               18       147  True
+         147               0           0               17       164  True

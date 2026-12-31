@@ -1,0 +1,55 @@
+Thiết lập xong ở epoch 0. Cổ phần DRep (nghìn ADA): D1 300, D2 250, D3 150, D4 100, luôn bất tín nhiệm 200, luôn trắng 500, chưa chọn 400. Pool (triệu ADA): P1 15, Q1 5 (mặc định trắng), Q2 3 (không chọn), Q3 2 (bất tín nhiệm)
+
+Epoch 1: ngân khố 10 000 000 000 lovelace; tự tính so với nút: khớp; hoãn: không
+
+Epoch 2: ngân khố 10 001 800 000 lovelace; tự tính so với nút: khớp; hoãn: không
+  a: nOpt=20                 ủy ban  3/4 [0.67], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> DUYỆT
+  b: nOpt=30                 ủy ban  3/4 [0.67], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> không nối vào gốc
+  h: thời hạn 5              ủy ban  3/4 [0.67], DRep 700/1 000 [0.75], pool      0/20 000 [--] -> không nối vào gốc; thiếu phiếu DRep
+  c: khối 80000, sau a       ủy ban  3/4 [0.67], DRep 700/1 000 [0.67], pool 15 000/20 000 [0.51] -> DUYỆT
+  d: cọc 3 ADA, sau b        ủy ban  3/4 [0.67], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> không nối vào gốc
+  e: chi 6000                ủy ban  3/4 [0.67], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> DUYỆT
+  f: chi 5000                ủy ban  3/4 [0.67], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> ngân khố không đủ
+  g: thông tin               ủy ban  3/4 [không thể], DRep 700/1 000 [không thể], pool      0/20 000 [không thể] -> thiếu phiếu ủy ban; thiếu phiếu DRep; thiếu phiếu pool
+  qua ranh giới, rời danh sách: a: nOpt=20 (thi hành); b: nOpt=30 (bị thay); d: cọc 3 ADA, sau b (bị thay); h: thời hạn 5 (bị thay); c: khối 80000, sau a (thi hành); e: chi 6000 (thi hành)
+
+Epoch 3: ngân khố 4 003 000 000 lovelace; tự tính so với nút: khớp; hoãn: có
+  j: hiến pháp mới           ủy ban  3/4 [0.67], DRep 800/1 000 [0.75], pool      0/20 000 [--] -> DUYỆT
+  i: giao thức 11.1          ủy ban  3/4 [0.67], DRep 550/1 000 [0.60], pool 15 000/25 000 [0.51] -> bị hoãn; thiếu phiếu DRep
+  k: phí pool 100, sau c     ủy ban  3/4 [0.67], DRep 800/1 000 [0.67], pool      0/20 000 [--] -> bị hoãn
+  f: chi 5000                ủy ban  3/4 [0.67], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> bị hoãn; ngân khố không đủ
+  g: thông tin               ủy ban  3/4 [không thể], DRep 700/1 000 [không thể], pool      0/20 000 [không thể] -> bị hoãn; thiếu phiếu ủy ban; thiếu phiếu DRep; thiếu phiếu pool
+  qua ranh giới, rời danh sách: j: hiến pháp mới (thi hành)
+
+Epoch 4: ngân khố 4 003 800 000 lovelace; tự tính so với nút: khớp; hoãn: có
+  i: giao thức 11.1          ủy ban  3/4 [0.67], DRep   550/900 [0.60], pool 15 000/25 000 [0.51] -> DUYỆT
+  k: phí pool 100, sau c     ủy ban  3/4 [0.67], DRep 800/1 000 [0.67], pool      0/20 000 [--] -> bị hoãn
+  f: chi 5000                ủy ban  3/4 [0.67], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> bị hoãn; ngân khố không đủ
+  g: thông tin               ủy ban  3/4 [không thể], DRep 700/1 000 [không thể], pool      0/20 000 [không thể] -> bị hoãn; thiếu phiếu ủy ban; thiếu phiếu DRep; thiếu phiếu pool
+  qua ranh giới, rời danh sách: i: giao thức 11.1 (thi hành)
+
+Epoch 5: ngân khố 4 004 200 000 lovelace; tự tính so với nút: khớp; hoãn: có
+  l: bất tín nhiệm           ủy ban  0/4 [--], DRep   900/900 [0.67], pool 17 000/20 000 [0.51] -> DUYỆT
+  m: ủy ban, cạnh tranh l    ủy ban  0/0 [--], DRep   700/900 [0.60], pool 15 000/20 000 [0.51] -> không nối vào gốc; bị hoãn
+  k: phí pool 100, sau c     ủy ban  0/0 [không thể], DRep 800/1 000 [0.67], pool      0/20 000 [--] -> bị hoãn; thiếu phiếu ủy ban
+  f: chi 5000                ủy ban  0/0 [không thể], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> bị hoãn; ngân khố không đủ; thiếu phiếu ủy ban, HẾT HẠN
+  g: thông tin               ủy ban  0/0 [không thể], DRep 700/1 000 [không thể], pool      0/20 000 [không thể] -> bị hoãn; thiếu phiếu ủy ban; thiếu phiếu DRep; thiếu phiếu pool, HẾT HẠN
+  qua ranh giới, rời danh sách: f: chi 5000 (hết hạn); g: thông tin (hết hạn); l: bất tín nhiệm (thi hành); m: ủy ban, cạnh tranh l (bị thay)
+
+Epoch 6: ngân khố 4 005 000 000 lovelace; tự tính so với nút: khớp; hoãn: có
+  n: ủy ban mới, sau l       ủy ban  0/0 [--], DRep 700/1 000 [0.60], pool 15 000/20 000 [0.51] -> DUYỆT
+  k: phí pool 100, sau c     ủy ban  0/0 [không thể], DRep 800/1 000 [0.67], pool      0/20 000 [--] -> bị hoãn; thiếu phiếu ủy ban, HẾT HẠN
+  o: nOpt=40, sau c          ủy ban  0/0 [không thể], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> bị hoãn; thiếu phiếu ủy ban
+  qua ranh giới, rời danh sách: k: phí pool 100, sau c (hết hạn); n: ủy ban mới, sau l (thi hành)
+
+Epoch 7: ngân khố 4 006 200 000 lovelace; tự tính so với nút: khớp; hoãn: không
+  o: nOpt=40, sau c          ủy ban  0/1 [không thể], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> thiếu phiếu ủy ban
+  khóa nóng còn ghi nhận ở epoch 7: thành viên mới 1 (đăng ký ở epoch 5): không; thành viên mới 2 (đăng ký ở epoch 6): có
+
+Epoch 8: ngân khố 4 006 600 000 lovelace; tự tính so với nút: khớp; hoãn: không
+  o: nOpt=40, sau c          ủy ban  2/2 [0.50], DRep 700/1 000 [0.67], pool      0/20 000 [--] -> DUYỆT
+  qua ranh giới, rời danh sách: o: nOpt=40, sau c (thi hành)
+
+Epoch 9: ngân khố 4 007 400 000 lovelace; tự tính so với nút: khớp; hoãn: không
+
+9/9 epoch khớp cả năm phần (duyệt, hết hạn, hoãn, ủy ban, tham số)

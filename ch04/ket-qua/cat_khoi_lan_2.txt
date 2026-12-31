@@ -1,0 +1,21 @@
+kịch bản: 15365 byte; mỗi giao dịch L tham chiếu 13 đầu ra: 199745 byte kịch bản; giới hạn của khối: 1048576 -> 5 giao dịch L mỗi khối
+
+thứ tự gửi (tên, byte tính vào mempool, phí, thời gian chờ của lệnh gửi)
+  L1    673   6064622   0.02 s; đang chứa 1 giao dịch, 673 byte, lúc 0.02 s
+  L2    673   6164622   0.02 s; đang chứa 2 giao dịch, 1346 byte, lúc 0.04 s
+  L3    673   6264622   0.02 s; đang chứa 3 giao dịch, 2019 byte, lúc 0.07 s
+  L4    673   6364622   0.02 s; đang chứa 4 giao dịch, 2692 byte, lúc 0.09 s
+  L5    673   6464622   0.02 s; đang chứa 1 giao dịch, 673 byte, lúc 0.11 s
+  L6    673   6564622   0.02 s; đang chứa 2 giao dịch, 1346 byte, lúc 0.13 s
+  N1    200   9000196   0.02 s; đang chứa 3 giao dịch, 1546 byte, lúc 0.16 s
+  L7    673   6764622   0.02 s; đang chứa 4 giao dịch, 2219 byte, lúc 0.18 s
+  L8    673   6864622   0.02 s; đang chứa 5 giao dịch, 2892 byte, lúc 0.20 s
+  L9    673   6964622   0.02 s; đang chứa 6 giao dịch, 3565 byte, lúc 0.22 s
+  L10   673   7064622   0.02 s; đang chứa 7 giao dịch, 4238 byte, lúc 0.25 s
+  L11   673   7164622   0.02 s; đang chứa 8 giao dịch, 4911 byte, lúc 0.27 s
+  N2    200   9000196   0.02 s; đang chứa 9 giao dịch, 5111 byte, lúc 0.29 s
+
+các khối chứa những giao dịch này
+  slot 92: L1 L2 L3 L4; thân khối 2672 byte; kịch bản tham chiếu 798980 byte, còn trống 249596; tổng phí 24858488
+  slot 116: L5 L6 N1 L7 L8 L9; thân khối 3533 byte; kịch bản tham chiếu 998725 byte, còn trống 49851; tổng phí 42623306
+  slot 138: L10 L11 N2; thân khối 1532 byte; kịch bản tham chiếu 399490 byte, còn trống 649086; tổng phí 23229440

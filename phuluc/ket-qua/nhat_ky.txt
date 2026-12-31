@@ -1,0 +1,12 @@
+nhánh Mempool: 7 sự kiện sau khi gửi
+     2.6 ms Debug   luồng  542  Mempool.AttemptAdd                 {"kind": "TraceMempoolAttemptingAdd", "tx": {"txid": "484c34d5"}}
+     3.1 ms Info    luồng  542  Mempool.AddedTx                    {"kind": "TraceMempoolAddedTx", "mempoolSize": {"bytes": 239, "numTxs": 1}, "tx": {"txid": "484c34d5"}}
+   375.1 ms Debug   luồng   31  Mempool.Synced                     {"enclosingTime": {"edge": "Starting"}, "kind": "TraceMempoolSynced"}
+   375.4 ms Info    luồng   31  Mempool.RemoveTxs                  {"kind": "TraceMempoolRemoveTxs", "mempoolSize": {"bytes": 0, "numTxs": 0}, "txs": [{"tx": {"txid": "484c34d5"
+   375.4 ms Debug   luồng   31  Mempool.Synced                     {"enclosingTime": {"edge": 0.000304739}, "kind": "TraceMempoolSynced"}
+  1382.8 ms Debug   luồng   31  Mempool.Synced                     {"enclosingTime": {"edge": "Starting"}, "kind": "TraceMempoolSynced"}
+  1383.1 ms Debug   luồng   31  Mempool.Synced                     {"enclosingTime": {"edge": 0.00025001}, "kind": "TraceMempoolSynced"}
+   4 Mempool.Synced
+   1 Mempool.AttemptAdd
+   1 Mempool.AddedTx
+   1 Mempool.RemoveTxs

@@ -1,0 +1,10 @@
+Gửi qua ổ cắm cục bộ, kịch bản đạt, cờ = true: 2 lần
+    Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation < Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation < Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+    Cardano.Ledger.Shelley.API.Validation_applyBlockEither < Ouroboros.Consensus.Ledger.Extended_applyHelper < Ouroboros.Consensus.Ledger.Abstract_tickThenApplyLedgerResult
+Gửi qua ổ cắm cục bộ, kịch bản hỏng, cờ = false: 2 lần
+    Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation < Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation < Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+    Cardano.Ledger.Shelley.API.Validation_applyBlockEither < Ouroboros.Consensus.Ledger.Extended_applyHelper < Ouroboros.Consensus.Ledger.Abstract_tickThenApplyLedgerResult
+Nhận từ nút lân cận, kịch bản hỏng, cờ = true: 3 lần
+    Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation < Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation < Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+    Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation < Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation < Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+    Cardano.Ledger.Shelley.API.Validation_applyBlockEither < Ouroboros.Consensus.Ledger.Extended_applyHelper < Ouroboros.Consensus.Ledger.Abstract_tickThenApplyLedgerResult

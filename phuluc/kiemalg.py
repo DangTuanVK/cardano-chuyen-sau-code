@@ -5,20 +5,19 @@
 Chạy từ gốc sách:  python3 code/phuluc/kiemalg.py
 In các chỗ lệch và tổng số giả mã; mã thoát 1 nếu có chỗ lệch.
 """
-import glob
 import re
 import sys
 
 import os
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kho import ROOTS
+from kho import ROOTS, TEP_TRICH
 
 KHO = {k: v + "/" for k, v in ROOTS.items()}
 MAU = re.compile(r"\\nguonalg\{(\w+)\}\{([^}]*)\}\{([^}]*)\}\{(\d+)\}")
 
 tong = lech = 0
-for tep in sorted(glob.glob("chapters/ch*/main.tex")):
+for tep in TEP_TRICH:
     for m in MAU.finditer(open(tep, encoding="utf-8").read()):
         kho, duong, chuky, dong = m.groups()
         tong += 1

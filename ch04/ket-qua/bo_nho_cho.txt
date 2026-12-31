@@ -1,0 +1,69 @@
+1. Chuỗi A -> B -> C và tranh chấp
+  B gửi trước A: từ chối: (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been included" :| []))
+  A: nhận
+  B: nhận
+  C: nhận
+  A2 cùng tiêu đầu vào của A: từ chối: (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been included" :| []))
+  A gửi lại: từ chối: (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been included" :| []))
+  bộ nhớ chờ: {'capacityInBytes': 129024, 'sizeInBytes': 717, 'numberOfTxs': 3} | kích thước A, B, C: 236 236 236
+
+2. Slot dùng khi kiểm khoảng hiệu lực
+  X hiệu lực từ slot 87: từ chối: (ConwayUtxowFailure (UtxoFailure (OutsideValidityIntervalUTxO (ValidityInterval {invalidBefore = SJust (SlotNo 87), invalidHereafter = SNothing}) (SlotNo 75))) :| []))
+  Y hiệu lực tới trước slot 77: nhận
+  lúc gửi: đỉnh chuỗi ở slot 74, đồng hồ ở slot 89; bộ nhớ chờ có 1 giao dịch
+  sau khối kế tiếp: bộ nhớ chờ có 0 giao dịch; Y tạo đầu ra: False
+
+3. Đầy bộ nhớ chờ: chuỗi 14 giao dịch khoảng 15 KB
+  mỗi giao dịch 15242 đến 15242 byte
+  G1   nhận sau  0.01 s, lúc  0.02 s; đang chứa  1 giao dịch,  15245 byte
+  G2   nhận sau  0.01 s, lúc  0.05 s; đang chứa  2 giao dịch,  30490 byte
+  G3   nhận sau  0.01 s, lúc  0.07 s; đang chứa  3 giao dịch,  45735 byte
+  G4   nhận sau  0.01 s, lúc  0.09 s; đang chứa  4 giao dịch,  60980 byte
+  G5   nhận sau  0.01 s, lúc  0.11 s; đang chứa  5 giao dịch,  76225 byte
+  G6   nhận sau  0.01 s, lúc  0.14 s; đang chứa  6 giao dịch,  91470 byte
+  G7   nhận sau  0.01 s, lúc  0.16 s; đang chứa  7 giao dịch, 106715 byte
+  G8   nhận sau  0.01 s, lúc  0.18 s; đang chứa  8 giao dịch, 121960 byte
+  G9   nhận sau  0.16 s, lúc  0.35 s; đang chứa  5 giao dịch,  76225 byte
+  G10  nhận sau  0.01 s, lúc  0.38 s; đang chứa  6 giao dịch,  91470 byte
+  G11  nhận sau  0.01 s, lúc  0.40 s; đang chứa  7 giao dịch, 106715 byte
+  G12  nhận sau  0.01 s, lúc  0.42 s; đang chứa  8 giao dịch, 121960 byte
+  G13  nhận sau  0.52 s, lúc  0.96 s; đang chứa  5 giao dịch,  76225 byte
+  G14  nhận sau  0.01 s, lúc  0.98 s; đang chứa  6 giao dịch,  91470 byte
+
+Nhật ký của nút
+  00:46:26.336 Mempool.RejectedTx B {"bytes": 0, "numTxs": 0}
+  00:46:26.348 Mempool.AddedTx A {"bytes": 239, "numTxs": 1}
+  00:46:26.359 Mempool.AddedTx B {"bytes": 478, "numTxs": 2}
+  00:46:26.370 Mempool.AddedTx C {"bytes": 717, "numTxs": 3}
+  00:46:26.381 Mempool.RejectedTx A2 {"bytes": 717, "numTxs": 3}
+  00:46:26.393 Mempool.RejectedTx A {"bytes": 717, "numTxs": 3}
+  00:46:29.002 ChainDB.AddBlockEvent.AddedToCurrentChain  "82832e1c5b7d40091baf604013df3aac2da6ab02a92e43b35ff47f4aea4b2642@70"
+  00:46:29.002 Mempool.RemoveTxs A B C {"bytes": 0, "numTxs": 0}
+  00:46:29.401 ChainDB.AddBlockEvent.AddedToCurrentChain  "4632f2c4c1c79591e9e03c5fe849e8458e2c7c386256e668c1780ab0c6c5e4fd@74"
+  00:46:31.226 Mempool.RejectedTx X {"bytes": 0, "numTxs": 0}
+  00:46:31.238 Mempool.AddedTx Y {"bytes": 205, "numTxs": 1}
+  00:46:35.702 ChainDB.AddBlockEvent.AddedToCurrentChain  "92d2743652987d8879a6804adc0d92d135d98196220be7c4d0af8ac5b93937fe@137"
+  00:46:35.702 Mempool.RemoveTxs Y {"bytes": 0, "numTxs": 0}
+  00:46:36.501 ChainDB.AddBlockEvent.AddedToCurrentChain  "2698f9a505d1447bc49251e5c451ddae986dc9fcfba9c1311cd5173c2e17709e@145"
+  00:46:36.573 Mempool.AddedTx G1 {"bytes": 15245, "numTxs": 1}
+  00:46:36.595 Mempool.AddedTx G2 {"bytes": 30490, "numTxs": 2}
+  00:46:36.618 Mempool.AddedTx G3 {"bytes": 45735, "numTxs": 3}
+  00:46:36.640 Mempool.AddedTx G4 {"bytes": 60980, "numTxs": 4}
+  00:46:36.663 Mempool.AddedTx G5 {"bytes": 76225, "numTxs": 5}
+  00:46:36.686 Mempool.AddedTx G6 {"bytes": 91470, "numTxs": 6}
+  00:46:36.709 Mempool.AddedTx G7 {"bytes": 106715, "numTxs": 7}
+  00:46:36.731 Mempool.AddedTx G8 {"bytes": 121960, "numTxs": 8}
+  00:46:36.903 ChainDB.AddBlockEvent.AddedToCurrentChain  "d1dcca57417a0b32d27d52528f19e290e846ba3c9737b6129c7c99a981e0a3e5@149"
+  00:46:36.903 Mempool.RemoveTxs G1 G2 G3 G4 {"bytes": 60980, "numTxs": 4}
+  00:46:36.904 Mempool.AddedTx G9 {"bytes": 76225, "numTxs": 5}
+  00:46:36.927 Mempool.AddedTx G10 {"bytes": 91470, "numTxs": 6}
+  00:46:36.950 Mempool.AddedTx G11 {"bytes": 106715, "numTxs": 7}
+  00:46:36.972 Mempool.AddedTx G12 {"bytes": 121960, "numTxs": 8}
+  00:46:37.504 ChainDB.AddBlockEvent.AddedToCurrentChain  "ef2633665ddce2ffedbc7d7c750bde2d1cb0cce7b139d79333b62060e6a88dbf@155"
+  00:46:37.505 Mempool.RemoveTxs G5 G6 G7 G8 {"bytes": 60980, "numTxs": 4}
+  00:46:37.505 Mempool.AddedTx G13 {"bytes": 76225, "numTxs": 5}
+  00:46:37.529 Mempool.AddedTx G14 {"bytes": 91470, "numTxs": 6}
+  00:46:42.503 ChainDB.AddBlockEvent.AddedToCurrentChain  "863eb10805676c188d058e49d7edd2f2015459273b163a5ce4e9b9e208ba7b69@205"
+  00:46:42.504 Mempool.RemoveTxs G9 G10 G11 G12 {"bytes": 30490, "numTxs": 2}
+  00:46:44.502 ChainDB.AddBlockEvent.AddedToCurrentChain  "6f2fa183211dd58300f0a879831b381e6638496dfbafcdc1f06a483490e19734@225"
+  00:46:44.502 Mempool.RemoveTxs G13 G14 {"bytes": 0, "numTxs": 0}

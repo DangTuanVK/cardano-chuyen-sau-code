@@ -1,0 +1,24 @@
+phi(w) với phi_f = 0,2: phi(1) = 0.2000, phi(0.5) = 0.1056, phi(0.25) = 0.0543, phi(0.01) = 0.0022
+Chia nhỏ cổ phần không đổi xác suất: hai phần 0,25: 1 - (1 - phi(0,25))^2 = 0.1056 = phi(0,5)
+
+Tham số trước epoch 619: m = 20973, k = 2422; k/m = 0.1155; cổ phần cho kỳ vọng đúng k chỉ số: 0.5499
+  cổ phần ký 0.4   kỳ vọng    1791 chỉ số thắng   P(đủ k) = 2^-165
+  cổ phần ký 0.45  kỳ vọng    2004 chỉ số thắng   P(đủ k) = 2^-70
+  cổ phần ký 0.5   kỳ vọng    2214 chỉ số thắng   P(đủ k) = 2^-19
+  cổ phần ký 0.55  kỳ vọng    2422 chỉ số thắng   P(đủ k) = 0.505883
+  cổ phần ký 0.6   kỳ vọng    2628 chỉ số thắng   P(đủ k) = 0.999993
+  cổ phần ký 0.7   kỳ vọng    3033 chỉ số thắng   P(đủ k) = 1.000000
+  cổ phần ký 1.0   kỳ vọng    4195 chỉ số thắng   P(đủ k) = 1.000000
+
+Tham số từ epoch 619: m = 16948, k = 1944; k/m = 0.1147; cổ phần cho kỳ vọng đúng k chỉ số: 0.5460
+  cổ phần ký 0.4   kỳ vọng    1447 chỉ số thắng   P(đủ k) = 2^-127
+  cổ phần ký 0.45  kỳ vọng    1619 chỉ số thắng   P(đủ k) = 2^-53
+  cổ phần ký 0.5   kỳ vọng    1789 chỉ số thắng   P(đủ k) = 2^-14
+  cổ phần ký 0.55  kỳ vọng    1957 chỉ số thắng   P(đủ k) = 0.630133
+  cổ phần ký 0.6   kỳ vọng    2124 chỉ số thắng   P(đủ k) = 0.999988
+  cổ phần ký 0.7   kỳ vọng    2451 chỉ số thắng   P(đủ k) = 1.000000
+  cổ phần ký 1.0   kỳ vọng    3390 chỉ số thắng   P(đủ k) = 1.000000
+
+Chuỗi năm chứng chỉ: hợp lệ
+đổi khóa tổng hợp ở epoch 103: mã băm sai ở epoch 103
+đổi khóa và tính lại mọi mã băm: khóa tổng hợp của epoch 103 chưa được epoch trước ký

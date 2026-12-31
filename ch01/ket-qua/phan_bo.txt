@@ -1,4 +1,4 @@
-999 khoảng cách, tổng 20859 slot, tỉ lệ slot có khối 0.04789
+999 khoảng cách, tổng 20859 slot, tỷ lệ slot có khối 0.04789
 khoảng   đo được   mô hình
   1- 10      383     400.9
  11- 20      234     240.0

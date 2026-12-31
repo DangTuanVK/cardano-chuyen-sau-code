@@ -1,0 +1,32 @@
+300 tài khoản ủy thác thêm vào pool 1, đăng ký xong ở epoch 0; ảnh chụp chứa chúng được dùng tính thưởng ở epoch 3
+
+Epoch 3: slot trong epoch, khối, trạng thái
+   30   165  chưa bắt đầu
+   32   166  chưa bắt đầu
+   33   167  chưa bắt đầu
+   34   168  chưa bắt đầu
+   35   169  chưa bắt đầu
+   37   170  chưa bắt đầu
+   38   171  chưa bắt đầu
+   39   172  chưa bắt đầu
+   41   173  mỗi khối 16 tài khoản, còn 303, đã có 0 khoản
+   43   174  mỗi khối 16 tài khoản, còn 287, đã có 16 khoản
+   44   175  mỗi khối 16 tài khoản, còn 271, đã có 32 khoản
+   45   176  mỗi khối 16 tài khoản, còn 255, đã có 48 khoản
+   50   177  mỗi khối 16 tài khoản, còn 239, đã có 64 khoản
+   51   178  mỗi khối 16 tài khoản, còn 223, đã có 80 khoản
+   54   179  mỗi khối 16 tài khoản, còn 207, đã có 96 khoản
+   58   180  mỗi khối 16 tài khoản, còn 191, đã có 112 khoản
+   59   181  mỗi khối 16 tài khoản, còn 175, đã có 128 khoản
+   60   182  mỗi khối 16 tài khoản, còn 159, đã có 144 khoản
+   61   183  mỗi khối 16 tài khoản, còn 143, đã có 160 khoản
+   62   184  mỗi khối 16 tài khoản, còn 127, đã có 176 khoản
+   63   185  mỗi khối 16 tài khoản, còn 111, đã có 192 khoản
+   67   186  mỗi khối 16 tài khoản, còn 95, đã có 208 khoản
+   69   187  mỗi khối 16 tài khoản, còn 79, đã có 224 khoản
+   70   188  mỗi khối 16 tài khoản, còn 63, đã có 240 khoản
+   71   189  mỗi khối 16 tài khoản, còn 47, đã có 256 khoản
+   72   190  mỗi khối 16 tài khoản, còn 31, đã có 272 khoản
+   73   191  mỗi khối 16 tài khoản, còn 15, đã có 288 khoản
+   77   192  mỗi khối 16 tài khoản, còn 0, đã có 303 khoản
+   78   193  xong, 304 tài khoản có thưởng

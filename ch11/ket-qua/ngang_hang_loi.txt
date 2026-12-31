@@ -1,0 +1,22 @@
+A. trạng thái sau 120 khối (giây kể từ lúc hệ thống bắt đầu)
+máy 0: kết nối 0.00, bắt tay 0.00, KeepAlive 0.00, Init 0.01, FindIntersect 0.01, RequestNext 0.01
+máy 1: không có kết nối
+máy 2: không có kết nối
+máy 3: kết nối 0.00, bắt tay 0.00, KeepAlive 0.01, Init 0.01, FindIntersect 0.01, RequestNext 0.01
+máy 4: kết nối 0.00, bắt tay 0.00, KeepAlive 0.01
+máy 5: kết nối 0.00, bắt tay 0.00, KeepAlive 0.01
+ProposeVersions của nút: {14: [42, False, 0, False], 15: [42, False, 0, False]}
+B. gửi một giao dịch vào nút bằng cardano-cli (lệnh mất 11 ms)
+máy 0: ReplyTxIds mã 25474da0e774..., cỡ 207, 0.0 ms
+máy 1: ReplyTxIds mã 25474da0e774..., cỡ 207, 0.0 ms
+máy 2: ReplyTxIds mã 25474da0e774..., cỡ 207, 0.0 ms
+máy 3: ReplyTxIds mã 25474da0e774..., cỡ 207, 0.0 ms
+máy 4: ReplyTxIds mã 25474da0e774..., cỡ 207, 0.0 ms
+máy 5: ReplyTxIds mã 25474da0e774..., cỡ 207, 0.0 ms
+   máy 0: ReplyTxIds +3 ms; đóng +8 ms; kết nối +12204 ms; FindIntersect +12205 ms
+   máy 1: kết nối +9 ms; FindIntersect +10 ms; ReplyTxIds +10 ms; đóng +11 ms; kết nối +11333 ms; FindIntersect +11335 ms
+   máy 2: kết nối +7 ms; FindIntersect +11 ms; ReplyTxIds +11 ms; đóng +12 ms; kết nối +12363 ms
+   máy 3: ReplyTxIds +3 ms; đóng +6 ms
+   máy 4: FindIntersect +6 ms; ReplyTxIds +6 ms; đóng +12 ms
+   máy 5: ReplyTxIds +8 ms; đóng +10 ms; kết nối +12474 ms
+   lý do trong nhật ký: DeserialiseFailure 2 "expected list start"

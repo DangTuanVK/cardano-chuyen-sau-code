@@ -1,0 +1,28 @@
+sẵn sàng
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.LedgerDB.V2.Forker_implForkerPush
+  152 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.LedgerDB.Forker_forkerReadStatistics
+  232 cardano-node-11.2.4_Cardano.Node.Tracing.Tracers.LedgerMetrics_$wtraceLedgerMetrics
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.LedgerDB.V2.Forker_implForkerCommit
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+    8 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.State_$wextendToSlot
+    0 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+   56 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.LedgerDB.V2.Forker_implForkerReadTables
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyBlockLedgerResultWithValidation
+   56 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Extended_applyHelper
+  120 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Abstract_tickThenApplyLedgerResult
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.LedgerDB.V2.InMemory_$wnewInMemoryLedgerTablesHandle
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.ChainDB.Impl.Background_copyToImmutableDB
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.ImmutableDB.Impl.Index.Primary_appendOffsets
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.ChainDB.Impl.Background_scheduleGC
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.LedgerDB.Snapshots_$wwriteExtLedgerState
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Translation_$w$ctranslateEra3
+  328 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+  384 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Translation_$w$ctranslateEra
+  488 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+  544 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Translation_$w$ctranslateEra1
+  520 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+  576 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult

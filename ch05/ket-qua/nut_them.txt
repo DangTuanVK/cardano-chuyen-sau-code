@@ -1,0 +1,49 @@
+giao thức 11 | số tham số chi phí V3: 251 | hạn mức (10000000000, 140000000)
+
+readBit (lô 5), mạng không có tham số chi phí (17 byte, băm 902fe7eaa13a)
+  nút: Script evaluation error: An error has occurred: The machine terminated part way through evaluation due to overspending the budget. The budget when the machine terminated was: ({cpu: -9223372026854775907 | mem: -9223372036714775907}) 
+
+expModInteger (lô 6), mạng không có tham số chi phí (17 byte, băm edc0224990af)
+  nút: Script evaluation error: An error has occurred: The machine terminated part way through evaluation due to overspending the budget. The budget when the machine terminated was: ({cpu: -9223372026854775907 | mem: -9223372036714775907}) 
+
+readBit chưa đủ đối số (14 byte, băm 28d70b1f337c)
+  nút: cpu 144100, mem 1000; nút nhận; byte kịch bản trong giao dịch giữ nguyên: True
+
+bình phương 17 lần (121 byte, băm 139ef70001bc)
+  cek.py: cpu 731349506, mem 17128, 129 bước
+  nút: cpu 731349506, mem 17128; nút nhận; byte kịch bản trong giao dịch giữ nguyên: True
+
+bình phương 18 lần (128 byte, băm 64ab16c258c0)
+  cek.py: cpu 2910522059, mem 21926, 136 bước
+  nút: cpu 2910522059, mem 21926; nút nhận; byte kịch bản trong giao dịch giữ nguyên: True
+
+bình phương 19 lần (134 byte, băm eb6f94631b9a)
+  cek.py: LoiChay: số nguyên vượt giới hạn
+  nút: Script evaluation error: An error has occurred: The machine terminated because of an error, either from a built-in function or from an explicit use of 'error'. 
+
+bình phương 18 lần, cộng thêm 0 (132 byte, băm d7012187ac12)
+  cek.py: LoiChay: số nguyên vượt giới hạn
+  nút: Script evaluation error: An error has occurred: The machine terminated because of an error, either from a built-in function or from an explicit use of 'error'. 
+
+64 tầng constr dùng chung (390 byte, băm 5db779082f6a)
+  cek.py: cpu 5280100, mem 33100, 330 bước
+  nút: cpu 5280100, mem 33100; nút nhận; byte kịch bản trong giao dịch giữ nguyên: True
+
+chỉ số ghi ngắn nhất (9 byte, băm 9d7fd8d84653)
+  cek.py: cpu 112100, mem 800, 7 bước
+  nút: cpu 112100, mem 800; nút nhận; byte kịch bản trong giao dịch giữ nguyên: True
+
+chỉ số ghi hai nhóm (10 byte, băm 6146fc8f6ee8)
+  cek.py: cpu 112100, mem 800, 7 bước
+  nút: cpu 112100, mem 800; nút nhận; byte kịch bản trong giao dịch giữ nguyên: True
+
+PlutusV3, thừa một byte sau chuỗi CBOR (10 byte, băm )
+  cardano-cli từ chối khi đọc: Command failed: address build Error: Failed to decode Plutus script: DecoderErrorCustom "PlutusLedgerApi.Common.ScriptDecodeError" "Script was successfully deserialised, but 1 more bytes were encountered after the script's position."
+
+PlutusV2, không thừa (7 byte, băm d66f6b5c95f1)
+  nút: cpu 230100, mem 1100; nút nhận; byte kịch bản trong giao dịch giữ nguyên: True
+
+PlutusV2, thừa một byte sau chuỗi CBOR (8 byte, băm 35baae126bfb)
+  nút: cpu 230100, mem 1100; nút nhận; byte kịch bản trong giao dịch giữ nguyên: True
+
+giao dịch đã vào khối: 8 trên 8

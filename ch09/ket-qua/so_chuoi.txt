@@ -1,0 +1,33 @@
+Ba đỉnh cùng số khối: a (slot 0, VRF 3), b (slot 3, VRF 2), c (slot 6, VRF 1); cửa sổ 5
+  đang giữ a, nhận b: True VRF
+  đang giữ a, nhận c: False ngoài cửa sổ
+  đang giữ b, nhận a: False VRF
+  đang giữ b, nhận c: True VRF
+  đang giữ c, nhận a: False ngoài cửa sổ
+  đang giữ c, nhận b: False VRF
+Đỉnh cuối cùng theo thứ tự nhận:
+   a b c -> cửa sổ 5: c | không giới hạn: c
+   a c b -> cửa sổ 5: b | không giới hạn: c
+   b a c -> cửa sổ 5: c | không giới hạn: c
+   b c a -> cửa sổ 5: c | không giới hạn: c
+   c a b -> cửa sổ 5: c | không giới hạn: c
+   c b a -> cửa sổ 5: c | không giới hạn: c
+
+Bảng quyết định khi đang giữ (số khối 9, slot 100, pool X, bộ đếm 4, VRF 50):
+  dài hơn                             đổi (số khối); luật cũ: đổi
+  ngắn hơn                            giữ (số khối); luật cũ: giữ
+  cùng slot, cùng pool, bộ đếm 5      đổi (bộ đếm); luật cũ: đổi
+  cùng slot, cùng pool, bộ đếm 3      giữ (bộ đếm); luật cũ: giữ
+  cùng slot, cùng pool, cùng bộ đếm   giữ (VRF); luật cũ: giữ
+  cùng slot, pool khác, VRF 20        đổi (VRF); luật cũ: đổi
+  slot 105, VRF 20                    đổi (VRF); luật cũ: đổi
+  slot 106, VRF 20                    giữ (ngoài cửa sổ); luật cũ: đổi
+  slot 94, VRF 20                     giữ (ngoài cửa sổ); luật cũ: đổi
+  slot 103, VRF 70                    giữ (VRF); luật cũ: giữ
+
+Tỷ lệ hai khối kế tiếp cách nhau không quá d slot khi mỗi slot có khối với xác suất f = 0,05: 1 - 0,95^d
+   d = 1: 0.0500, d = 3: 0.1426, d = 5: 0.2262, d = 10: 0.4013, d = 20: 0.6415
+
+mạng 10: 108 lần nút đổi nhánh; luật Python cũng chọn đổi: 108, chọn giữ: 0
+  (lý do tính lại, lý do nút ghi): {('VRF', 'VRFTiebreak'): 108}
+  khoảng cách slot giữa hai đỉnh: {0: 108}

@@ -1,0 +1,18 @@
+1. ảnh của nút và ảnh db-analyser dựng lại từ genesis (sha256 rút gọn)
+   slot 96, thư mục 96_db-analyser, state : nút 7517c39a35c33280, dựng lại 7517c39a35c33280, trùng: True
+   slot 96, thư mục 96_db-analyser, tables: nút 259f0dc2b0087b4e, dựng lại 259f0dc2b0087b4e, trùng: True
+   slot 199, thư mục 199_db-analyser, state : nút bae14b88084d3ae9, dựng lại bae14b88084d3ae9, trùng: True
+   slot 199, thư mục 199_db-analyser, tables: nút 259f0dc2b0087b4e, dựng lại 259f0dc2b0087b4e, trùng: True
+   slot 299, thư mục 299_db-analyser, state : nút 94e066b3021af6db, dựng lại 94e066b3021af6db, trùng: True
+   slot 299, thư mục 299_db-analyser, tables: nút 259f0dc2b0087b4e, dựng lại 259f0dc2b0087b4e, trùng: True
+
+2. chuỗi do db-synthesizer tạo, không qua mạng; mở bằng nút hai lần
+   2000 slot: mã thoát 0, tạo trong 2.0 giây; forged and adopted 1022 blocks
+      mở từ genesis, 1017 khối bất biến phải áp dụng lại: kho bất biến 0.002 s, LedgerDB 0.213 s, toàn bộ 0.246 s; {'ReplayFromGenesis': 1}; ảnh trên đĩa: []
+      mở từ ảnh chụp, 50 khối bất biến phải áp dụng lại: kho bất biến 0.002 s, LedgerDB 0.013 s, toàn bộ 0.046 s; {'ReplayFromSnapshot': 1}; ảnh trên đĩa: ['1893_db-analyser']
+   8000 slot: mã thoát 0, tạo trong 6.0 giây; forged and adopted 4020 blocks
+      mở từ genesis, 4015 khối bất biến phải áp dụng lại: kho bất biến 0.005 s, LedgerDB 0.793 s, toàn bộ 0.908 s; {'ReplayFromGenesis': 1}; ảnh trên đĩa: []
+      mở từ ảnh chụp, 200 khối bất biến phải áp dụng lại: kho bất biến 0.004 s, LedgerDB 0.043 s, toàn bộ 0.157 s; {'ReplayFromSnapshot': 1}; ảnh trên đĩa: ['7605_db-analyser']
+   24000 slot: mã thoát 0, tạo trong 16.2 giây; forged and adopted 12009 blocks
+      mở từ genesis, 12004 khối bất biến phải áp dụng lại: kho bất biến 0.010 s, LedgerDB 2.202 s, toàn bộ 2.533 s; {'ReplayFromGenesis': 1}; ảnh trên đĩa: []
+      mở từ ảnh chụp, 600 khối bất biến phải áp dụng lại: kho bất biến 0.010 s, LedgerDB 0.118 s, toàn bộ 0.449 s; {'ReplayFromSnapshot': 1}; ảnh trên đĩa: ['22759_db-analyser']

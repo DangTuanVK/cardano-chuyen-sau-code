@@ -1,0 +1,3 @@
+một KeepAlive, sau đó im lặng        đóng sau  97.00 s (RST)
+    trả lời: [1, 7]
+    nhật ký: ExceededTimeLimit (KeepAlive) ClientHasAgency (SingClient)

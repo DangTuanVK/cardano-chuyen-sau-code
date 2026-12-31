@@ -1,0 +1,18 @@
+phí tìm được: 165765 ; các bước (phí, kích thước, mức cần): [(0, 232, 165589), (165589, 236, 165765), (165765, 236, 165765)]
+T1: 236 byte, mã 0363eb
+s0: 5bdac8#0 -> (An, 10000000) | phí 0 | tài khoản An 2000000 | tổng 12000000
+s1: 0363eb#0 -> (Bình, 3000000), 0363eb#1 -> (An, 6834235) | phí 165765 | tài khoản An 2000000 | tổng 12000000 []
+T1 lần hai: ['MEMPOOL: mọi đầu vào đã tiêu']
+s2 (T2 rút 2000000 lovelace tiền thưởng): 0363eb#0 -> (Bình, 3000000), b0f880#0 -> (An, 8668558) | phí 331442 | tài khoản An 0 | tổng 12000000 []
+T2 trên s0: ['MEMPOOL: mọi đầu vào đã tiêu']
+T2 trên s0, gọi thẳng LEDGER: ['UTXO: ValueNotConservedUTxO (tiêu 2000000, tạo 8834235)', 'UTXO: BadInputsUTxO']
+T2 thêm đầu vào, chữ ký cũ: ['UTXO: FeeTooSmallUTxO (có 165677, cần 167261)', 'UTXO: BadInputsUTxO', 'UTXO: ValueNotConservedUTxO (tiêu 3000000, tạo 8834235)', 'UTXOW: MissingVKeyWitnessesUTXOW', 'UTXOW: InvalidWitnessesUTXOW']
+nhiều lỗi: 
+    UTXO: OutsideValidityIntervalUTxO
+    UTXO: FeeTooSmallUTxO (có 0, cần 165413)
+    UTXO: ValueNotConservedUTxO (tiêu 10000000, tạo 10000001)
+    UTXO: BabbageOutputTooSmallUTxO
+    UTXOW: MissingVKeyWitnessesUTXOW
+kiểm lại không có lỗi tĩnh, T1 trên s0: [] ; slot 120: ['UTXO: OutsideValidityIntervalUTxO']
+n1: thứ tự lỗi trùng với nút: True ['OutsideValidityIntervalUTxO', 'FeeTooSmallUTxO', 'ValueNotConservedUTxO', 'BabbageOutputTooSmallUTxO', 'MissingVKeyWitnessesUTXOW']
+n2: thứ tự lỗi trùng với nút: True ['ConwayTreasuryValueMismatch', 'ConwayWdrlNotDelegatedToDRep', 'ConwayWithdrawalsMissingAccounts', 'MissingVKeyWitnessesUTXOW']

@@ -1,0 +1,11 @@
+name = "sach/hang-rao"
+version = "0.0.0"
+compiler = "v1.1.24"
+plutus = "v3"
+license = "MIT"
+description = "Kịch bản hàng rào nhỏ: chặn khoảng giá trị của nOpt và tổng mức chi ngân khố"
+
+[[dependencies]]
+name = "aiken-lang/stdlib"
+version = "v4.0.0"
+source = "github"

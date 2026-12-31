@@ -1,0 +1,53 @@
+sẵn sàng
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxow_babbageUtxowTransition1
+ 1048 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1056 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1112 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1168 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1352 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.UTxO_$w$sgetConwayScriptsNeeded
+   64 cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.UTxO_getAlonzoScriptsHashesNeeded
+   88 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxow_$sdifference1
+  120 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxow_$sdifference1
+  144 cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxow_$wbabbageMissingScripts
+ 1320 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1328 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1384 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1440 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+== cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.UTxO_$wresolveNeededPlutusScriptsWithPurpose
+   80 cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.TxAuxData_isValidScript1
+   96 cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.TxAuxData_isValidScript
+  152 containers-0.6.7_Data.Map.Internal_filterWithKey
+ 1424 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1432 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1488 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1544 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+== cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.UTxO_resolveNeededPlutusScriptsWithPurpose1
+ 1312 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1320 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1376 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1432 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+== cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.Rules.Utxow_checkScriptIntegrityHash
+ 1144 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1152 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1208 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1264 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1448 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxo_feesOK
+ 1536 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1544 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Collateral_collAdaBalance
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxos_expectScriptsToPass
+== cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.Plutus.Evaluate_scriptsWithContextFromLedgerTxInfoWithResult
+== cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.Plutus.TxInfo_$wmkPlutusWithContext
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.TxInfo_$w$stoPlutusV3Args
+    8 cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.Plutus.TxInfo_$wmkPlutusWithContext
+== cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.Plutus.Evaluate_$wevalPlutusScriptsWithLogs
+== cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_$wrunPlutusScriptWithLogs
+    0 cardano-ledger-core-1.23.0.0_Cardano.Ledger.Plutus.Evaluate_runPlutusScriptWithLogs
+   24 cardano-ledger-alonzo-1.18.0.0_Cardano.Ledger.Alonzo.Plutus.Evaluate_$wevalPlutusScriptsWithLogs
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxo_updateUTxOState
+ 1368 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1376 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1432 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1488 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6

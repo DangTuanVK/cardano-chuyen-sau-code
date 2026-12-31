@@ -1,0 +1,14 @@
+đỉnh slot, khối, kỷ nguyên của đỉnh; các mốc cuối (slot) mà nút trả lời
+     1    0  Shelley  Shelley 100, Allegra 200
+   102   50  Allegra  Shelley 100, Allegra 200, Mary 300
+   202  101  Mary     Shelley 100, Allegra 200, Mary 300, Alonzo 400
+   303  156  Alonzo   Shelley 100, Allegra 200, Mary 300, Alonzo 400, Babbage 500
+   400  209  Babbage  Shelley 100, Allegra 200, Mary 300, Alonzo 400, Babbage 500, Conway 600
+
+thẻ  kỷ nguyên  khối  slot đầu..cuối  phần tử của khối  trường của header  byte khối nhỏ nhất..lớn nhất
+  2  Shelley    50     1..99   [4] [15] 967..1002
+  3  Allegra    51   102..195  [4] [15] 1002..1002
+  4  Mary       55   202..299  [4] [15] 1002..1003
+  5  Alonzo     53   303..395  [5] [15] 1004..1004
+  6  Babbage    52   400..499  [5] [10] 857..858
+  7  Conway     20   502..538  [5] [10] 858..858

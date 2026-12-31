@@ -1,0 +1,19 @@
+Ban đầu: khối 2, slot 5, epoch 0, Babbage
+  Babbage  từ (t=0 s, slot 0, epoch 0) đến (t=10 s, slot 100, epoch 1); epoch 100 slot, slot 100 ms, vùng an toàn 30 slot
+gửi đề xuất nâng giao thức 8 -> 9 cho epoch 0 ở slot 5
+Vừa biết điểm chuyển: khối 27, slot 53, epoch 0, Babbage
+  Babbage  từ (t=0 s, slot 0, epoch 0) đến (t=10 s, slot 100, epoch 1); epoch 100 slot, slot 100 ms, vùng an toàn 30 slot
+  Conway   từ (t=10 s, slot 100, epoch 1) đến (t=20 s, slot 200, epoch 2); epoch 100 slot, slot 100 ms, vùng an toàn 30 slot
+Sau khi chuyển: khối 91, slot 185, epoch 1, Conway
+  Babbage  từ (t=0 s, slot 0, epoch 0) đến (t=10 s, slot 100, epoch 1); epoch 100 slot, slot 100 ms, vùng an toàn 30 slot
+  Conway   từ (t=10 s, slot 100, epoch 1) đến (t=30 s, slot 300, epoch 3); epoch 100 slot, slot 100 ms, vùng an toàn 30 slot
+
+Cuối kỷ nguyên Babbage trong bản tóm tắt theo đỉnh chuỗi (đỉnh slot, khối, slot cuối đoán được):
+  đỉnh slot    5 khối   2 Babbage  cuối Babbage: slot 100 (epoch 1)
+  đỉnh slot   53 khối  27 Babbage  cuối Babbage: slot 100 (epoch 1); cuối Conway: slot 200
+  đỉnh slot  171 khối  83 Conway   cuối Babbage: slot 100 (epoch 1); cuối Conway: slot 300
+
+hạn bỏ phiếu của epoch 0: slot 40; khối sau hạn tính đến lúc biết điểm chuyển (slot 53): 5 ; k = 5
+
+thẻ kỷ nguyên trong kho bất biến: {6: 51, 7: 36}
+khối cuối thẻ 6 ở slot 99 ; khối đầu thẻ 7 ở slot 100

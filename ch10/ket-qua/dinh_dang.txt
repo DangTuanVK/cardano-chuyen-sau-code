@@ -1,0 +1,16 @@
+k = 5, kích thước chunk 50 slot, 2 chunk
+chunk  khối  .chunk  .primary  .secondary
+00000    27   23043       209        1512
+00001    31   26536       201        1736
+mọi khối (58): CRC32 khớp, băm header khớp, chỉ mục chính trỏ đúng mục phụ
+
+đầu chunk 0, chỉ mục chính (rel. slot: vị trí): 0:0 1:0 2:56 3:112 4:112 5:168 6:168 7:224 8:224 9:280 10:336 11:336 12:336 13:392
+mục phụ đầu tiên: {'blockOffset': 0, 'headerOffset': 3, 'headerSize': 814, 'CRC': '0x20b07463', 'headerHash': '286f280a37bc628d...', 'slot': 0}
+byte đầu của khối: 82 07 85 82 8a 00 -> cặp [thẻ kỷ nguyên 7, khối]
+
+tra slot 55: chunk 1, slot tương đối 6, byte 25 của tệp .primary đọc được 168 và 224 -> mục phụ 3: khối ở 2568, dài 856 byte, băm 417ada8b68afb54f...
+tra slot 51 (không có khối): None
+
+db-analyser --show-slot-block-no: 58 khối; slot và băm trùng với chỉ mục phụ
+kho tạm: 1 tệp, 63 khối, slot 0..116; khối có mặt ở cả hai kho: 58
+thẻ kỷ nguyên của các khối: {7: 58}

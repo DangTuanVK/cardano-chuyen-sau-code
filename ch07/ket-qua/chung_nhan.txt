@@ -1,0 +1,27 @@
+[1] Mở đơn
+      đơn vị thực thi của mint: 140415 mem 55679905 cpu; 3646 byte
+    hai đơn đúng: nhận
+    trạng thái đầu là DaGiao, hạn kiểm đã qua                 từ chối, ValidationTagMismatch FailedUnexpectedly
+    thoi_kiem âm                                              từ chối, ValidationTagMismatch FailedUnexpectedly
+    khóa trọng tài dài 5 byte                                 từ chối, ValidationTagMismatch FailedUnexpectedly
+    trọng tài trùng bên mua                                   từ chối, ValidationTagMismatch FailedUnexpectedly
+    han_giao là chuỗi byte                                    từ chối, ValidationTagMismatch FailedUnexpectedly
+    tên token lấy từ một hạt giống không bị tiêu              từ chối, ValidationTagMismatch FailedUnexpectedly
+    tên token băm từ bản mã hóa ghi trước số trường           từ chối, ValidationTagMismatch FailedUnexpectedly
+    đúc hai token                                             từ chối, ValidationTagMismatch FailedUnexpectedly
+    đính kèm kịch bản vào đơn                                 từ chối, ValidationTagMismatch FailedUnexpectedly
+[2] Đơn giả ở đúng địa chỉ, trạng thái DaGiao đã quá hạn kiểm, không có token: tạo được (không chạy kịch bản)
+    HetKiem trên đơn giả                                      từ chối, ValidationTagMismatch FailedUnexpectedly
+[3] Vòng đời của một đơn thật
+    Giao, token bị chuyển sang ví của Mai                     từ chối, ValidationTagMismatch FailedUnexpectedly
+      đơn vị thực thi của Giao, token ở lại đơn: 131459 mem 56366280 cpu; 3727 byte
+    Giao, token ở lại đơn                                     nhận
+    Nhan, token chuyển sang ví của Bình, không đốt            từ chối, ValidationTagMismatch FailedUnexpectedly
+      đơn vị thực thi của Nhan, đốt token: 32195 mem 9237053 cpu; 135037 mem 49819951 cpu; 3666 byte
+    Nhan, đốt token                                           nhận
+      đơn vị thực thi của Huy, đốt token: 32195 mem 9237053 cpu; 140626 mem 51049539 cpu; 3530 byte
+    Huy, đốt token                                            nhận
+[4] Biến thể không đòi đốt token: An lấy token thật và gắn vào một đơn giả
+    Nhan, token về ví của An                                  nhận
+    đơn giả DaGiao quá hạn, mang token thật                   nhận
+    HetKiem trên đơn giả                                      nhận

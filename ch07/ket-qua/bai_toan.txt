@@ -1,0 +1,32 @@
+[1] phí thực thi: {'Giao': 9188, 'KhieuNai': 9413, 'Nhan': 5070}
+    bớt byte khi dùng kịch bản tham chiếu: 1505 byte -> 66220 lovelace; thêm 23070 ; ròng 43150
+[2] datum: thẻ 2, đầu mảng 1, ba khóa 90 , han_giao 9, thoi_kiem 3, trạng thái 3 = 108
+[3] n=1   mem/đơn     71853    112473 | mem gộp/riêng 1.565 | phí riêng 248316 gộp 228818
+[3] n=2   mem/đơn     76480     99188 | mem gộp/riêng 1.297 | phí riêng 261370 gộp 242163
+[3] n=5   mem/đơn     90359     95889 | mem gộp/riêng 1.061 | phí riêng 306740 gộp 285804
+[3] n=8   mem/đơn    104238     99445 | mem gộp/riêng 0.954 | phí riêng 360632 gộp 333316
+[3] n=12  mem/đơn    122744    105964 | mem gộp/riêng 0.863 | phí riêng 445743 gộp 402412
+[3] n=16  mem/đơn    141250    113117 | mem gộp/riêng 0.801 | phí riêng 546004 gộp 478077
+[3] n=20  mem/đơn    159756    120524 | mem gộp/riêng 0.754 | phí riêng 661415 gộp 560310
+[3] mem: riêng 0 + 67226.5 n + 4626.5 n^2 (lệch lớn nhất 0) | gộp 30465 + 80061.0 n + 1947.0 n^2 (lệch lớn nhất 0) | bằng nhau ở n = 6.53
+[3] cpu: riêng 0 + 25775541.5 n + 2863722.5 n^2 (lệch lớn nhất 0) | gộp 11052503 + 34359981.5 n + 1288738.5 n^2 (lệch lớn nhất 0) | bằng nhau ở n = 6.53
+[8] hai kịch bản: mem 29328 + 73265 n (lệch lớn nhất 0) | cpu 9801490 + 29898489 n (lệch lớn nhất 0)
+[8] n=1   mem/đơn    102593 | phí riêng 248316 gộp 228818 hai kịch bản 228315 | mem hai kịch bản/riêng 1.428, /gộp 0.912
+[8] n=2   mem/đơn     87929 | phí riêng 261370 gộp 242163 hai kịch bản 240683 | mem hai kịch bản/riêng 1.150, /gộp 0.886
+[8] n=5   mem/đơn     79131 | phí riêng 306740 gộp 285804 hai kịch bản 277784 | mem hai kịch bản/riêng 0.876, /gộp 0.825
+[8] n=8   mem/đơn     76931 | phí riêng 360632 gộp 333316 hai kịch bản 314885 | mem hai kịch bản/riêng 0.738, /gộp 0.774
+[8] n=12  mem/đơn     75709 | phí riêng 445743 gộp 402412 hai kịch bản 364353 | mem hai kịch bản/riêng 0.617, /gộp 0.714
+[8] n=16  mem/đơn     75098 | phí riêng 546004 gộp 478077 hai kịch bản 413822 | mem hai kịch bản/riêng 0.532, /gộp 0.664
+[8] n=20  mem/đơn     74731 | phí riêng 661415 gộp 560310 hai kịch bản 463290 | mem hai kịch bản/riêng 0.468, /gộp 0.620
+[8] bằng kiểm riêng ở n = 3.25; số đơn lớn nhất theo bộ nhớ: 224, theo byte: 110 (mỗi đơn thêm 136 byte)
+[7] số đơn lớn nhất theo bộ nhớ: riêng 52 gộp 73 | theo byte: riêng 105 gộp 109
+[4] gửi ở 1080000, cận trên 1081800, hạn giao 1086400, hạn kiểm 1341000; slot muộn nhất để Giao với cận trên rộng 1800: 1084600; HetKiem sớm nhất: 1341001
+[6] nhan-khong-ky: mỗi lần 2.10%, sót cả 100 lần 12%, cần 326 lần để sót dưới 0,1%
+[6] bo-kich-ban: mỗi lần 4.10%, sót cả 100 lần 1.5%, cần 165 lần để sót dưới 0,1%
+[6] khong-nhan: mỗi lần 12.60%, sót cả 100 lần 0.00014%, cần 52 lần để sót dưới 0,1%
+[5] tổng 2954 từ 2: 829 tỷ lệ trên giao dịch có đầu vào kịch bản 28.2%, có rút 0 trong nhóm 53.4%, rút 0 / rút 99.6%
+[9] ca đúng biên, u đều trong 200 giá trị: mỗi lần 0.0625% sót 100 lần 93.9% cần 11049 lần
+[10] Mở: thực thi 140415 mem 55679905 cpu = 12117 lovelace, bản không token 0; phí tham chiếu thêm 45225; tổng thêm 57342
+[10] Giao: thực thi 131459 mem 56366280 cpu = 11650 lovelace, bản không token 9188; phí tham chiếu thêm 22155; tổng thêm 24617
+[10] Nhan: thực thi 167232 mem 59057004 cpu = 13908 lovelace, bản không token 5070; phí tham chiếu thêm 22155; tổng thêm 30993
+[10] cả ba bước thêm 112952 lovelace

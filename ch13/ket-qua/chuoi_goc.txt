@@ -1,0 +1,17 @@
+Đọc ngày 31/12/2026
+  tham số: b2a591ac#0, cha chưa có (đúng gốc); gửi 519, duyệt 525, hiệu lực 526; costModels
+  phiên bản: 0b19476e#0, cha chưa có (đúng gốc); gửi 529, duyệt 536, hiệu lực 537; 10.0
+  hiến pháp: 8c653ee5#0, cha chưa có (đúng gốc); gửi 537, duyệt 541, hiệu lực 542; 
+  ủy ban: 47a0e7a4#0, cha chưa có (đúng gốc); gửi 573, duyệt 580, hiệu lực 581; bớt 5, thêm hoặc sửa 7, ngưỡng 2/3; sửa nhiệm kỳ của người có sẵn: 2; sau đó 7 người, hạn {653: 4, 726: 3}
+  ủy ban: 4dab3314#0, cha 47a0e7a4#0 (đúng gốc); gửi 599, duyệt 601, hiệu lực 602; bớt 0, thêm hoặc sửa 1, ngưỡng 2/3; sửa nhiệm kỳ của người có sẵn: 0; sau đó 8 người, hạn {653: 5, 726: 3}
+  hiến pháp: 91a79f5c#0, cha 8c653ee5#0 (đúng gốc); gửi 601, duyệt 608, hiệu lực 609; 
+  tham số: c21b00f9#0, cha b2a591ac#0 (đúng gốc); gửi 606, duyệt 613, hiệu lực 614; maxTxExecutionUnits, maxBlockExecutionUnits
+  tham số: c82f3834#0, cha c21b00f9#0 (đúng gốc); gửi 633, duyệt 637, hiệu lực 638; costModels
+  tham số: c75bb221#0, cha c82f3834#0 (đúng gốc); gửi 635, duyệt 642, hiệu lực 643; committeeMinSize
+  phiên bản: fdd468da#0, cha 0b19476e#0 (đúng gốc); gửi 637, duyệt 643, hiệu lực 644; 11.0
+  ủy ban: 729daaf2#0, cha 4dab3314#0 (đúng gốc); gửi 646, duyệt 653, hiệu lực 654; bớt 3, thêm hoặc sửa 4, ngưỡng 2/3; sửa nhiệm kỳ của người có sẵn: 2; sau đó 7 người, hạn {726: 3, 799: 4}
+Ủy ban dựng lại so với danh sách hiện tại của Koios: khớp
+Epoch có hơn một hành động gây hoãn được duyệt: không có
+Đề xuất chi ngân khố được duyệt cùng epoch với một hành động gây hoãn: 0
+Chi ngân khố: 70 đề xuất, 804.427 triệu ADA, trong 21 epoch; lớn nhất: epoch 575 3 đề xuất 168.438, epoch 634 6 đề xuất 131.510, epoch 650 1 đề xuất 120.000
+Theo epoch (epoch: triệu ADA): 571: 1.500, 575: 168.438, 576: 78.130, 577: 18.000, 578: 5.963, 598: 5.000, 606: 70.000, 621: 10.142, 624: 50.000, 625: 7.700, 634: 131.510, 635: 7.904, 637: 32.916, 639: 23.000, 640: 10.000, 641: 18.263, 643: 5.101, 645: 6.197, 646: 32.877, 647: 1.785, 650: 120.000

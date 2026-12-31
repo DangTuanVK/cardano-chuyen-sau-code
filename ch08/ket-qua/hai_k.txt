@@ -1,0 +1,4 @@
+Ba pool cổ phần bằng nhau, f = 0,2, slot 0,1 giây; cắt nút 3 khỏi nút 1 và 2, nối lại khi nhánh ngắn hơn có N khối; k ghi ở genesis Shelley, genesis Byron ghi 5
+k = 40, N = 7: cắt  8.8 giây, tách sau khối 8, hai nhánh 12 và 7 khối; nối lại 12 giây: không nút nào bỏ khối, hai nhánh 27 và 15 khối
+k = 40, N = 7: cắt  5.6 giây, tách sau khối 6, hai nhánh 7 và 7 khối; nối lại 12 giây: không nút nào bỏ khối, hai nhánh 22 và 16 khối
+k = 40, N = 7: cắt 13.1 giây, tách sau khối 9, hai nhánh 20 và 7 khối; nối lại 12 giây: không nút nào bỏ khối, hai nhánh 33 và 15 khối

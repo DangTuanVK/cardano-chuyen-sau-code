@@ -1,0 +1,20 @@
+slot 351 (epoch 1, slot thứ 151): nonce ứng viên đã đóng băng
+nonce epoch 2 tự tính : bf06a090a0e06514c0423d0bc60b687fa35516b7d1faf59d0eb0c8e9d087b435
+tính 400 giá trị VRF bằng Python thuần trong 3.4 giây; sigma = 0.666667 0.333333
+nonce epoch 2 của nút : bf06a090a0e06514c0423d0bc60b687fa35516b7d1faf59d0eb0c8e9d087b435 | trùng: True
+dự đoán xong ở slot 386 | epoch 2 bắt đầu ở slot 400
+
+pool 1: ngưỡng 1-(1-f)^sigma = 0.288621
+  tự tính 67 slot trúng; leadership-schedule 67, trùng khớp: True
+  nút kiểm 200/200 slot, trúng 67; trùng khớp trên các slot đã kiểm: True; slot nút không kiểm: []
+  sáu slot đầu trúng: 400 (0.1921), 407 (0.2745), 409 (0.1040), 411 (0.1626), 416 (0.2702), 425 (0.0646)
+  giá trị sát ngưỡng nhất: slot 518, 0.285958, trúng
+
+pool 2: ngưỡng 1-(1-f)^sigma = 0.156567
+  tự tính 25 slot trúng; leadership-schedule 25, trùng khớp: True
+  nút kiểm 200/200 slot, trúng 25; trùng khớp trên các slot đã kiểm: True; slot nút không kiểm: []
+  sáu slot đầu trúng: 403 (0.0922), 406 (0.1129), 416 (0.1189), 420 (0.1522), 428 (0.0683), 442 (0.0726)
+  giá trị sát ngưỡng nhất: slot 439, 0.158505, không trúng
+
+cả hai pool cùng trúng: 9 slot; không pool nào trúng: 117 slot, lý thuyết 120
+thử với nonce cũ của epoch 1: pool 1 có 60 slot trúng, chung với lịch đúng 22 slot

@@ -1,0 +1,14 @@
+epoch 0: bộ đếm epoch ngủ 0; hạn ghi trong sổ cái: D1 2, D2 2
+epoch 1: bộ đếm epoch ngủ 1; hạn ghi trong sổ cái: D1 2, D2 2
+epoch 2: bộ đếm epoch ngủ 2; hạn ghi trong sổ cái: D1 2, D2 2
+epoch 3: bộ đếm epoch ngủ 3; hạn ghi trong sổ cái: D1 2, D2 2
+  epoch 3: D3 đăng ký
+epoch 4: bộ đếm epoch ngủ 4; hạn ghi trong sổ cái: D1 2, D2 2, D3 2
+  epoch 4: có đề xuất đầu tiên; bộ đếm về 0, hạn mới: D1 6, D2 6, D3 6
+  epoch 4: ủy ban và D2 bỏ phiếu thuận; D1 không bỏ phiếu
+epoch 5: bộ đếm epoch ngủ 0; hạn ghi trong sổ cái: D1 6, D2 6, D3 6; phiếu DRep 250/550 = 0.4545 -> thiếu phiếu DRep
+  epoch 5: D2 gửi chứng chỉ cập nhật
+epoch 6: bộ đếm epoch ngủ 0; hạn ghi trong sổ cái: D1 6, D2 7, D3 6; phiếu DRep 250/550 = 0.4545 -> thiếu phiếu DRep
+  epoch 6: D2 gửi chứng chỉ cập nhật
+epoch 7: bộ đếm epoch ngủ 0; hạn ghi trong sổ cái: D1 6, D2 8, D3 6; phiếu DRep 250/250 = 1.0000 -> DUYỆT
+epoch 8: bộ đếm epoch ngủ 1; hạn ghi trong sổ cái: D1 6, D2 8, D3 6

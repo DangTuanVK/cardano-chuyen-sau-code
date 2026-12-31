@@ -1,0 +1,24 @@
+mạng: f = 0.4, epoch 200 slot, 4k/f = 60; chuỗi 389 khối; pool 1 giữ 2/3 cổ phần, ngưỡng 0.288621, kỳ vọng 57.72 slot trúng mỗi epoch
+  trước lúc đóng băng của epoch 0: 0 khối cuối thuộc pool 1 (slot )
+  trước lúc đóng băng của epoch 1: 0 khối cuối thuộc pool 1 (slot )
+  trước lúc đóng băng của epoch 2: 0 khối cuối thuộc pool 1 (slot )
+  trước lúc đóng băng của epoch 3: 3 khối cuối thuộc pool 1 (slot 734, 736, 738)
+  trước lúc đóng băng của epoch 4: 6 khối cuối thuộc pool 1 (slot 930, 932, 935, 936, 937, 939)
+
+chọn epoch 5, r = 6: khối ở slot 930, 932, 935, 936, 937, 939; 64 nonce khác nhau; phát đủ khối cho đúng nonce thật: True (f335104f)
+tính 64 lịch, 12800 phép VRF, trong 5.1 giây trên 32 tiến trình
+số slot trúng của pool 1: thật 50, trung bình 58.45, nhỏ nhất 40, lớn nhất 69
+phân bố (số slot trúng: số nonce): 40: 1, 47: 1, 50: 4, 51: 2, 52: 3, 53: 3, 54: 2, 55: 1, 56: 4, 57: 5, 58: 3, 59: 5, 60: 7, 61: 2, 62: 6, 63: 3, 64: 5, 65: 1, 67: 2, 68: 2, 69: 2
+  nhiều slot trúng nhất: phát 111010, giữ lại 2 khối, 69 slot trúng, lợi ròng so với phát đủ +17, nonce a921fc5c
+  lợi ròng lớn nhất: phát 111010, giữ lại 2 khối, 69 slot trúng, lợi ròng so với phát đủ +17, nonce a921fc5c
+kỳ vọng của giá trị lớn nhất trong 64 biến nhị thức B(200; 0.2886): 73.04
+
+bảng: phát (1) hay giữ lại (0) theo thứ tự slot; số slot trúng; lợi ròng
+  111010  a921fc5c   69  +17
+  110110  3fd19fdb   69  +17
+  110101  0bec1271   68  +16
+  001110  6850880c   68  +15
+  111100  be35ac1a   65  +13
+  100010  3b07b237   67  +13
+  010010  a92eee18   67  +13
+  011100  e9caf854   64  +11

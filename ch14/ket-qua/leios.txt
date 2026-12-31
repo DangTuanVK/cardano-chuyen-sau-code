@@ -1,0 +1,18 @@
+Khoảng cách tối thiểu: ceil((3*1000 + 4000 + 7000) / 1000) = 14 slot; xác suất không có RB trong 13 slot kế tiếp: 0,95^13 = 0.5133
+Mô phỏng ba lần, mỗi lần 10^6 slot: tỷ lệ RB chở chứng chỉ 0.5160, 0.5136, 0.5124
+Trần thông lượng: Praos 4.51 kB/s; Leios khi mọi EB đầy 325.2 kB/s, gấp 72 lần
+Tham chiếu trong một EB: (524288 - 5) / 37 = 14169 mục (mã băm 34 byte và kích thước 3 byte); giao dịch trung bình tối thiểu để đầy phần giao dịch: 888 byte
+
+  L_diff (ms)   khoảng cách   xác suất   trần (kB/s)
+         3000            10   0.6302     398.2
+         7000            14   0.5133     325.2
+        13000            20   0.3774     240.2
+        23000            30   0.2259     145.6
+
+Mạng chính epoch 677: 2661 pool có cổ phần; ủy ban 900 ghế giữ 99.1765% cổ phần
+  số pool lớn nhất đủ giữ 50%: 156, 75%: 293, 90%: 452, 99%: 866
+  phiếu của 293 pool lớn nhất đủ ngưỡng 75%; ghế nhỏ nhất giữ 1,000,720 ADA (4.67e-05)
+  phần cổ phần trong ủy ban được phép không bầu mà vẫn đủ ngưỡng: 24.18%
+  chứng chỉ: trường bit 113 byte + chữ ký 48 byte + đầu mục CBOR 5 byte = 166 byte; 900 phiếu rời, mỗi phiếu chỉ tính chữ ký 48 byte: 43200 byte
+
+Luật hòa và cắt danh sách: [(9, 'b'), (5, 'a'), (5, 'c')]

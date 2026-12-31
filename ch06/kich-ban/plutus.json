@@ -1,0 +1,56 @@
+{
+  "preamble": {
+    "title": "sach/can-bac-hai",
+    "description": "Ví dụ của chương 6: tiêu được khi redeemer là căn bậc hai của datum",
+    "version": "0.0.0",
+    "plutusVersion": "v3",
+    "compiler": {
+      "name": "Aiken",
+      "version": "v1.1.24+bacbeb3"
+    },
+    "license": "MIT"
+  },
+  "validators": [
+    {
+      "title": "can_bac_hai.can_bac_hai.spend",
+      "datum": {
+        "title": "so",
+        "schema": {
+          "$ref": "#/definitions/Int"
+        }
+      },
+      "redeemer": {
+        "title": "can",
+        "schema": {
+          "$ref": "#/definitions/Int"
+        }
+      },
+      "compiledCode": "58a401010029800aba2aba1aab9eaab9dab9a48888966002646465300130053754003370e90004c01c00e600e00491112cc004cdc3a400400913298009806000cc030c0340066eb400922259800980398069baa002899b87337040020026eb4c03cc038dd500144c01c00500c0c028dd5002c56600260060091323371090001bad002375c601660146ea80162c80410080c018c01c004c018004c00cdd5003452689b2b20021",
+      "hash": "61be2d8a362fe3922a79e5b766e6916abe2a014bec5493ceca4c433d"
+    },
+    {
+      "title": "can_bac_hai.can_bac_hai.mint",
+      "redeemer": {
+        "title": "can",
+        "schema": {
+          "$ref": "#/definitions/Int"
+        }
+      },
+      "compiledCode": "58a401010029800aba2aba1aab9eaab9dab9a48888966002646465300130053754003370e90004c01c00e600e00491112cc004cdc3a400400913298009806000cc030c0340066eb400922259800980398069baa002899b87337040020026eb4c03cc038dd500144c01c00500c0c028dd5002c56600260060091323371090001bad002375c601660146ea80162c80410080c018c01c004c018004c00cdd5003452689b2b20021",
+      "hash": "61be2d8a362fe3922a79e5b766e6916abe2a014bec5493ceca4c433d"
+    },
+    {
+      "title": "can_bac_hai.can_bac_hai.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "compiledCode": "58a401010029800aba2aba1aab9eaab9dab9a48888966002646465300130053754003370e90004c01c00e600e00491112cc004cdc3a400400913298009806000cc030c0340066eb400922259800980398069baa002899b87337040020026eb4c03cc038dd500144c01c00500c0c028dd5002c56600260060091323371090001bad002375c601660146ea80162c80410080c018c01c004c018004c00cdd5003452689b2b20021",
+      "hash": "61be2d8a362fe3922a79e5b766e6916abe2a014bec5493ceca4c433d"
+    }
+  ],
+  "definitions": {
+    "Int": {
+      "dataType": "integer"
+    }
+  }
+}

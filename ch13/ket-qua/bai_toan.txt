@@ -1,0 +1,30 @@
+Ba cách thêm cổ phần để đạt ngưỡng: Y thuận, M mẫu, D = θM - Y; chống hoặc im lặng sang thuận D, sang trắng D/θ, trắng sang thuận D/(1-θ)
+  hành động i ở epoch 3 (nghìn ADA): Y 550, M 1000, θ 0.60, D 50.000; sang thuận 50.000; sang trắng 83.333; trắng sang thuận 125.000
+  hiến pháp, ngưỡng 0,75, Y 700: Y 700, M 1000, θ 0.75, D 50.000; sang thuận 50.000; sang trắng 66.667; trắng sang thuận 200.000
+  tham số, ngưỡng 0,67, Y 550: Y 550, M 1000, θ 0.67, D 120.000; sang thuận 120.000; sang trắng 179.104; trắng sang thuận 363.636
+  D4 chuyển 100 sang trắng: 550/900 = 0.6111
+
+Ủy ban n người đang hoạt động, a phiếu trắng, ngưỡng 2/3: số phiếu thuận ít nhất
+  n = 4: a=0: 3, a=1: 2, a=2: 2, a=3: 1; số người ít nhất chặn được bằng phiếu chống hoặc im lặng: 2
+  n = 5: a=0: 4, a=1: 3, a=2: 2, a=3: 2, a=4: 1; số người ít nhất chặn được bằng phiếu chống hoặc im lặng: 2
+  n = 7: a=0: 5, a=1: 4, a=2: 4, a=3: 3, a=4: 2, a=5: 2, a=6: 1; số người ít nhất chặn được bằng phiếu chống hoặc im lặng: 3
+  bảy phiếu trắng: tỷ lệ 0/0 quy ước 0, không đạt
+
+Thứ tự epoch của một đề xuất với thời hạn L = 6, gửi ở epoch 637: hạn nhận phiếu 643, lần xét cuối trong epoch 644, rời danh sách ở đầu epoch 645
+
+Hai hành động gây hoãn, cả hai đủ phiếu ngay từ epoch xét đầu tiên e+1: thứ j được duyệt ở e+j; với L = 6 số hành động gây hoãn tối đa được duyệt 7
+
+Nhịp của bộ tính phân bố DRep, k = 2160
+  300000 tài khoản: mỗi khối 34, số khối cần 8824
+  1000000 tài khoản: mỗi khối 115, số khối cần 8696
+  1500000 tài khoản: mỗi khối 173, số khối cần 8671
+
+Số khối cần khi cỡ nhịp là phần nguyên dưới của n/4k, 4k = 8640; n = 4kq + r cần 4k + ⌈r/q⌉ khối
+  n = 5000: nhịp 1, số khối 5000
+  n = 8640: nhịp 1, số khối 8640
+  n = 17279: nhịp 1, số khối 17279
+  n = 17280: nhịp 2, số khối 8640
+  n = 25919: nhịp 2, số khối 12960
+
+Hạn hiệu lực h + n của DRep, T = 20: hoạt động ở epoch 100, ba epoch ngủ 104, 105, 106; bỏ phiếu lại ở 110
+  epoch 101..110: [120, 120, 120, 121, 122, 123, 123, 123, 123, 123]

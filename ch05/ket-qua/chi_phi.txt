@@ -1,0 +1,29 @@
+aiken: aiken v1.1.24+bacbeb3
+
+Rẽ nhánh: 0 = 0 chọn 7 hay 8
+  cách viết                          flat  bước       cpu    mem  lovelace  kết quả; aiken
+  ifThenElse, nhánh là hằng            18    12    320482   1302      98.2  (con integer 7); trùng
+  ifThenElse, delay và force           20    14    352482   1502     112.1  (con integer 7); trùng
+  case trên bool                       16     7    164433    801      58.1  (con integer 7); trùng
+  case trên số nguyên                  11     3     48100    400      26.5  (con integer 7); trùng
+
+Dựng cặp (2, 3) và cộng hai thành phần
+  cách viết                          flat  bước       cpu    mem  lovelace  kết quả; aiken
+  mã hóa Scott                         23    20    421308   2102     151.7  (con integer 5); trùng
+  constr và case                       17    11    277308   1202      89.3  (con integer 5); trùng
+  case trên hằng cặp                   16     9    245308   1002      75.5  (con integer 5); trùng
+  Data                                 47    47   1514055   5218     410.2  (con integer 5); trùng
+
+Tổng danh sách [1, 2, 3, 4, 5]
+  cách viết                          flat  bước       cpu    mem  lovelace  kết quả; aiken
+  chooseList, headList, tailList       41   150   4528169  15622    1227.9  (con integer 15); trùng
+  case trên danh sách                  33    82   1818140   8310     610.6  (con integer 15); trùng
+
+Tính lại hoặc dùng chung blake2b_256
+  cách viết                          flat  bước       cpu    mem  lovelace  kết quả; aiken
+  tính hai lần                         22     9    592477   1009     100.9  (con bool True); trùng
+  tính một lần, gán biến               18    10    398816   1105      92.5  (con bool True); trùng
+
+Ví dụ xuyên suốt
+  cách viết                          flat  bước       cpu    mem  lovelace  kết quả; aiken
+  ví dụ                                17    12    384261   1304     102.9  (con integer 25); trùng

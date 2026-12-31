@@ -1,0 +1,29 @@
+1. Ví dụ bốn bên: f = 1/2; An 0,4, Bình 0,2, Chi 0,15, đối thủ 0,25
+   An       alpha = 0.4   phi = 0.2421   f*alpha = 0.2000
+   Bình     alpha = 0.2   phi = 0.1294   f*alpha = 0.1000
+   Chi      alpha = 0.15  phi = 0.0987   f*alpha = 0.0750
+   đối thủ  alpha = 0.25  phi = 0.1591   f*alpha = 0.1250
+   p_⊥ = 0.5000, p_h = 0.2889, p_H = 0.0520, p_1 = 0.1591 ; phi(0.4)+phi(0.2)+phi(0.15) = 0.4703, phi(0.75) = 0.4054
+   chia An thành hai nửa: 1-(1-phi(0,2))^2 = 0.2421
+
+2. Phép so ngưỡng, f = 1/20, L = 2^256
+   sigma = 1/1000  T/L = 0.0000512920
+      giá trị T/2        : trúng = True  sau 1 vòng
+      giá trị T(1-1e-6)  : trúng = True  sau 2 vòng
+      giá trị T(1-1e-30) : trúng = False sau 6 vòng
+      giá trị T(1+1e-30) : trúng = False sau 6 vòng
+      giá trị 2T         : trúng = False sau 1 vòng
+   sigma = 1/100   T/L = 0.0005128014
+      giá trị T/2        : trúng = True  sau 1 vòng
+      giá trị T(1-1e-6)  : trúng = True  sau 2 vòng
+      giá trị T(1-1e-30) : trúng = True  sau 8 vòng
+      giá trị T(1+1e-30) : trúng = False sau 8 vòng
+      giá trị 2T         : trúng = False sau 1 vòng
+   sigma = 1/2     T/L = 0.0253205655
+      giá trị T/2        : trúng = True  sau 1 vòng
+      giá trị T(1-1e-6)  : trúng = True  sau 4 vòng
+      giá trị T(1-1e-30) : trúng = True  sau 13 vòng
+      giá trị T(1+1e-30) : trúng = False sau 13 vòng
+      giá trị 2T         : trúng = False sau 1 vòng
+
+3. 40000 giá trị ngẫu nhiên, sigma lấy theo cổ phần pool mạng chính (epoch 677): số vòng {1: 40000} ; trúng 4; khác với phép tính số thực 64 bit: 0

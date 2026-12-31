@@ -1,0 +1,37 @@
+sẵn sàng
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$ctickChainDepState
+    0 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$fConsensusProtocolPraos_$ctickChainDepState
+    8 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.State.Infra_align13
+  256 sop-extras-0.4.2.0_Data.SOP.Telescope_tip
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$ccheckIsLeader
+   40 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_ap_NS
+   96 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol_$w$ccheckIsLeader
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HeaderStateHistory_validateHeader
+== ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Protocol.Praos_$w$cenvelopeChecks
+   56 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_ap_NS
+  272 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HeaderStateHistory_validateHeader
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$cupdateChainDepState
+   80 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  328 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HeaderStateHistory_validateHeader
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$wdoValidateKESSignature
+   40 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$cupdateChainDepState
+  208 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  456 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HeaderStateHistory_validateHeader
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$creupdateChainDepState
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Util.AnchoredFragment_preferAnchoredCandidate
+  344 ouroboros-network-2.1.1.0_Ouroboros.Network.BlockFetch.Decision_fetchDecisions3
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos.Common_$wcomparePraos
+   48 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol.ChainSel_$fAcrossEraOutputSwitchOutput_$cliftHead
+   72 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol.ChainSel_$fAcrossEraOutputSwitchOutput2
+   96 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol.ChainSel_$fAcrossEraOutputSwitchOutput2
+  120 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol.ChainSel_$fAcrossEraOutputSwitchOutput2
+  144 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol.ChainSel_$fAcrossEraOutputSwitchOutput2
+  168 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol.ChainSel_$fAcrossEraOutputSwitchOutput2
+  192 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol.ChainSel_$fAcrossEraOutputSwitchOutput2
+  488 ouroboros-network-2.1.1.0_Ouroboros.Network.BlockFetch.Decision_fetchDecisions3
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Storage.ChainDB.Impl.ChainSel_$waddBlockAsync
+== ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Forge_$wforgeShelleyBlock
+   40 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_ap_NS
+  112 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_ap_NS
+  152 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_$fHSequencekListNS_$chsequence'
+== ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Protocol.Praos_$w$cmkHeader

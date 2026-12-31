@@ -1,0 +1,23 @@
+83/83 header thật của epoch 2 qua mọi phép kiểm bằng Python (17 ms mỗi header)
+header gốc: khối 181, slot 407, pool 1, bộ đếm 0, c0 = 0, chu kỳ hiện tại 20; khối cha ở slot 406
+mã hóa lại header bằng Python cho đúng byte gốc: True
+
+Mỗi header sai một chỗ và được ký lại -> lỗi đầu tiên:
+  số khối cộng 1                              UnexpectedBlockNo
+  slot bằng slot của khối cha                 UnexpectedSlotNo
+  đổi một bit của băm khối cha                UnexpectedPrevHash
+  khai thân dài hơn maxBlockBodySize          BlockSizeTooLarge
+  chứng chỉ bắt đầu ở chu kỳ 21               KESBeforeStartOCERT
+  slot 640 (chu kỳ 32)                        KESAfterEndOCERT
+  chứng chỉ do khóa lạnh của pool 2 ký        InvalidSignatureOCERT
+  sửa một trường sau khi ký KES               InvalidKesSignatureOCERT
+  bộ đếm 2, trạng thái giữ 0                  CounterOverIncrementedOCERT
+  bộ đếm 1, trạng thái giữ 0                  (header được chấp nhận)
+  bộ đếm 0, trạng thái giữ 1                  CounterTooSmallOCERT
+  khóa lạnh lạ, chưa có bộ đếm                NoCounterForKeyHashOCERT
+  pool đã rút, bộ đếm còn trong trạng thái    VRFKeyUnknown
+  khóa VRF của pool 2                         VRFKeyWrongVRFKey
+  chứng minh VRF của slot 408                 VRFKeyBadProof
+  slot 408, nơi pool 1 không trúng            VRFLeaderValueTooBig
+  khai phiên bản giao thức 12                 (header được chấp nhận)
+  băm thân khối bịa                           (header được chấp nhận)

@@ -1,0 +1,75 @@
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.LedgerState.IncrementalStake_$wapplyRUpdFiltered
+  720 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  776 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  880 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1040 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1056 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1120 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.LedgerState.IncrementalStake_$wfilterAllRewards'
+  232 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.LedgerState.IncrementalStake_$wapplyRUpdFiltered
+  968 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+ 1024 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1128 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1288 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1304 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1368 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-core-1.23.0.0_Cardano.Ledger.State.SnapShots_$wcalculatePoolDistr'
+   16 cardano-ledger-core-1.23.0.0_Cardano.Ledger.State.SnapShots_$wmkSetSnapShot
+ 1576 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rewards_mkPoolRewardInfo
+  432 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  488 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  592 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  752 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+  768 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+  832 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rewards_calcStakePoolOperatorReward
+    0 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rewards_mkPoolRewardInfo
+  456 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  512 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  616 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  776 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+  792 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+  856 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.LedgerState.PulsingReward_pulseStep
+  720 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  776 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  880 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1040 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1056 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1120 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.RewardUpdate_$wrewardStakePoolMember
+   40 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.RewardUpdate_$fPulsableRewardPulser_$cpulseM
+  928 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  984 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1088 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1248 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1264 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1328 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rewards_$wrewardOnePoolMember
+    8 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.RewardUpdate_$wrewardStakePoolMember
+  104 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.RewardUpdate_$fPulsableRewardPulser_$cpulseM
+  992 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+ 1048 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1152 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1312 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1328 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1392 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rewards_calcStakePoolMemberReward
+    0 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rewards_$wrewardOnePoolMember
+    8 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.RewardUpdate_$wrewardStakePoolMember
+  104 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.RewardUpdate_$fPulsableRewardPulser_$cpulseM
+  992 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+ 1048 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1152 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1312 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1328 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1392 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.LedgerState.PulsingReward_completeRupd
+  728 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  784 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  888 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1048 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1064 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1128 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+Không gặp trong thời gian chờ: PulsingReward.startStep, SnapShots.$wmaxPool

@@ -1,0 +1,19 @@
+a = 1 , b = 0 , giá mỗi byte kịch bản tham chiếu = 15
+kịch bản "một trong 480 khóa": 15365 byte; cùng một kịch bản nằm trong 14 đầu ra
+  số  byte kịch bản  kích thước   phí nút đòi  phí tính tay  khớp
+    0              0         196           196           196  True
+    1          15365         237        230712        230712  True
+    2          30730         273        476613        476613  True
+    3          46095         309        753219        753219  True
+    4          61460         345       1066761       1066761  True
+    5          76825         381       1398789       1398789  True
+    6          92190         417       1797085       1797085  True
+    7         107555         453       2222106       2222106  True
+    8         122920         489       2700055       2700055  True
+    9         138285         525       3241984       3241984  True
+   10         153650         561       3815889       3815889  True
+   11         169015         597       4504120       4504120  True
+   12         184380         633       5238753       5238753  True
+   13         199745         669       6064622       6064622  True
+   14         215110         705  (ConwayTxRefScriptsSizeTooBig Mismatch (RelLTEQ) {supplied: 215110, expected: 204800} :| []))
+một đầu ra bị tiêu, một đầu ra được tham chiếu: nút đòi 476613 , trừ phần kích thước còn 476340 = phí của 30730 byte: 476340

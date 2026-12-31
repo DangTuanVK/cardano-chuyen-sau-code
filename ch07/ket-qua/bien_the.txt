@@ -1,0 +1,50 @@
+Biến thể và các ca kiểm thử hỏng (aiken check --seed 1)
+
+goc                  1538 byte  bản gốc
+    lượt 1: không ca nào hỏng
+    ca bổ sung: không ca nào hỏng
+khong-nhan           1502 byte  khoản trả không cần nhãn
+    lượt 1: hai_don_mot_khoan_tra, sua_thi_tu_choi (sau 2 lần)
+    ca bổ sung: không ca nào hỏng
+nhieu-vao            1496 byte  không đếm đầu vào khi tiếp nối
+    lượt 1: hai_don_mot_dau_ra_tiep_noi
+    ca bổ sung: không ca nào hỏng
+bo-dia-chi-tra       1492 byte  không kiểm địa chỉ khoản trả
+    lượt 1: sua_thi_tu_choi (sau 9 lần)
+    ca bổ sung: không ca nào hỏng
+bo-gia-tri-tra       1508 byte  không kiểm giá trị khoản trả
+    lượt 1: sua_thi_tu_choi (sau 3 lần)
+    ca bổ sung: không ca nào hỏng
+bo-gia-tri-noi       1507 byte  không kiểm giá trị đầu ra tiếp nối
+    lượt 1: sua_thi_tu_choi (sau 6 lần)
+    ca bổ sung: không ca nào hỏng
+bo-datum             1513 byte  không kiểm datum mới
+    lượt 1: giao_tinh_han_tu_can_duoi, sua_thi_tu_choi (sau 8 lần)
+    ca bổ sung: không ca nào hỏng
+uy-thac              1550 byte  chỉ so phần thanh toán của địa chỉ
+    lượt 1: không ca nào hỏng
+    ca bổ sung: chiem_quyen_uy_thac
+bo-kich-ban          1514 byte  cho đính kèm kịch bản
+    lượt 1: sua_thi_tu_choi (sau 36 lần)
+    ca bổ sung: không ca nào hỏng
+giao-can-duoi        1533 byte  Giao tính hạn từ cận dưới
+    lượt 1: giao, giao_tinh_han_tu_can_duoi, dung_thi_nhan (sau 24 lần)
+    ca bổ sung: không ca nào hỏng
+huy-can-tren         1533 byte  Huy so cận trên
+    lượt 1: huy_khi_chua_chac_qua_han
+    ca bổ sung: không ca nào hỏng
+khieu-nai-can-duoi   1533 byte  KhieuNai so cận dưới
+    lượt 1: không ca nào hỏng
+    ca bổ sung: khieu_nai_khi_chua_chac_con_han
+nhan-khong-ky        1520 byte  Nhan không cần chữ ký
+    lượt 1: sua_thi_tu_choi (sau 25 lần)
+    ca bổ sung: không ca nào hỏng
+huy-moi-luc          1518 byte  Huy ở mọi trạng thái
+    lượt 1: sai_trang_thai_huy
+    ca bổ sung: không ca nào hỏng
+phan-xu-moi-luc      1519 byte  PhanXu ở mọi trạng thái
+    lượt 1: sai_trang_thai_phan_xu
+    ca bổ sung: không ca nào hỏng
+mot-vao              1542 byte  thay nhãn bằng đếm đầu vào
+    lượt 1: hai_don_hai_khoan_tra, sua_thi_tu_choi (sau 2 lần)
+    ca bổ sung: không ca nào hỏng

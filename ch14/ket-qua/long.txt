@@ -1,0 +1,31 @@
+An có 3 ADA và 100 FOO, muốn chuyển 60 FOO cho Cường và trả công 10 FOO; Bình có 100 ADA, trả phí.
+  tiêu - tạo của giao dịch con: +10 FOO; của giao dịch đỉnh: -10 FOO; của cả lô: 0
+
+Các lỗi (mỗi dòng: phép thử, phản ứng của nút):
+lô không cân bằng (thiếu 10 FOO)                           ValueNotConservedUTxO
+giao dịch con không có chữ ký                              SubMissingVKeyWitnessesUTXOW
+hai giao dịch con cùng tiêu một đầu ra                     SubBadInputsUTxO + ValueNotConservedUTxO
+giao dịch đỉnh và con cùng tiêu một đầu ra                 BadInputsUTxO
+con thứ hai tiêu đầu ra của con thứ nhất                   BadInputsUTxO + ValueNotConservedUTxO
+giao dịch đỉnh tiêu đầu ra của con                         BadInputsUTxO + ValueNotConservedUTxO
+giao dịch con có trường phí (khóa 2)                       DeserialiseFailure: Unknown field key 2
+giao dịch con có thế chấp (khóa 13)                        DeserialiseFailure: Unknown field key 13
+lồng hai mức (khóa 23 trong con)                           DeserialiseFailure: Unknown field key 23
+giao dịch con không có đầu vào                             SubInputSetEmptyUTxO
+giao dịch con hết hạn                                      SubOutsideValidityIntervalUTxO
+con đòi khóa của Cường làm guard, đỉnh không khai          MissingRequiredGuards
+đỉnh khai guard, thiếu chữ ký của Cường                    MissingVKeyWitnessesUTXOW
+như trên, có datum cho guard là khóa                       BearerClosed
+
+Các lô được nhận:
+đỉnh khai guard và có chữ ký của Cường                     NHẬN, 566 byte
+chuyển token, Bình trả phí thay An                         NHẬN, 545 byte
+  đỉnh #0 (Bình): 99.6 ADA, 10 FOO; mã giao dịch 4242bfda…
+  con #0 (Cường): 1.5 ADA, 60 FOO; mã giao dịch e2f508a1…
+  con #1 (An): 1.5 ADA, 30 FOO; mã giao dịch e2f508a1…
+  giao dịch con 305 byte trong lô 545 byte; phí tối thiểu cho cả lô 44*544 + 155381 = 179317 lovelace, đã trả 400000
+  giao dịch một đầu vào, một đầu ra: 197 byte; thêm một con như thế: 392; thêm hai con: 582
+phí một lovelace dưới mức tối thiểu                        FeeTooSmallUTxO
+phí đúng bằng mức tối thiểu                                NHẬN, 392 byte
+
+18/18 phép thử đúng dự đoán

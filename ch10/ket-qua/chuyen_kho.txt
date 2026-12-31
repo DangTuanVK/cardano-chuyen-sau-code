@@ -1,0 +1,37 @@
+k = 5, slot 0,02 giây, f = 0,5; nút chạy 200 giây
+khối tạo ra: 5079; khối chép sang kho bất biến: 5074; số chunk: 200 (mỗi chunk 50 slot)
+
+5 lần chép đầu (giây, khối chép, slot, đỉnh chuỗi lúc chép, khoảng cách):
+    0.202  khối   0  slot   2  đỉnh   5  cách 5
+    0.223  khối   1  slot   4  đỉnh   6  cách 5
+    0.242  khối   2  slot   5  đỉnh   7  cách 5
+    0.304  khối   3  slot   7  đỉnh   8  cách 5
+    0.362  khối   4  slot   8  đỉnh   9  cách 5
+khoảng cách đỉnh - khối được chép, trên mọi lần chép: {5: 5074}
+số lần hẹn dọn: 5074; số lần dọn thật: 14
+
+Các lần dọn (giây, slot s, lần hẹn cho s lúc, trễ):
+    69.99  s =   487  hẹn    9.94  trễ  60.05
+    79.99  s =   992  hẹn   19.98  trễ  60.01
+    89.99  s =  1487  hẹn   29.98  trễ  60.01
+    99.99  s =  1984  hẹn   39.84  trễ  60.15
+   109.99  s =  2480  hẹn   49.98  trễ  60.01
+   119.99  s =  2981  hẹn   59.98  trễ  60.01
+   129.99  s =  3493  hẹn   69.98  trễ  60.01
+   139.99  s =  3990  hẹn   79.98  trễ  60.01
+   149.99  s =  4488  hẹn   89.98  trễ  60.01
+   159.99  s =  4989  hẹn   99.94  trễ  60.05
+   169.99  s =  5491  hẹn  109.98  trễ  60.01
+   179.99  s =  5991  hẹn  119.96  trễ  60.03
+   189.99  s =  6480  hẹn  129.86  trễ  60.13
+   199.99  s =  6993  hẹn  139.98  trễ  60.01
+trễ từ lúc hẹn khối mới nhất trong lô: 60.01 .. 60.15 giây; hai lần dọn cách nhau 10.00 .. 10.00 giây
+
+Tệp của kho tạm (tạo lúc, xóa lúc, byte lớn nhất):
+  blocks-0.dat       0.1    110.0  857545
+  blocks-1.dat      40.8    140.1  858000
+  blocks-2.dat      79.4    180.0  858000
+  blocks-3.dat     118.4      còn  858000
+  blocks-4.dat     156.5      còn  858000
+  blocks-5.dat     197.2      còn  66066
+nhiều nhất 3 tệp cùng lúc; khi dừng còn ['blocks-3.dat', 'blocks-4.dat', 'blocks-5.dat']

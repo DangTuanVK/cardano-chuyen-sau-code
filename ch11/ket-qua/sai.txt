@@ -1,0 +1,27 @@
+sai số hiệu mạng                     đóng sau   0.00 s (RST)
+    trả lời: [2, [2, 15, 'version data mismatch: NodeToNodeVersionData {networkMagic = NetworkMagic 42, diffusionMode = InitiatorAndResponderDiffusionMode, peerSharing = PeerSharingDisabled, query = False, perasSupport = PerasUnsupported} /= NodeToNodeVersionData {networkMagic = NetworkMagic 764824073, diffusionMode = InitiatorOnlyDiffusionMode, peerSharing = PeerSharingDisabled, query = False, perasSupport = PerasUnsupported}']]
+    nhật ký: HandshakeError (Refused NodeToNodeV_15 "version data mismatch: NodeToNodeVersionData {networkMagic = NetworkMagic 42, diffusionMode = InitiatorAndResponderDiffusionMode, peerSharing = PeerSharingDisabled, query = False, perasSupport = PerasUnsupported} /= Node
+chỉ đề nghị phiên bản 11, 12, 13     đóng sau   0.00 s (RST)
+    trả lời: [2, [0, [14, 15]]]
+    nhật ký: HandshakeError (VersionMismatch [NodeToNodeV_14,NodeToNodeV_15] [])
+cờ query                             đóng sau   0.00 s (RST)
+    trả lời: ['QueryReply', {14: [42, False, 0, False], 15: [42, False, 0, False]}]
+    nhật ký: HandshakeQuery
+mở TCP, không bắt tay                đóng sau  10.00 s (RST)
+    nhật ký: HandshakeProtocolLimit {'agency': 'SingPropose', 'kind': 'ProtocolLimitFailure'}
+bắt tay xong, không gửi gì           đóng sau   4.99 s (RST)
+gửi AwaitReply ở StIdle              đóng sau   0.03 s (RST)
+    nhật ký: DecoderFailure (ChainSync (..) ClientHasAgency (SingIdle) (DeserialiseFailure 2 "codecChainSync (ClientHasAgency, SingIdle) unexpected key (1, 1)")
+số giao thức 7                       đóng sau   0.01 s (RST)
+    nhật ký: UnknownMiniProtocol (MiniProtocolNum 7)
+FindIntersect 1900 điểm              đóng sau   0.03 s (RST)
+    nhật ký: ExceededSizeLimit (ChainSync (..) ClientHasAgency (SingIdle)
+khung hứa 100 byte, gửi 1 byte       đóng sau   5.00 s (RST)
+RequestRange có hai đầu ngược thứ tự đóng sau   0.03 s (RST)
+    nhật ký: InvalidIteratorRange (StreamFromInclusive (RealPoint (SlotNo 9) 0..0)) (StreamToInclusive (RealPoint (SlotNo 3) 0..0))
+dồn 7214 RequestNext                 còn mở sau 40 s
+dồn 7215 RequestNext                 đóng sau   0.02 s (RST)
+    nhật ký: IngressQueueOverRun (MiniProtocolNum 2) InitiatorDir
+trả lời thừa một mã giao dịch        đóng sau   0.02 s (RST)
+    trả lời: nút xin 3 mã, ta gửi 4
+    nhật ký: ProtocolErrorTxIdsNotRequested

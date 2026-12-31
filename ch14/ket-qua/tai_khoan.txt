@@ -1,0 +1,19 @@
+Tài khoản của An vừa đăng ký, số dư 0 ADA
+gửi 5 ADA vào tài khoản chưa đăng ký                       DirectDepositAccountsMissing
+gửi 10 ADA                                                 NHẬN, 236 byte; số dư 10 ADA
+rút 11 ADA                                                 WithdrawalAmountsExceedingOriginalBalance
+rút một phần, 4 ADA                                        NHẬN, 336 byte; số dư 6 ADA
+cùng giao dịch: gửi 5, rút 8                               WithdrawalAmountsExceedingOriginalBalance
+cùng giao dịch: gửi 5, rút 5                               NHẬN, 375 byte; số dư 6 ADA
+khoảng số dư [7, 10)                                       BalancesOutsideAccountBalanceIntervals
+khoảng số dư [6, 6): cận trên không thuộc khoảng           BalancesOutsideAccountBalanceIntervals
+khoảng số dư [6, 7)                                        NHẬN, 242 byte; số dư 6 ADA
+số dư đúng bằng 6                                          NHẬN, 236 byte; số dư 6 ADA
+hai con cùng rút 4                                         WithdrawalAmountsExceedingOriginalBalance
+hai con cùng rút 2                                         NHẬN, 860 byte; số dư 2 ADA
+con gửi 5, đỉnh rút 5                                      WithdrawalAmountsExceedingOriginalBalance
+con gửi 5; đỉnh khai khoảng số dư [7, 8)                   NHẬN, 476 byte; số dư 7 ADA
+con gửi 5; đỉnh khai khoảng số dư đầu lô [8, 9)            BalancesOutsideStartingAccountBalanceIntervals
+đầu lô [7, 8), con thấy [7, 8), đỉnh thấy [12, 13)         NHẬN, 566 byte; số dư 12 ADA
+
+16/16 phép thử đúng dự đoán

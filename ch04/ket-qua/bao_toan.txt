@@ -1,0 +1,55 @@
+S0. ban đầu (epoch 0, slot 34)
+    UTXO        90003018000000
+    phí                      0
+    đặt cọc                  0
+    đóng góp                 0
+    thưởng                   0
+    ngân khố                 0
+    dự trữ       9997002000000
+    tổng       100000020000000  so với maxLovelaceSupply: +0; nghĩa vụ hoàn cọc: 4200000
+    khóa của utxoState: ['deposited', 'fees', 'ppups', 'stake', 'utxo']
+S1. sau giao dịch trả phí 200000 (epoch 0, slot 72)
+    UTXO        90003017800000  -200000
+    phí                 200000  +200000
+    đặt cọc                  0
+    đóng góp                 0
+    thưởng                   0
+    ngân khố                 0
+    dự trữ       9997002000000
+    tổng       100000020000000  so với maxLovelaceSupply: +0; nghĩa vụ hoàn cọc: 4200000
+S2. sau giao dịch đăng ký tài khoản, phí 200000 (epoch 0, slot 77)
+    UTXO        90003017200000  -600000
+    phí                 400000  +200000
+    đặt cọc             400000  +400000
+    đóng góp                 0
+    thưởng                   0
+    ngân khố                 0
+    dự trữ       9997002000000
+    tổng       100000020000000  so với maxLovelaceSupply: +0; nghĩa vụ hoàn cọc: 4600000
+S3. sau giao dịch đóng góp 7 ADA cho ngân khố, phí 200000 (epoch 0, slot 97)
+    UTXO        90003010000000  -7200000
+    phí                 600000  +200000
+    đặt cọc             400000
+    đóng góp           7000000  +7000000
+    thưởng                   0
+    ngân khố                 0
+    dự trữ       9997002000000
+    tổng       100000020000000  so với maxLovelaceSupply: +0; nghĩa vụ hoàn cọc: 4600000
+S4. sau ranh giới vào epoch 1 (epoch 1, slot 201)
+    UTXO        90003010000000
+    phí                 600000
+    đặt cọc            4600000  +4200000
+    đóng góp                 0  -7000000
+    thưởng                   0
+    ngân khố           7000000  +7000000
+    dự trữ       9997002000000
+    tổng       100000024200000  so với maxLovelaceSupply: +4200000; nghĩa vụ hoàn cọc: 4600000
+S5. sau ranh giới vào epoch 2 (epoch 2, slot 401)
+    UTXO        90003010000000
+    phí                 600000
+    đặt cọc            4600000
+    đóng góp                 0
+    thưởng                   0
+    ngân khố           7000000
+    dự trữ       9997002000000
+    tổng       100000024200000  so với maxLovelaceSupply: +4200000; nghĩa vụ hoàn cọc: 4600000

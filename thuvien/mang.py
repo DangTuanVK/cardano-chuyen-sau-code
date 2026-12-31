@@ -1,5 +1,5 @@
 """Mở, dùng và đóng mạng cục bộ một nút (code/mang/mang.sh) từ chương trình Python."""
-import json, os, signal, subprocess, time
+import glob, json, os, signal, subprocess, time
 G = os.path.dirname(os.path.abspath(__file__))
 
 class Loi(RuntimeError): pass
@@ -11,13 +11,28 @@ class Mang:
         s.p = subprocess.Popen([G + '/../mang/mang.sh', 'chay', s.d, str(s.epoch)], stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT, start_new_session=True)
         for _ in range(120):
             try:
-                if s.cli('query', 'tip', js=True).get('block', 0): break
+                if s.cli('query', 'tip', js=True).get('block', 0) and s.da_kiem_pool(): break
             except Loi: pass
             time.sleep(.5)
         else: s.__exit__(); raise Loi('mạng không tạo khối')
         s.vi = {n: s.cli('address', 'build', '--payment-verification-key-file', f'{s.d}/utxo-keys/utxo{n}/utxo.vkey') for n in (1, 2)}
         return s
+    def da_kiem_pool(s):
+        """cardano-testnet đếm pool một lần lúc khởi động (ghi current-stake-pools.json) và tự đóng mạng nếu số pool khác cấu hình.
+        Phải chờ phép kiểm này xong; đăng ký pool trước đó làm mạng bị đóng."""
+        try: return bool(json.load(open(s.d + '/current-stake-pools.json')))
+        except (OSError, ValueError): return False
     def __exit__(s, *a):
+        try: s.dong_nhom()
+        finally: s.dong_nut()
+    def dong_nut(s):
+        """Dừng nút còn sót: nút ở nhóm tiến trình riêng, và không nhận được tín hiệu nếu đang bị gdb giữ."""
+        for f in glob.glob(s.d + '/logs/node*/node.pid'):
+            try:
+                pid = int(open(f).read())
+                if os.path.realpath(os.readlink(f'/proc/{pid}/cwd')) == os.path.realpath(s.d): os.kill(pid, signal.SIGKILL)
+            except (OSError, ValueError): pass
+    def dong_nhom(s):
         for t, cho in ((signal.SIGINT, 5), (signal.SIGTERM, 3), (signal.SIGKILL, 1)):
             try: os.killpg(s.p.pid, t)
             except ProcessLookupError: return

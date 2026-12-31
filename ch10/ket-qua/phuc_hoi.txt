@@ -1,0 +1,57 @@
+Kho gốc: 58 khối bất biến trong 3 chunk, khối bất biến cuối ở slot 118; tắt đúng cách, có tệp clean: True
+
+A. mở lại, không sửa gì
+  có tệp clean lúc mở: True
+  sự kiện: ValidatedLastLocation
+  số chunk được kiểm: 1
+  đỉnh bất biến khi mở: slot 118 ; chép lại từ kho tạm: 0 khối
+  đỉnh chuỗi sau khi mở: khối 62 slot 124 
+
+B. cắt 200 byte cuối của chunk cuối
+  có tệp clean lúc mở: True
+  sự kiện: InvalidChunkFile, RewriteSecondaryIndex, RewritePrimaryIndex, ValidatedLastLocation
+  số chunk được kiểm: 1
+  đỉnh bất biến khi mở: slot 115 ; chép lại từ kho tạm: 1 khối
+  đỉnh chuỗi sau khi mở: khối 62 slot 124 
+
+C. xóa hai chỉ mục của chunk cuối
+  có tệp clean lúc mở: True
+  sự kiện: MissingSecondaryIndex, RewriteSecondaryIndex, MissingPrimaryIndex, RewritePrimaryIndex, ValidatedLastLocation
+  số chunk được kiểm: 1
+  đỉnh bất biến khi mở: slot 118 ; chép lại từ kho tạm: 0 khối
+  đỉnh chuỗi sau khi mở: khối 62 slot 124 
+
+D. lật một bit trong khối thứ 6 (slot 5), còn tệp clean
+  có tệp clean lúc mở: True
+  sự kiện: ValidatedLastLocation
+  số chunk được kiểm: 1
+  đỉnh bất biến khi mở: slot 118 ; chép lại từ kho tạm: 0 khối
+  đỉnh chuỗi sau khi mở: khối None slot None ; LỖI The ImmutableDB got corrupted, full validation will be enabled for the next startup
+
+D2. mở lại thêm một lần sau D
+  có tệp clean lúc mở: False
+  sự kiện: LastShutdownUnclean, InvalidChunkFile, RewriteSecondaryIndex, RewritePrimaryIndex, ChunkFileDoesntFit, ValidatedLastLocation
+  số chunk được kiểm: 2
+  đỉnh bất biến khi mở: slot 4 ; chép lại từ kho tạm: 53 khối
+  đỉnh chuỗi sau khi mở: khối 62 slot 124 
+
+E. như D, xóa tệp clean
+  có tệp clean lúc mở: False
+  sự kiện: LastShutdownUnclean, InvalidChunkFile, RewriteSecondaryIndex, RewritePrimaryIndex, ChunkFileDoesntFit, ValidatedLastLocation
+  số chunk được kiểm: 2
+  đỉnh bất biến khi mở: slot 4 ; chép lại từ kho tạm: 53 khối
+  đỉnh chuỗi sau khi mở: khối 62 slot 124 
+
+F. như E, xóa cả kho tạm
+  có tệp clean lúc mở: False
+  sự kiện: LastShutdownUnclean, InvalidChunkFile, RewriteSecondaryIndex, RewritePrimaryIndex, ChunkFileDoesntFit, ValidatedLastLocation
+  số chunk được kiểm: 2
+  đỉnh bất biến khi mở: slot 4 ; chép lại từ kho tạm: 0 khối
+  đỉnh chuỗi sau khi mở: khối 4 slot 4 
+
+G. chỉ xóa kho tạm
+  có tệp clean lúc mở: True
+  sự kiện: ValidatedLastLocation
+  số chunk được kiểm: 1
+  đỉnh bất biến khi mở: slot 118 ; chép lại từ kho tạm: 0 khối
+  đỉnh chuỗi sau khi mở: khối 57 slot 118 

@@ -1,0 +1,23 @@
+[1] Khối số 7, slot 176, 5 giao dịch gửi theo thứ tự với cờ [True, False, True, False, True]
+    header             850 byte   băm 3f0ffeaa8ed6b152…
+    thân giao dịch    1006 byte   băm b30fa62c1956de92…
+    nhân chứng        1496 byte   băm d9dd910b360d117e…
+    dữ liệu phụ          1 byte   băm d36a2619a6724946…   byte a0
+    giao dịch hỏng       3 byte   băm eff9e47106c9cdcb…   byte 820103
+    chỉ số hỏng [1, 3] -> cờ [True, False, True, False, True]
+    redeemer trong phần nhân chứng: [42, 41, 42, 41, 42]
+
+[2] Băm thân khối
+    trong header: a68b110994b57374374aac082cea84fca3d7fa48d8adfe5e2a5616d808f4be8e
+    tự tính     : a68b110994b57374374aac082cea84fca3d7fa48d8adfe5e2a5616d808f4be8e | khớp: True
+    đổi danh sách hỏng thành rỗng: 01374c61107bdbc8…
+    thêm chỉ số 0: 4ab839a4eabe46ea…
+    số byte khai trong header 2506, tổng bốn phần 2506
+
+[3] Tiền thu của năm giao dịch
+    giao dịch 0: cờ True, đầu ra trong tập UTXO [0] giá trị [4000000] | quỹ phí nhận 1000000
+    giao dịch 1: cờ False, đầu ra trong tập UTXO [1] giá trị [8499999] | quỹ phí nhận 1500001
+    giao dịch 2: cờ True, đầu ra trong tập UTXO [0] giá trị [4000000] | quỹ phí nhận 1000000
+    giao dịch 3: cờ False, đầu ra trong tập UTXO [1] giá trị [8499997] | quỹ phí nhận 1500003
+    giao dịch 4: cờ True, đầu ra trong tập UTXO [0] giá trị [4000000] | quỹ phí nhận 1000000
+    tổng 6000004

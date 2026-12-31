@@ -1,0 +1,20 @@
+Kiểm với bảng của đặc tả (n_opt = 100, R = 1): lambda, c, r, a0 -> S
+  0.01 0.001 0.9 0.02: 0.2450, đặc tả 0.2450 ĐẠT
+  0.01 0.001 0.9 0.1: 0.4450, đặc tả 0.4450 ĐẠT
+  0.01 0.005 0.9 0.3: 0.3917, đặc tả 0.3917 ĐẠT
+  0.005 0.01 0.9 0.5: 0.1000, đặc tả 0.1000 ĐẠT
+  0.001 0.001 0.9 0.5: 0.0350, đặc tả 0.0350 ĐẠT
+  0.01 0.003 0.5 0.5: 0.2750, đặc tả 0.2750 ĐẠT
+  0.005 0.001 0.5 0.3: 0.1417, đặc tả 0.1417 ĐẠT
+
+Mạng chính, số tròn R = 14,2 triệu, T = 38,5 tỷ, n_opt = 500, a0 = 0,3; 2661 pool, dùng cam kết và phí khai báo
+  hạng 1: lợi nhuận tiềm năng 28144.9 ADA, cam kết 76000000, phí 170
+  hạng 100: lợi nhuận tiềm năng 21688.9 ADA, cam kết 150000, phí 170
+  hạng 250: lợi nhuận tiềm năng 21677.0 ADA, cam kết 10000, phí 170
+  hạng 500: lợi nhuận tiềm năng 21676.2 ADA, cam kết 0, phí 170
+  hạng 1000: lợi nhuận tiềm năng 21509.7 ADA, cam kết 100000, phí 345
+Đối thủ cần 250 pool vượt pool hạng 250 (cam kết 10000, phí 170):
+  khai phí 0: tổng cam kết 0.00 triệu ADA = 0.0000% của T
+  khai phí 170, mức tối thiểu: tổng cam kết 2.50 triệu ADA = 0.0065% của T
+Một ADA phí khai thấp bù được 11749 ADA cam kết mỗi pool; bớt 170 ADA phí bù 2.00 triệu ADA
+Cam kết của 250 pool khi pool hạng 250 cam kết 1, 5, 20, 77 triệu ADA, cùng phí: 0.25 tỷ (0.65% của T); 1.25 tỷ (3.25% của T); 5.00 tỷ (12.99% của T); 19.25 tỷ (50.00% của T)

@@ -1,0 +1,24 @@
+[1] Bản gốc, aiken check --seed 1: {'total': 14, 'passed': 14, 'failed': 0, 'kind': {'unit': 12, 'property': 2}}
+    giao                                pass    232666 mem    82170167 cpu
+    nhan                                pass    197206 mem    66409671 cpu
+    het_kiem                            pass    262553 mem    88143361 cpu
+    giao_tinh_han_tu_can_duoi           pass    248921 mem    85824280 cpu
+    huy_khi_chua_chac_qua_han           pass    291560 mem    93959655 cpu
+    hai_don_mot_khoan_tra               pass    411203 mem   138856426 cpu
+    hai_don_hai_khoan_tra               pass    417982 mem   144603952 cpu
+    hai_don_mot_dau_ra_tiep_noi         pass    383949 mem   124537027 cpu
+    dung_thi_nhan                       pass  100 lần
+    sua_thi_tu_choi                     pass  100 lần
+    sai_trang_thai_huy                  pass    234555 mem    75849428 cpu
+    sai_trang_thai_phan_xu              pass    191977 mem    62594346 cpu
+    khieu_nai_khi_chua_chac_con_han     pass    260608 mem    83258451 cpu
+    chiem_quyen_uy_thac                 pass    234740 mem    78154416 cpu
+
+[2] Tính chất sua_thi_tu_choi trên các biến thể: phản ví dụ sau khi rút gọn
+    khong-nhan        lần   2: (Nhan, DoiNhan(1))   | rút gọn từ 3 lựa chọn, 42 bước
+    bo-dia-chi-tra    lần   9: (Nhan, DiaChi(0))   | rút gọn từ 3 lựa chọn, 70 bước
+    bo-gia-tri-tra    lần   3: (Nhan, GiaTri(0))   | rút gọn từ 3 lựa chọn, 42 bước
+    bo-gia-tri-noi    lần   6: (Giao, GiaTri(0))   | rút gọn từ 3 lựa chọn, 28 bước
+    bo-datum          lần   8: (Giao, DoiNhan(1))   | rút gọn từ 3 lựa chọn, 28 bước
+    bo-kich-ban       lần  36: (Giao, KemKichBan)   | rút gọn từ 3 lựa chọn, 42 bước
+    nhan-khong-ky     lần  25: (Nhan, BoChuKy)   | rút gọn từ 3 lựa chọn, 26 bước

@@ -1,0 +1,14 @@
+447 lệnh trích nguồn trong 14 chương
+230 tệp, 476 hàng khai báo
+425 tên trong văn có nhiều định nghĩa, không đưa vào bảng
+cardano-node: 1 tệp
+cardano-ledger: 87 tệp
+cardano-ledger (gói mary): 2 tệp
+cardano-ledger (gói cardano-protocol): 4 tệp
+ouroboros-consensus: 68 tệp
+ouroboros-network: 26 tệp
+plutus: 18 tệp
+cardano-base: 12 tệp
+aiken: 8 tệp
+aiken-stdlib: 3 tệp
+formal-ledger-specifications: 1 tệp

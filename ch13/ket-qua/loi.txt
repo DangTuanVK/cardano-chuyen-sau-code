@@ -1,0 +1,46 @@
+Đề xuất ở epoch 0: 0 đổi tham số, 1 thông tin, 2 rút ngân khố, 3 lên giao thức 11.1; govActionLifetime = 1
+
+Đề xuất
+  nâng thẳng lên giao thức 13: DeserialiseFailure 140 "Protocol version Version 13 exceeds the maximum expected version of Version 12")
+  giao thức 12.1, số phụ khác 0: ProposalCantFollow [12.1 so với 11.0]
+  giao thức 11.3 nối sau đề xuất 11.1: ProposalCantFollow [11.3 so với 11.1]
+  tham số nOpt = 0: MalformedProposal
+  bản cập nhật tham số rỗng: MalformedProposal
+  tài khoản hoàn cọc chưa đăng ký: ProposalReturnAccountDoesNotExist
+  chi ngân khố cho tài khoản chưa đăng ký: TreasuryWithdrawalReturnAccountsDoNotExist
+  cọc 999 ADA, quy định 1000: ProposalDepositIncorrect + ValueNotConservedUTxO [999000000 so với 1000000000]
+  tài khoản hoàn cọc thuộc mạng chính: ProposalProcedureNetworkIdMismatch
+  chi ngân khố cho tài khoản mạng chính: TreasuryWithdrawalsNetworkIdMismatch
+  kèm kịch bản hàng rào khi hiến pháp không khai: InvalidGuardrailsScriptHash + MissingScriptWitnessesUTXOW
+  chi 0 lovelace: ZeroTreasuryWithdrawals
+  vừa thêm vừa bớt cùng một thành viên: ConflictingCommitteeUpdate
+  thêm thành viên có nhiệm kỳ đã hết: ExpirationEpochTooSmall
+  nhiệm kỳ 500 epoch, tối đa 146: CHẤP NHẬN
+  đổi tham số nối sau một đề xuất khác mục đích: InvalidPrevGovActionId
+
+Phiếu
+  DRep chưa đăng ký: VotersDoNotExist
+  khóa nóng không thuộc ủy ban: VotersDoNotExist + UnelectedCommitteeVoters
+  hành động không tồn tại: GovActionsDoNotExist
+  pool bỏ phiếu cho việc rút ngân khố: DisallowedVoters
+  pool bỏ phiếu cho tham số không thuộc nhóm an ninh: DisallowedVoters
+  thiếu chữ ký của DRep: MissingVKeyWitnessesUTXOW
+  một phiếu sai kéo theo cả giao dịch: VotersDoNotExist
+
+Chứng chỉ
+  đăng ký DRep hai lần: ConwayDRepAlreadyRegistered
+  cọc DRep 499 ADA: ConwayDRepIncorrectDeposit + ValueNotConservedUTxO [499000000 so với 500000000]
+  hủy DRep chưa đăng ký: ConwayDRepNotRegistered
+  hoàn cọc DRep sai số: ConwayDRepIncorrectRefund [501000000 so với 500000000]
+  chọn một DRep chưa đăng ký: DelegateeDRepNotRegisteredDELEG
+  khóa nóng của người ngoài ủy ban: ConwayCommitteeIsUnknown
+  ủy quyền lại sau khi từ chức: ConwayCommitteeHasPreviouslyResigned
+  thành viên đã từ chức bỏ phiếu: VotersDoNotExist + UnelectedCommitteeVoters
+
+D1 bỏ phiếu thuận, sau đó chống; phiếu được giữ: ['VoteNo']
+Số phiếu DRep của đề xuất trước và sau khi D2 hủy đăng ký: 2, 1
+
+Epoch 2, đề xuất có hạn cuối ở epoch 1
+  phiếu cho hành động quá hạn: VotingOnExpiredGovAction
+  khóa nóng của thành viên hết nhiệm kỳ (epoch 1): VotingOnExpiredGovAction
+  thành viên hết nhiệm kỳ bỏ phiếu cho hành động còn hạn: CHẤP NHẬN

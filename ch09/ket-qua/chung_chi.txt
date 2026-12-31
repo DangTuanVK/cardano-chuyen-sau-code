@@ -1,0 +1,78 @@
+
+[chứng chỉ gốc: bộ đếm 0, bắt đầu ở chu kỳ 0] tới slot 200, chu kỳ 5; bộ đếm của pool 1 trong trạng thái: 0
+  Forge.Loop.AdoptedBlock                 75 lần, slot 0..197
+  Forge.Loop.ForgedBlock                  75 lần, slot 0..197
+  Forge.Loop.NodeIsLeader                 75 lần, slot 0..197
+  Forge.Loop.NodeNotLeader               126 lần, slot 1..200
+
+[tiếp tục với chứng chỉ gốc] tới slot 279, chu kỳ 6; bộ đếm của pool 1 trong trạng thái: 0
+  Forge.Loop.AdoptedBlock                 28 lần, slot 203..277
+  Forge.Loop.ForgedBlock                  28 lần, slot 203..277
+  Forge.Loop.NodeIsLeader                 28 lần, slot 203..277
+  Forge.Loop.NodeNotLeader                51 lần, slot 201..279
+
+[hết 7 chu kỳ] tới slot 315, chu kỳ 7; bộ đếm của pool 1 trong trạng thái: 0
+  Forge.Loop.ForgeStateUpdateError        36 lần, slot 280..315
+    Forge.Loop.ForgeStateUpdateError: {"kind": "TraceForgeStateUpdateError", "reason": {"forgeStateUpdateError": {"kesInfo": {"endPeriod": 6, "evolution": 7, "keyExpiresIn": 1, "kind": "ExpiryLogMessage", "startPeriod": 0}, "kind": "KESCouldNotEvolve", "targetPeriod": 7}, "kind": "HardForkForgeStateUpdateError"}, "slot": 280}
+
+[bộ đếm 2, chu kỳ 7] tới slot 355, chu kỳ 8; bộ đếm của pool 1 trong trạng thái: 0
+  Forge.Loop.ForgeStateUpdateError         2 lần, slot 316..317
+  Forge.Loop.ForgedBlock                  13 lần, slot 319..355
+  Forge.Loop.ForgedInvalidBlock           13 lần, slot 319..355
+  Forge.Loop.NodeIsLeader                 13 lần, slot 319..355
+  Forge.Loop.NodeNotLeader                26 lần, slot 317..353
+    Forge.Loop.ForgeStateUpdateError: {"kind": "TraceForgeStateUpdateError", "reason": {"forgeStateUpdateError": {"kesInfo": {"endPeriod": 6, "evolution": 7, "keyExpiresIn": 1, "kind": "ExpiryLogMessage", "startPeriod": 0}, "kind": "KESKeyAlreadyPoisoned", "targetPeriod": 7}, "kind": "HardForkForgeStateUpdateError"}, "slot": 316}
+    Forge.Loop.ForgedInvalidBlock: {"kind": "TraceForgedInvalidBlock", "reason": {"error": {"currentCounter": 2, "kind": "CounterOverIncrementedOCERT", "lastCounter": 0}, "kind": "HeaderProtocolError"}, "slot": 319}
+
+[bộ đếm 1, chu kỳ 8] tới slot 400, chu kỳ 10; bộ đếm của pool 1 trong trạng thái: 1
+  Forge.Loop.AdoptedBlock                 16 lần, slot 358..400
+  Forge.Loop.ForgedBlock                  19 lần, slot 356..400
+  Forge.Loop.ForgedInvalidBlock            3 lần, slot 356..358
+  Forge.Loop.NodeIsLeader                 19 lần, slot 356..400
+  Forge.Loop.NodeNotLeader                27 lần, slot 362..399
+    Forge.Loop.ForgedInvalidBlock: {"kind": "TraceForgedInvalidBlock", "reason": {"error": {"currentCounter": 2, "kind": "CounterOverIncrementedOCERT", "lastCounter": 0}, "kind": "HeaderProtocolError"}, "slot": 356}
+
+[bộ đếm 0, chu kỳ 9] tới slot 435, chu kỳ 10; bộ đếm của pool 1 trong trạng thái: 1
+  Forge.Loop.AdoptedBlock                  3 lần, slot 401..403
+  Forge.Loop.DidntAdoptBlock               1 lần, slot 403..403
+  Forge.Loop.ForgedBlock                  20 lần, slot 401..432
+  Forge.Loop.ForgedInvalidBlock           16 lần, slot 404..432
+  Forge.Loop.NodeIsLeader                 20 lần, slot 401..432
+  Forge.Loop.NodeNotLeader                16 lần, slot 407..435
+    Forge.Loop.DidntAdoptBlock: {"kind": "TraceDidntAdoptBlock", "slot": 403}
+    Forge.Loop.ForgedInvalidBlock: {"kind": "TraceForgedInvalidBlock", "reason": {"error": {"currentCounter": 0, "kind": "CounterTooSmallOCERT", "lastCounter": 1}, "kind": "HeaderProtocolError"}, "slot": 404}
+
+[bộ đếm 2, chu kỳ 12 (chưa tới)] tới slot 479, chu kỳ 11; bộ đếm của pool 1 trong trạng thái: 1
+  Forge.Loop.ForgedBlock                   1 lần, slot 436..436
+  Forge.Loop.ForgedInvalidBlock            1 lần, slot 436..436
+  Forge.Loop.NodeCannotForge              13 lần, slot 442..474
+  Forge.Loop.NodeIsLeader                  1 lần, slot 436..436
+  Forge.Loop.NodeNotLeader                31 lần, slot 437..479
+    Forge.Loop.ForgedInvalidBlock: {"kind": "TraceForgedInvalidBlock", "reason": {"error": {"currentCounter": 0, "kind": "CounterTooSmallOCERT", "lastCounter": 1}, "kind": "HeaderProtocolError"}, "slot": 436}
+    Forge.Loop.NodeCannotForge: {"kind": "TraceNodeCannotForge", "reason": {"currentKesPeriod": 11, "kind": "PraosCannotForgeKeyNotUsableYet", "opCertStartingKesPeriod": 12}, "slot": 442}
+
+[cùng chứng chỉ, đã tới chu kỳ 12] tới slot 516, chu kỳ 12; bộ đếm của pool 1 trong trạng thái: 2
+  Forge.Loop.AdoptedBlock                 16 lần, slot 483..512
+  Forge.Loop.ForgedBlock                  16 lần, slot 483..512
+  Forge.Loop.NodeIsLeader                 16 lần, slot 483..512
+  Forge.Loop.NodeNotLeader                20 lần, slot 480..515
+
+Nút 2 ngắt kết nối vì header của pool 1:
+  header ở slot 326: CounterOverIncrementedOCERT 0 2  [ChainSync.Client.Exception]
+
+[mạng một pool, chứng chỉ gốc] tới slot 101, chu kỳ 2; bộ đếm của pool 1 trong trạng thái: 0
+  Forge.Loop.AdoptedBlock                 41 lần, slot 0..101
+  Forge.Loop.ForgedBlock                  41 lần, slot 0..101
+  Forge.Loop.NodeIsLeader                 41 lần, slot 0..101
+  Forge.Loop.NodeNotLeader                61 lần, slot 1..100
+
+[bộ đếm 5: không còn khối hợp lệ] tới slot 190, chu kỳ 4; bộ đếm của pool 1 trong trạng thái: 0
+  Forge.Loop.AdoptedBlock                  2 lần, slot 103..104
+  Forge.Loop.ForgedBlock                  31 lần, slot 103..164
+  Forge.Loop.ForgedInvalidBlock           29 lần, slot 104..164
+  Forge.Loop.NoLedgerView                 26 lần, slot 165..190
+  Forge.Loop.NodeIsLeader                 31 lần, slot 103..164
+  Forge.Loop.NodeNotLeader                33 lần, slot 102..161
+    Forge.Loop.ForgedInvalidBlock: {"kind": "TraceForgedInvalidBlock", "reason": {"error": {"currentCounter": 5, "kind": "CounterOverIncrementedOCERT", "lastCounter": 0}, "kind": "HeaderProtocolError"}, "slot": 104}
+    Forge.Loop.NoLedgerView: {"kind": "TraceNoLedgerView", "slot": 165}
+  đỉnh chuỗi ở slot 104; 3k/f = 60 slot

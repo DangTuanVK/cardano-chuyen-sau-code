@@ -1,0 +1,22 @@
+sẵn sàng
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$fConsensusProtocolPraos_$ccheckIsLeader
+   16 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_ap_NS
+   72 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol_$w$ccheckIsLeader
+== cardano-protocol-0.2.0.3_Cardano.Protocol.TPraos.BlockHeader_$wcheckLeaderNatValue
+    0 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$ccheckIsLeader
+   24 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_ap_NS
+   80 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol_$w$ccheckIsLeader
+== non-integral-1.0.0.0_Cardano.Ledger.NonIntegral_taylorExpCmp
+    0 cardano-protocol-0.2.0.3_Cardano.Protocol.TPraos.BlockHeader_$wcheckLeaderNatValue
+    8 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$ccheckIsLeader
+   32 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_ap_NS
+   88 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol_$w$ccheckIsLeader
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$fConsensusProtocolPraos_$cupdateChainDepState
+   64 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  312 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Extended_applyHelper
+  368 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Abstract_tickThenApplyLedgerResult
+== ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_doValidateVRFSignature
+    0 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$cupdateChainDepState
+  168 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  416 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Extended_applyHelper
+  472 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Abstract_tickThenApplyLedgerResult

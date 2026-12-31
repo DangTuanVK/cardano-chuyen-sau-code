@@ -1,0 +1,17 @@
+epoch 1: ngân khố 10 000.00; cọc của sổ cái 1 014.00; số dư R 0.00, X 0.00, Y 0.00
+epoch 2: ngân khố 10 000.80; cọc của sổ cái 5 014.00; số dư R 0.00, X 0.00, Y 0.00
+  dự tính ngân khố: 10 000.00 + phí 0.80 + cọc không người nhận 0.00 - chi 0.00 = 10 000.80: khớp
+  p: chi R 3000, X 2000: DUYỆT
+  q: chi R 6000: ngân khố không đủ
+  r: chi R 4000: DUYỆT
+  t: thăm dò, hoàn cọc về Y: thiếu phiếu ủy ban; thiếu phiếu DRep; thiếu phiếu pool
+  X và Y hủy đăng ký tài khoản
+epoch 3: ngân khố 3 001.60; cọc của sổ cái 3 010.00; số dư R 9 000.00, X đã hủy, Y đã hủy
+  dự tính ngân khố: 10 000.80 + phí 0.80 + cọc không người nhận 0.00 - chi 7 000.00 = 3 001.60: khớp
+  q: chi R 6000: ngân khố không đủ, HẾT HẠN
+  t: thăm dò, hoàn cọc về Y: thiếu phiếu ủy ban; thiếu phiếu DRep; thiếu phiếu pool, HẾT HẠN
+epoch 4: ngân khố 4 002.00; cọc của sổ cái 1 010.00; số dư R 10 000.00, X đã hủy, Y đã hủy
+  dự tính ngân khố: 3 001.60 + phí 0.40 + cọc không người nhận 1 000.00 - chi 0.00 = 4 002.00: khớp
+epoch 5: ngân khố 4 002.00; cọc của sổ cái 1 010.00; số dư R 10 000.00, X đã hủy, Y đã hủy
+  dự tính ngân khố: 4 002.00 + phí 0.00 + cọc không người nhận 0.00 - chi 0.00 = 4 002.00: khớp
+4/4 ranh giới khớp

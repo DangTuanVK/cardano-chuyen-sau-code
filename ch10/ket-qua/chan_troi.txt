@@ -1,0 +1,14 @@
+k = 5, f = 0,5: 3k/f = 30 slot
+
+nghỉ 0 giây: đỉnh lúc dừng slot 33; slot đầu tiên được xét khi mở lại 38, cách đỉnh 5
+  sự kiện trong 8 giây: {'NodeNotLeader': 45, 'NodeIsLeader': 37, 'ForgedBlock': 37, 'AdoptedBlock': 37}
+  đỉnh sau 8 giây: khối 52, slot 117
+
+nghỉ 1 giây: đỉnh lúc dừng slot 37; slot đầu tiên được xét khi mở lại 53, cách đỉnh 16
+  sự kiện trong 8 giây: {'NodeNotLeader': 43, 'NodeIsLeader': 41, 'ForgedBlock': 41, 'AdoptedBlock': 41}
+  đỉnh sau 8 giây: khối 56, slot 134
+
+nghỉ 5 giây: đỉnh lúc dừng slot 32; slot đầu tiên được xét khi mở lại 87, cách đỉnh 55
+  sự kiện trong 8 giây: {'NoLedgerView': 13}
+  đỉnh sau 8 giây: khối 15, slot 32
+  NoLedgerView ở các slot 87..99; sau đó CurrentSlotUnknown 1 lần, lần đầu lúc 10.00 giây kể từ khi mạng bắt đầu

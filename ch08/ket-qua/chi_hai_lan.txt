@@ -1,0 +1,19 @@
+k = 40, f = 0,2, slot 0,1 giây; nút 1 và 2 giữ 2/3 cổ phần, nút 3 giữ 1/3; A và B tiêu cùng một đầu vào
+
+Người bán ở nút 3 chờ 3 xác nhận
+  mạng đã cắt; gửi A tới nút 3: nhận; B tới nút 1: nhận; C tới nút 3: nhận; gửi thêm B tới nút 3 sau khi A vào khối: từ chối, All inputs are spent
+  sau 15.3 giây: tách sau khối 4, nhánh nút 1 và 2 dài 23, nhánh nút 3 dài 22; có ít nhất 3 khối nối sau khối chứa A
+  trước khi nối lại, trong UTXO của nút 3: A có, B không, C có; của nút 1: A không, B có, C không
+  nối lại; sau 0.06 giây số khối nút 1, 2, 3 đã bỏ: [0, 0, 22]; lý do ở nút 3: ['Longer']
+  vùng chờ của nút 3 ngay sau đó: A không, C không; UTXO của nút 3: A không, B có, C không
+  gửi lại A tới nút 3: từ chối, All inputs are spent; gửi lại C tới nút 1: nhận
+  sau thêm 0.6 giây, UTXO của nút 1: A không, B có, C có
+
+Người bán ở nút 3 chờ 6 xác nhận
+  mạng đã cắt; gửi A tới nút 3: nhận; B tới nút 1: nhận; C tới nút 3: nhận; gửi thêm B tới nút 3 sau khi A vào khối: từ chối, All inputs are spent
+  sau 12.0 giây: tách sau khối 4, nhánh nút 1 và 2 dài 16, nhánh nút 3 dài 7; có ít nhất 6 khối nối sau khối chứa A
+  trước khi nối lại, trong UTXO của nút 3: A có, B không, C có; của nút 1: A không, B có, C không
+  nối lại; sau 0.04 giây số khối nút 1, 2, 3 đã bỏ: [0, 0, 7]; lý do ở nút 3: ['Longer']
+  vùng chờ của nút 3 ngay sau đó: A không, C không; UTXO của nút 3: A không, B có, C không
+  gửi lại A tới nút 3: từ chối, All inputs are spent; gửi lại C tới nút 1: nhận
+  sau thêm 1.4 giây, UTXO của nút 1: A không, B có, C có

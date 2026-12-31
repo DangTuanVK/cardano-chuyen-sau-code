@@ -31,10 +31,13 @@ LANG_REPOS = {
     "haskell": ("cons", "ledger", "lmary", "lprot", "node", "net", "plutus", "base", "cli", "api"),
     "rust": ("stdlib", "sach"),      # Aiken in bằng bộ tô màu của Rust
     "python": ("sach",),
+    "agda": (),                      # chỉ qua bảng TAY của nguonma.py
 }
-DAU = {"python": "#", "haskell": "--", "rust": "//"}  # dấu mở chú thích dòng
+DAU = {"python": "#", "haskell": "--", "rust": "//", "agda": "--"}  # dấu mở chú thích dòng
 SO_CHUONG = 14
-TEP_TRICH = [f"chapters/ch{c}/main.tex" for c in range(1, SO_CHUONG + 1)]
+PHU_LUC = ["appendix", "phuluc-b", "phuluc-c", "phuluc-d", "phuluc-e", "cmdref"]  # phụ lục A tới F
+TEP = {**{c: f"chapters/ch{c}/main.tex" for c in range(1, SO_CHUONG + 1)}, **{t: f"chapters/{t}/main.tex" for t in PHU_LUC}}
+TEP_TRICH = list(TEP.values())
 
 
 def ngon_ngu(duong_dan):
@@ -49,3 +52,31 @@ def cac_tep(kho):
             rel = p[len(goc) + 1:]
             if not any(b in "/" + rel for b in bo):
                 yield p, rel
+
+
+def cac_muc():
+    """Duyệt 14 chương: (chương, nhãn sec: gần nhất, dòng, nằm trong khối minted hay không)."""
+    import re
+    for c in range(1, SO_CHUONG + 1):
+        nhan, ma = None, False
+        for dong in open(TEP[c], encoding="utf8"):
+            if "\\begin{minted}" in dong:
+                ma = True
+            m = re.search(r"\\label\{(sec:[^}]+)\}", dong)
+            if m:
+                nhan = m.group(1)
+            if nhan:
+                yield c, nhan, dong, ma
+            if "\\end{minted}" in dong:
+                ma = False
+
+
+def ngat(s):
+    """Tên hoặc đường dẫn trong bảng: thoát gạch dưới, cho ngắt dòng sau / . _ và trước chữ hoa."""
+    import re
+    s = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", "\0", s).replace("\\", "\\textbackslash ").replace("#", "\\#").replace("$", "\\$").replace("&", "\\&").replace("%", "\\%")
+    return s.replace("_", "\\_\\allowbreak ").replace("/", "/\\allowbreak ").replace(".", ".\\allowbreak ").replace("\0", "\\allowbreak ")
+
+
+def cac_ref(ds, toi_da=6):
+    return ", ".join(f"\\ref{{{n}}}" for n in ds[:toi_da]) + (", \\ldots" if len(ds) > toi_da else "")

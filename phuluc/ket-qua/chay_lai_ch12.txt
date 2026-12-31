@@ -1,0 +1,5 @@
+ch12 gdb   lan_theo            98.4 giây  ngan_xep.txt: trùng
+
+5 chương song song, máy 96 lõi, hết 1.6 phút
+1 chương trình, 0 lỗi; tổng thời gian của các chương trình 1.6 phút
+gdb     1 chương trình    1.6 phút, 0 lỗi

@@ -1,0 +1,44 @@
+số hệ số chi phí: PlutusV1 166, PlutusV2 175, PlutusV3 251, PlutusV4 251
+
+Guard PlutusV4 ở giao dịch đỉnh:
+guard luôn hỏng, lô có hai con                             ValidationTagMismatch
+  ngữ cảnh là List 4 phần tử: TxInfo, redeemer, ScriptInfo, mã băm kịch bản
+    txInfoId                       e7aeea3f…
+    txInfoSubTxIx                  Constr 1[]
+    txInfoInputs                   [[[e78c9f75…, 1], [[Constr 0[fb766296…], Constr 1[]], {"": {"": 100000000}}, Constr 0[], Constr 1[]]]]
+    txInfoReferenceInputs          []
+    txInfoOutputs                  [[[Constr 0[fb766296…], Constr 1[]], {"": {"": 99000000}}, Constr 0[], Constr 1[]]]
+    txInfoMint                     {}
+    txInfoTxCerts                  []
+    txInfoWithdrawals              {}
+    txInfoDirectDeposits           {}
+    txInfoAccountBalanceIntervals  {}
+    txInfoValidRange               [Constr 1[], Constr 1[]]
+    txInfoGuards                   [Constr 1[9b23c767…]]
+    txInfoRequiredTopLevelGuards   {}
+    txInfoRedeemers                {Constr 6[9b23c767…, 0]: 7}
+  ScriptInfo: Constr 6 (GuardingScript), chỉ số 0, kèm TopTxInfo:
+    topTxInfoSubTransactions: 2 TxInfo, chỉ số con Constr 0[0], Constr 0[1], đầu vào [e78c9f75…, 2], [e78c9f75…, 3]
+    topTxInfoSimplified: 18 trường; ttisIds [ed29aae2…, 2ae5aced…, e7aeea3f…]; ttisInputs 3, ttisOutputs 3
+guard "đúng một con", lô có hai con                        ValidationTagMismatch
+guard "đúng một con", lô có một con                        NHẬN, 581 byte
+con đòi guard là kịch bản, không kèm datum                 SubMalformedGuardDatums
+con đòi guard là kịch bản, có datum                        BearerClosed
+
+Kịch bản trong giao dịch con:
+con tiêu đầu ra khóa bằng V4 luôn hỏng                     ValidationTagMismatch
+  ngữ cảnh: txInfoSubTxIx Constr 0[0], ScriptInfo Constr 1[[e78c9f75…, 17], Constr 1[]]
+con tiêu đầu ra khóa bằng V3                               UnsupportedScriptInSubTx
+con chạy V4, đỉnh không có thế chấp                        InsufficientCollateral + NoCollateralInputs
+như trên, cờ hợp lệ đặt false                              DeserialiseFailure: Value `false` not allowed for `isPhase2Valid`
+con chạy V4 và lệch 10 ADA, đỉnh bù                        NHẬN, 582 byte
+
+Chế độ cũ: giao dịch đỉnh tiêu một đầu ra khóa bằng V3
+con lệch 10 ADA, đỉnh bù                                   ValueNotConservedInLegacyMode
+từng mức tự cân bằng                                       NHẬN, 498 byte
+gửi thẳng 10 ADA vào tài khoản (V3)                        DirectDepositsNotSupported
+gửi thẳng 10 ADA, không có kịch bản                        NHẬN, 277 byte
+rút một phần, 4 trong 10 ADA                               WithdrawalAmountsInexactInLegacyMode
+rút hết 10 ADA                                             NHẬN, 442 byte
+
+16/16 phép thử đúng dự đoán

@@ -1,0 +1,20 @@
+mạng chính: 4k/f = 172800; ứng viên ngừng cập nhật từ slot thứ 259200 (3.0 ngày), cửa sổ dài 2.0 ngày
+số khối kỳ vọng: trước cửa sổ 12960, trong cửa sổ 8640; 3k/f = 129600 slot = 36 giờ
+chứng chỉ: 62 chu kỳ × 36 giờ = 93 ngày = 18.6 epoch
+
+Thử nhiều nonce: đối thủ có tỷ lệ stake a giữ r khối liên tiếp cuối cùng trước lúc đóng băng, chọn trong 2^r nonce
+  a = 0.1: P(r >= 1) = 0.1019, P(r >= 5) = 1.10e-05, P(r >= 10) = 1.20e-10, E[r] = 0.1134
+  a = 0.25: P(r >= 1) = 0.2524, P(r >= 5) = 1.02e-03, P(r >= 10) = 1.05e-06, E[r] = 0.3376
+  a = 0.4: P(r >= 1) = 0.4012, P(r >= 5) = 1.04e-02, P(r >= 10) = 1.08e-04, E[r] = 0.6701
+  a = 0.25, r =  0: số slot trúng kỳ vọng của epoch tốt nhất   5504.3, tăng 0.00%
+  a = 0.25, r =  1: số slot trúng kỳ vọng của epoch tốt nhất   5545.9, tăng 0.76%
+  a = 0.25, r =  3: số slot trúng kỳ vọng của epoch tốt nhất   5609.5, tăng 1.91%
+  a = 0.25, r =  5: số slot trúng kỳ vọng của epoch tốt nhất   5657.4, tăng 2.78%
+  a = 0.25, r = 10: số slot trúng kỳ vọng của epoch tốt nhất   5745.3, tăng 4.38%
+  a = 0.25, r = 20: số slot trúng kỳ vọng của epoch tốt nhất   5867.1, tăng 6.59%
+
+Xác suất pool nhỏ thắng khi hai pool cùng trúng một slot (đầu ra VRF gốc: 0,5)
+  sigma 0.001 gặp 0.01: nếu so giá trị bốc thăm băm "L" thì 0.9500 (mô phỏng 0.9500)
+  sigma 0.0001 gặp 0.001: nếu so giá trị bốc thăm băm "L" thì 0.9500 (mô phỏng 0.9499)
+  sigma 0.01 gặp 0.01: nếu so giá trị bốc thăm băm "L" thì 0.5000 (mô phỏng 0.4996)
+  sigma 0.005 gặp 0.2: nếu so giá trị bốc thăm băm "L" thì 0.9874 (mô phỏng 0.9871)

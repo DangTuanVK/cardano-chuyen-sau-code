@@ -13,7 +13,7 @@ bản hoặc sửa nội dung chương. Khối không tìm được nguồn đư
 import collections, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kho import DAU, KHAC, LANG_REPOS, REPOS, ROOTS, SO_CHUONG, cac_tep, ngon_ngu
+from kho import DAU, KHAC, LANG_REPOS, REPOS, ROOTS, TEP, cac_tep, ngon_ngu
 
 CHECK = "--kiem" in sys.argv
 
@@ -81,6 +81,19 @@ def locate(block, lang):
 # Khối bị rút gọn, ngắt dòng lại, hoặc có dòng đầu quá ngắn để dò tự động:
 # (chương, đoạn văn bản có trong khối) -> [(kho, tệp, dấu hiệu, độ dời so với dòng chứa dấu hiệu)].
 TAY = {
+    ("phuluc-b", "type family HKD f a where"): [("ledger", "libs/cardano-ledger-core/src/Cardano/Ledger/HKD.hs", "type family HKD f a where", 0)],  # kho cons có bản giống hệt
+    (8, "vrfChecks η₀ pd f bhb ="): [("cons", "docs/agda-spec/src/Spec/Protocol.lagda", "vrfChecks η₀ pd f bhb =", 0)],
+    (8, "maxForkLength > unNonZero (maxRollbacks k) = grow"): [("cons", "ouroboros-consensus-diffusion/src/unstable-diffusion-testlib/Test/ThreadNet/Util/Expectations.hs", "maxForkLength > unNonZero (maxRollbacks k) = grow", -2)],
+    (7, "let air_tree_fun = wrap_validator_condition("): [("aiken", "crates/aiken-lang/src/gen_uplc.rs", "let air_tree_fun = wrap_validator_condition(", 0)],
+    (7, "// expect redeemer: tipo = __redeemer__"): [("aiken", "crates/aiken-lang/src/ast.rs", "// expect redeemer: tipo = __redeemer__", 0)],
+    (7, "pub fn flexible_expect("): [("aiken", "crates/aiken-lang/src/expr.rs", "pub fn flexible_expect(", 0)],
+    (7, "full_check: !tipo.is_data()"): [("aiken", "crates/aiken-lang/src/gen_uplc.rs", "full_check: !tipo.is_data()", -9)],
+    (7, "let constr_then = constr.arguments"): [("aiken", "crates/aiken-lang/src/gen_uplc.rs", "let constr_then = constr.arguments", 0)],
+    (7, "pub fn wrap_validator_condition"): [("aiken", "crates/aiken-lang/src/gen_uplc/builder.rs", "pub fn wrap_validator_condition", 0)],
+    (7, "pub fn run_n_times"): [("aiken", "crates/aiken-lang/src/test_framework.rs", "pub fn run_n_times", 0)],
+    (7, "pub fn trace_level(&self"): [("aiken", "crates/aiken-lang/src/ast.rs", "pub fn trace_level(&self", 0)],
+    (7, "fn optimize_repeatedly("): [("aiken", "crates/uplc/src/optimize.rs", "fn optimize_repeatedly(", 0)],
+    (7, "fn consider(&mut self"): [("aiken", "crates/aiken-lang/src/test_framework.rs", "fn consider(&mut self", 0)],
 }
 da_dung = set()
 
@@ -128,8 +141,7 @@ begin = re.compile(r"\\begin\{minted\}(?:\[[^\]]*\])?\{(\w+)\}")
 tag = re.compile(r"^\\nguonma(?:tiep)?\{[^}]*\}\{[^}]*\}\{\d+\}\n", re.M)
 total = found = 0
 missing = []
-for ch in range(1, SO_CHUONG + 1):
-    path = f"chapters/ch{ch}/main.tex"
+for ch, path in TEP.items():
     text = tag.sub("", open(path, encoding="utf8").read())
     lines = text.split("\n")
     out, i = [], 0
@@ -174,8 +186,7 @@ for k in TAY:
         print(f"ánh xạ tay không dùng tới: {k}", file=sys.stderr)
 alg = re.compile(r"\\(nguonalg|nguondn)\{(\w+)\}\{([^}]*)\}\{([^}]*)\}\{(\d+)\}")
 nalg = 0
-for ch in range(1, SO_CHUONG + 1):
-    path = f"chapters/ch{ch}/main.tex"
+for ch, path in TEP.items():
     text = open(path, encoding="utf8").read()
 
     def fix(m):

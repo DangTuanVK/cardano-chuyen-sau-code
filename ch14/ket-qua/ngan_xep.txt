@@ -1,0 +1,68 @@
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Peras.Weight_takeVolatileSuffix
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Peras.SelectView_weightedSelectView
+  208 trace-dispatcher-2.13.4_Cardano.Logging.Types_$w$crnf
+== ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Peras.Weight_$wweightBoostOfFragment
+  224 trace-dispatcher-2.13.4_Cardano.Logging.Types_$w$crnf
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.SubLedger_$w$ctransitionRules
+ 1464 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1472 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1528 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1584 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraDijkstraEra4
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.SubEntities_$w$ctransitionRules
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.Entities_validateAccountBalanceIntervals
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.SubGov_$w$ctransitionRules
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.SubUtxow_$w$ctransitionRules
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.Utxow_validateGuardDatums
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.SubUtxo_$w$ctransitionRules
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.UTxO_$w$slocalProducedValue
+    0 cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.UTxO_$w$cgetProducedValue
+   32 cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.UTxO_$fEraUTxODijkstraEra18
+   56 cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.Value_$fEqCompactForm_$c==
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.Ledger_$w$ctransitionRules
+  800 cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra_$fApplyTxDijkstraEra_$cinternalReapplyValidatedTx
+  808 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTx
+  824 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTxs
+  920 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$fLedgerSupportsMempoolShelleyBlock_$creapplyTxs
+ 1096 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Mempool_$w$creapplyTxs
+ 1136 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Mempool_$fLedgerSupportsMempoolHardForkBlock_$creapplyTxs
+ 1392 fingertree-0.1.6.3_Data.FingerTree_$fEqFingerTree_$cfoldMap
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.SubLedgers_$w$ctransitionRules
+  992 cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra_$fApplyTxDijkstraEra_$cinternalReapplyValidatedTx
+ 1000 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTx
+ 1016 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTxs
+ 1112 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$fLedgerSupportsMempoolShelleyBlock_$creapplyTxs
+ 1288 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Mempool_$w$creapplyTxs
+ 1328 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Mempool_$fLedgerSupportsMempoolHardForkBlock_$creapplyTxs
+ 1584 fingertree-0.1.6.3_Data.FingerTree_$fEqFingerTree_$cfoldMap
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.Entities_$w$ctransitionRules
+ 1032 cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra_$fApplyTxDijkstraEra_$cinternalReapplyValidatedTx
+ 1040 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTx
+ 1056 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTxs
+ 1152 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$fLedgerSupportsMempoolShelleyBlock_$creapplyTxs
+ 1328 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Mempool_$w$creapplyTxs
+ 1368 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Mempool_$fLedgerSupportsMempoolHardForkBlock_$creapplyTxs
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.Utxow_$w$ctransitionRules
+ 1064 cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra_$fApplyTxDijkstraEra_$cinternalReapplyValidatedTx
+ 1072 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTx
+ 1088 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTxs
+ 1184 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$fLedgerSupportsMempoolShelleyBlock_$creapplyTxs
+ 1360 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Mempool_$w$creapplyTxs
+ 1400 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Mempool_$fLedgerSupportsMempoolHardForkBlock_$creapplyTxs
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.Utxo_$w$ctransitionRules
+ 1456 cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra_$fApplyTxDijkstraEra_$cinternalReapplyValidatedTx
+ 1464 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTx
+ 1480 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$w$creapplyTxs
+ 1576 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Mempool_$fLedgerSupportsMempoolShelleyBlock_$creapplyTxs
+== cardano-ledger-dijkstra-0.5.0.0_Cardano.Ledger.Dijkstra.Rules.Snap_$fSTSSNAP_$ctransitionRules
+ 1384 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+ 1440 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1544 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-core-1.23.0.0_Cardano.Ledger.State.LeiosCommittee_$wselectLeiosCommittee
+    0 cardano-ledger-core-1.23.0.0_Cardano.Ledger.State.SnapShots_$wmkSetSnapShot
+  760 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  816 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  920 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1096 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1112 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1176 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+Không gặp trong thời gian chờ: Bbody_$w$ctransitionRules, Snap_$w$ctransitionRules, View_mkPerasVotingView

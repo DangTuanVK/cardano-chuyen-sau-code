@@ -1,0 +1,52 @@
+[1] Cùng một dạng giao dịch, kịch bản thuộc ba phiên bản
+    V1: 3 đối số; TxInfo 10 trường; ngữ cảnh 397 byte CBOR; trùng với ngữ cảnh tự dựng
+    V2: 3 đối số; TxInfo 12 trường; ngữ cảnh 449 byte CBOR; trùng với ngữ cảnh tự dựng
+    V3: 1 đối số; TxInfo 16 trường; ngữ cảnh 442 byte CBOR; trùng với ngữ cảnh tự dựng
+
+    V1: purpose = 1(0(0(#aa82efc5…), 1))
+        inputs                [0(0(0(#aa82efc5…), 1), 0(0(1(#6a09cb22…), 1()), {#: {#: 5000000}}, 0(#31b7bf7f…)))]
+        outputs               [0(0(0(#76ecea6c…), 1()), {#: {#: 4000000}}, 1())]
+        fee                   {#: {#: 1000000}}
+        mint                  {#: {#: 0}}
+        dcert                 []
+        wdrl                  []
+        validRange            0(0(1(1798714974875), 1()), 0(1(1798715124975), 0()))
+        signatories           []
+        data                  [0(#31b7bf7f…, 1764)]
+        id                    0(#1248f9c0…)
+
+    V2: purpose = 1(0(0(#aa82efc5…), 2))
+        inputs                [0(0(0(#aa82efc5…), 2), 0(0(1(#51936f3c…), 1()), {#: {#: 5000000}}, 1(#31b7bf7f…), 1()))]
+        referenceInputs       []
+        outputs               [0(0(0(#76ecea6c…), 1()), {#: {#: 4000000}}, 0(), 1())]
+        fee                   {#: {#: 1000000}}
+        mint                  {#: {#: 0}}
+        dcert                 []
+        wdrl                  {}
+        validRange            0(0(1(1798714974875), 1()), 0(1(1798715124975), 0()))
+        signatories           []
+        redeemers             {1(0(0(#aa82efc5…), 2)): 42}
+        data                  {#31b7bf7f…: 1764}
+        id                    0(#db98b994…)
+
+    V3: redeemer = 42, scriptInfo = 1(0(#aa82efc5…, 3), 0(1764))
+        inputs                [0(0(#aa82efc5…, 3), 0(0(1(#ebb18a12…), 1()), {#: {#: 5000000}}, 1(#31b7bf7f…), 1()))]
+        referenceInputs       []
+        outputs               [0(0(0(#76ecea6c…), 1()), {#: {#: 4000000}}, 0(), 1())]
+        fee                   1000000
+        mint                  {}
+        txCerts               []
+        wdrl                  {}
+        validRange            0(0(1(1798714974875), 1()), 0(1(1798715124975), 0()))
+        signatories           []
+        redeemers             {1(0(#aa82efc5…, 3)): 42}
+        data                  {#31b7bf7f…: 1764}
+        id                    #67c11760…
+        votes                 {}
+        proposalProcedures    []
+        currentTreasuryAmount 1()
+        treasuryDonation      1()
+
+[2] Giao dịch có thêm: đúc token, chứng chỉ, rút thưởng, chữ ký bắt buộc, đầu vào tham chiếu, đầu ra có datum gắn trực tiếp
+    V2: 3 đối số; TxInfo 12 trường; ngữ cảnh 912 byte CBOR; trùng với ngữ cảnh tự dựng
+    V3: 1 đối số; TxInfo 16 trường; ngữ cảnh 906 byte CBOR; trùng với ngữ cảnh tự dựng

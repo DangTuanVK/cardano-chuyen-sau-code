@@ -1,0 +1,12 @@
+silent 1538 byte
+    Nhan đúng                  58126 mem 23793997 cpu
+    Nhan thiếu chữ ký của An   hỏng, nhật ký: trống
+    Nhan trả thiếu 1 ADA       hỏng, nhật ký: trống
+    PhanXu khi còn ChoGiao     hỏng, nhật ký: trống
+    Huy trước hạn              hỏng, nhật ký: trống
+verbose 2914 byte
+    Nhan đúng                  62560 mem 24744470 cpu
+    Nhan thiếu chữ ký của An   hỏng, nhật ký: ky(don.mua) ? False | Validator returned false
+    Nhan trả thiếu 1 ADA       hỏng, nhật ký: tra(don.ban) ? False | Validator returned false
+    PhanXu khi còn ChoGiao     hỏng, nhật ký: expect TranhChap = don.trang_thai
+    Huy trước hạn              hỏng, nhật ký: luat.khong_som_hon(validity_range) > don.han_giao ? False | Validator returned false

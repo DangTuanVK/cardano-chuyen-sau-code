@@ -1,0 +1,23 @@
+n: kích thước các cây
+  1: [1]
+  2: [1, 1]
+  3: [3]
+  4: [1, 3]
+  5: [1, 1, 3]
+  6: [3, 3]
+  7: [7]
+  8: [1, 7]
+  9: [1, 1, 7]
+  10: [3, 7]
+  20: [1, 1, 3, 15]
+  100: [3, 3, 31, 63]
+kiểm: phần tử thứ i của danh sách n phần tử là n - i + 1, mọi n <= 300: True
+n = 9: nhiều nhất 5 nút, trung bình 3.78; danh sách liên kết: nhiều nhất 9, trung bình 5.0
+n = 10: nhiều nhất 4 nút, trung bình 2.90; danh sách liên kết: nhiều nhất 10, trung bình 5.5
+n = 100: nhiều nhất 9 nút, trung bình 7.14; danh sách liên kết: nhiều nhất 100, trung bình 50.5
+n = 1000: nhiều nhất 16 nút, trung bình 13.24; danh sách liên kết: nhiều nhất 1000, trung bình 500.5
+n = 10, số nút theo chỉ số 1..10: [1, 2, 2, 2, 3, 4, 4, 3, 4, 4]
+cận 2 log2(n+1): vi phạm với n <= 2000: 0
+32 kịch bản: 36548 biến; độ lồng lambda lớn nhất: nhỏ nhất 5, trung vị 78.5, lớn nhất 250 | chỉ số lớn nhất 242
+chỉ số bằng 1: 18.9%, <= 4: 36.6%, <= 16: 49.9%, > 16: 50.1%
+số nút trung bình mỗi lần tra (đếm tĩnh, mỗi biến một lần): danh sách liên kết 36.91, nhị phân lệch 5.11

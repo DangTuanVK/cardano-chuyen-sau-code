@@ -1,0 +1,68 @@
+giao thức 11 | tham số V3 của mạng cục bộ: 251 | khác mạng chính ở [] | hạn mức giao dịch {'memory': 140000000, 'steps': 10000000000} | giá {'priceMemory': 0.0577, 'priceSteps': 7.21e-05}
+
+ví dụ xuyên suốt (1.1.0, flat 20 byte)
+  cek.py: cpu 480261, mem 1904, trả (con unit ())
+  nút: cpu 480261, mem 1904; phí 607; nút nhận
+
+tổng 1..100 (1.1.0, flat 39 byte)
+  cek.py: cpu 57879333, mem 202801, trả (con unit ())
+  nút: cpu 57879333, mem 202801; phí 16360; nút nhận
+
+tổng 1..17000 (1.1.0, flat 40 byte)
+  cek.py: cpu 9771137433, mem 34087301, trả (con unit ())
+  nút: cpu 9771137433, mem 34087301; phí 2671829; nút nhận
+
+ifThenElse và delay (1.1.0, flat 27 byte)
+  cek.py: cpu 448482, mem 2102, trả (con unit ())
+  nút: cpu 448482, mem 2102; phí 625; nút nhận
+
+blake2b_256 trên 100 byte (1.1.0, flat 112 byte)
+  cek.py: cpu 454033, mem 1004, trả (con unit ())
+  nút: cpu 454033, mem 1004; phí 647; nút nhận
+
+đọc ngữ cảnh: serialiseData (1.1.0, flat 10 byte)
+  không chạy bằng cek.py
+  nút: cpu 62533462, mem 1576; phí 5052; nút nhận
+
+trả 25, không phải unit (1.1.0, flat 17 byte)
+  cek.py: cpu 432261, mem 1604, trả (con integer 25)
+  nút: Script evaluation error: The evaluation finished but the result value is not valid. Plutus V3 scripts must return BuiltinUnit. Returning any other value is considered a failure. Script execution logs:
+
+error (1.1.0, flat 5 byte)
+  cek.py: LoiChay: gặp (error)
+  nút: Script evaluation error: An error has occurred: The machine terminated because of an error, either from a built-in function or from an explicit use of 'error'. Caused by: (error) Script execution logs:
+
+chia cho 0 (1.1.0, flat 13 byte)
+  cek.py: LoiChay: chia cho 0
+  nút: Script evaluation error: An error has occurred: The machine terminated because of an error, either from a built-in function or from an explicit use of 'error'. Caused by: [ [ (builtin divideInteger) (con integer 1) ] (con integer 0) ] Script execution logs: Cannot divide by zero
+
+vòng lặp vô hạn (1.1.0, flat 15 byte)
+  cek.py: HetNganSach: cpu 10000000100, mem 62500100
+  nút: Script evaluation error: An error has occurred: The machine terminated part way through evaluation due to overspending the budget. The budget when the machine terminated was: ({cpu: -100 | mem: 77499900}) 
+
+tổng 1..17500 (1.1.0, flat 40 byte)
+  cek.py: HetNganSach: cpu 10000066541, mem 35086453
+  nút: Script evaluation error: An error has occurred: The machine terminated part way through evaluation due to overspending the budget. The budget when the machine terminated was: ({cpu: -66541 | mem: 104913547}) 
+
+phiên bản 1.0.0 (1.0.0, flat 20 byte)
+  cek.py: cpu 480261, mem 1904, trả (con unit ())
+  nút: cpu 480261, mem 1904; phí 607; nút nhận
+
+phiên bản 1.2.0 (1.2.0, flat 20 byte)
+  không chạy bằng cek.py
+  nút: Script evaluation error: Your script has a Plutus Core version of 1.2.0. This is not supported in PlutusV3 and major protocol version 11. Script execution logs:
+
+biến tự do (1.1.0, flat 6 byte)
+  không chạy bằng cek.py
+  nút: Script evaluation error: Free index: 2 Script execution logs:
+
+hàm chưa có ở giao thức 11 (policies) (1.1.0, flat 8 byte)
+  không chạy bằng cek.py
+  nút: cardano-cli từ chối khi đọc: Failed to decode Plutus script: DecoderErrorCustom "PlutusLedgerApi.Common.ScriptDecodeError" "Failed to deserialise a script: CBOR deserialisation failed at the offset 9 for the following reason: BadEncoding (0x0000004200504ec9,S {currPtr = 0x0000004200504ec8, usedBits = 1}) \"Builtin function Policies is not available in language PlutusV3 at and protocol version 12\""
+
+hạn mức khai trong redeemer, ví dụ xuyên suốt (build-raw):
+  cpu 480261, mem 1903: The plutus evaluation error is: CekError An error has occurred:\nThe machine terminated part way through evaluation due to overspending the budget.\nThe budget when the machine terminated was:\n({cpu: 0\n| mem: -1})\n
+  cpu 480260, mem 1904: The plutus evaluation error is: CekError An error has occurred:\nThe machine terminated part way through evaluation due to overspending the budget.\nThe budget when the machine terminated was:\n({cpu: -1\n| mem: 0})\n
+  cpu 480261, mem 1904: nút nhận
+
+giao dịch đã vào khối: 8 trên 8

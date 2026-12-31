@@ -1,0 +1,110 @@
+1. Ví dụ xuyên suốt: [(lam x [(builtin multiplyInteger) x x]) [(builtin addInteger) (con integer 2) (con integer 3)]]
+   0. rỗng ; [] ▷ [(lam x [(builtin multiplyInteger) x x]) [(builtin addInteger) (con integer 2) (con integer 3)]]
+   1. [_ ([(builtin addInteger) (con integer 2) (con integer 3)], [])] ; [] ▷ (lam x [(builtin multiplyInteger) x x])
+   2. [_ ([(builtin addInteger) (con integer 2) (con integer 3)], [])] ◁ (lam x [(builtin multiplyInteger) x x])
+   3. [(lam x [(builtin multiplyInteger) x x]) _] ; [] ▷ [(builtin addInteger) (con integer 2) (con integer 3)]
+   4. [_ ((con integer 3), [])] · [(lam x [(builtin multiplyInteger) x x]) _] ; [] ▷ [(builtin addInteger) (con integer 2)]
+   5. [_ ((con integer 2), [])] · [_ ((con integer 3), [])] · [(lam x [(builtin multiplyInteger) x x]) _] ; [] ▷ (builtin addInteger)
+   6. [_ ((con integer 2), [])] · [_ ((con integer 3), [])] · [(lam x [(builtin multiplyInteger) x x]) _] ◁ (builtin addInteger)
+   7. [(builtin addInteger) _] · [_ ((con integer 3), [])] · [(lam x [(builtin multiplyInteger) x x]) _] ; [] ▷ (con integer 2)
+   8. [(builtin addInteger) _] · [_ ((con integer 3), [])] · [(lam x [(builtin multiplyInteger) x x]) _] ◁ (con integer 2)
+   9. [_ ((con integer 3), [])] · [(lam x [(builtin multiplyInteger) x x]) _] ◁ [(builtin addInteger) (con integer 2)]
+  10. [[(builtin addInteger) (con integer 2)] _] · [(lam x [(builtin multiplyInteger) x x]) _] ; [] ▷ (con integer 3)
+  11. [[(builtin addInteger) (con integer 2)] _] · [(lam x [(builtin multiplyInteger) x x]) _] ◁ (con integer 3)
+  12. [(lam x [(builtin multiplyInteger) x x]) _] ◁ (con integer 5)
+  13. rỗng ; [(con integer 5)] ▷ [(builtin multiplyInteger) x x]
+  14. [_ (x, [(con integer 5)])] ; [(con integer 5)] ▷ [(builtin multiplyInteger) x]
+  15. [_ (x, [(con integer 5)])] · [_ (x, [(con integer 5)])] ; [(con integer 5)] ▷ (builtin multiplyInteger)
+  16. [_ (x, [(con integer 5)])] · [_ (x, [(con integer 5)])] ◁ (builtin multiplyInteger)
+  17. [(builtin multiplyInteger) _] · [_ (x, [(con integer 5)])] ; [(con integer 5)] ▷ x
+  18. [(builtin multiplyInteger) _] · [_ (x, [(con integer 5)])] ◁ (con integer 5)
+  19. [_ (x, [(con integer 5)])] ◁ [(builtin multiplyInteger) (con integer 5)]
+  20. [[(builtin multiplyInteger) (con integer 5)] _] ; [(con integer 5)] ▷ x
+  21. [[(builtin multiplyInteger) (con integer 5)] _] ◁ (con integer 5)
+  22. rỗng ◁ (con integer 25)
+  23. dừng (con integer 25)
+kết quả: (con integer 25) | bước 12 {'var': 2, 'con': 2, 'lam': 1, 'app': 5, 'builtin': 2} | hàm {'addInteger': 1, 'multiplyInteger': 1} | cpu 384261, mem 1304 | 102.95 lovelace | flat 17 byte
+flat: 010100323370400200266e012004480181 17 byte
+dãy bit: 00000001 00000001 00000000 00110010 00110011 01110000 01000000 00000010 00000000 00100110 01101110 00000001 00100000 00000100 01001000 00000001 10000001
+
+2. Rút gọn từng bước cùng hạng
+   [(lam x [(builtin multiplyInteger) x x]) [(builtin addInteger) (con integer 2) (con integer 3)]]
+-> [(lam x [(builtin multiplyInteger) x x]) (con integer 5)]
+-> [(builtin multiplyInteger) (con integer 5) (con integer 5)]
+-> (con integer 25)
+
+3. Thứ tự tính và nhánh lười
+ifThenElse, hai nhánh tính trước: LỖI (LoiChay: chia cho 0) | bước 16 {'con': 5, 'force': 1, 'app': 7, 'builtin': 3} | hàm {'equalsInteger': 1, 'divideInteger': 1} | cpu 184774, mem 102 | 19.21 lovelace | flat 23 byte
+ifThenElse, hai nhánh bọc delay: (con integer 7) | bước 14 {'con': 3, 'delay': 2, 'force': 2, 'app': 5, 'builtin': 2} | hàm {'equalsInteger': 1, 'ifThenElse': 1} | cpu 352482, mem 1502 | 112.08 lovelace | flat 24 byte
+case trên bool: (con integer 7) | bước 7 {'con': 3, 'app': 2, 'builtin': 1, 'case': 1} | hàm {'equalsInteger': 1} | cpu 164433, mem 801 | 58.07 lovelace | flat 20 byte
+tham số không dùng tới: LỖI (LoiChay: chia cho 0) | bước 7 {'con': 2, 'lam': 1, 'app': 3, 'builtin': 1} | hàm {'divideInteger': 1} | cpu 132441, mem 101 | 15.38 lovelace | flat 14 byte
+đối số sai kiểu, chưa đủ đối số: [(builtin addInteger) (con unit ())] | bước 3 {'con': 1, 'app': 1, 'builtin': 1} | hàm {} | cpu 48100, mem 400 | 26.55 lovelace | flat 7 byte
+đối số sai kiểu, đủ đối số: LỖI (LoiChay: sai kiểu hằng) | bước 5 {'con': 2, 'app': 2, 'builtin': 1} | hàm {} | cpu 100, mem 100 | 5.78 lovelace | flat 9 byte
+
+4. constr và case
+   0. rỗng ; [] ▷ (case (constr 1 (con integer 2) (con integer 3)) (error) (lam a (lam b [(builtin addInteger) a b])))
+   1. (case _ 2 nhánh) ; [] ▷ (constr 1 (con integer 2) (con integer 3))
+   2. (constr 1  _ còn 1) · (case _ 2 nhánh) ; [] ▷ (con integer 2)
+   3. (constr 1  _ còn 1) · (case _ 2 nhánh) ◁ (con integer 2)
+   4. (constr 1 (con integer 2) _ còn 0) · (case _ 2 nhánh) ; [] ▷ (con integer 3)
+   5. (constr 1 (con integer 2) _ còn 0) · (case _ 2 nhánh) ◁ (con integer 3)
+   6. (case _ 2 nhánh) ◁ (constr 1 (con integer 2) (con integer 3))
+   7. [_ (con integer 2)] · [_ (con integer 3)] ; [] ▷ (lam a (lam b [(builtin addInteger) a b]))
+   8. [_ (con integer 2)] · [_ (con integer 3)] ◁ (lam a (lam b [(builtin addInteger) a b]))
+   9. [_ (con integer 3)] ; [(con integer 2)] ▷ (lam b [(builtin addInteger) x b])
+  10. [_ (con integer 3)] ◁ (lam b [(builtin addInteger) (con integer 2) b])
+  11. rỗng ; [(con integer 3), (con integer 2)] ▷ [(builtin addInteger) x y]
+  12. [_ (y, [(con integer 3), (con integer 2)])] ; [(con integer 3), (con integer 2)] ▷ [(builtin addInteger) x]
+  13. [_ (x, [(con integer 3), (con integer 2)])] · [_ (y, [(con integer 3), (con integer 2)])] ; [(con integer 3), (con integer 2)] ▷ (builtin addInteger)
+  14. [_ (x, [(con integer 3), (con integer 2)])] · [_ (y, [(con integer 3), (con integer 2)])] ◁ (builtin addInteger)
+  15. [(builtin addInteger) _] · [_ (y, [(con integer 3), (con integer 2)])] ; [(con integer 3), (con integer 2)] ▷ x
+  16. [(builtin addInteger) _] · [_ (y, [(con integer 3), (con integer 2)])] ◁ (con integer 2)
+  17. [_ (y, [(con integer 3), (con integer 2)])] ◁ [(builtin addInteger) (con integer 2)]
+  18. [[(builtin addInteger) (con integer 2)] _] ; [(con integer 3), (con integer 2)] ▷ y
+  19. [[(builtin addInteger) (con integer 2)] _] ◁ (con integer 3)
+  20. rỗng ◁ (con integer 5)
+  21. dừng (con integer 5)
+tổng hai trường: (con integer 5) | bước 11 {'var': 2, 'con': 2, 'lam': 2, 'app': 2, 'builtin': 1, 'constr': 1, 'case': 1} | hàm {'addInteger': 1} | cpu 277308, mem 1202 | 89.35 lovelace | flat 18 byte
+
+5. Đệ quy: tổng 1..n bằng tự áp
+n = 0: (con integer 0) | bước 16 {'var': 3, 'con': 3, 'lam': 3, 'app': 5, 'builtin': 1, 'case': 1} | hàm {'equalsInteger': 1} | cpu 308433, mem 1701 | 120.39 lovelace | flat 35 byte
+n = 1: (con integer 1) | bước 36 {'var': 8, 'con': 5, 'lam': 4, 'app': 13, 'builtin': 4, 'case': 2} | hàm {'equalsInteger': 2, 'subtractInteger': 1, 'addInteger': 1} | cpu 883182, mem 3706 | 277.51 lovelace | flat 35 byte
+n = 2: (con integer 3) | bước 56 {'var': 13, 'con': 7, 'lam': 5, 'app': 21, 'builtin': 7, 'case': 3} | hàm {'equalsInteger': 3, 'subtractInteger': 2, 'addInteger': 2} | cpu 1457931, mem 5711 | 434.64 lovelace | flat 35 byte
+n = 10: (con integer 55) | bước 216 {'var': 53, 'con': 23, 'lam': 13, 'app': 85, 'builtin': 31, 'case': 11} | hàm {'equalsInteger': 11, 'subtractInteger': 10, 'addInteger': 10} | cpu 6055923, mem 21751 | 1691.66 lovelace | flat 35 byte
+n = 100: (con integer 5050) | bước 2016 {'var': 503, 'con': 203, 'lam': 103, 'app': 805, 'builtin': 301, 'case': 101} | hàm {'equalsInteger': 101, 'subtractInteger': 100, 'addInteger': 100} | cpu 57783333, mem 202201 | 15833.18 lovelace | flat 36 byte
+n = 1000: (con integer 500500) | bước 20016 {'var': 5003, 'con': 2003, 'lam': 1003, 'app': 8005, 'builtin': 3001, 'case': 1001} | hàm {'equalsInteger': 1001, 'subtractInteger': 1000, 'addInteger': 1000} | cpu 575057433, mem 2006701 | 157248.29 lovelace | flat 36 byte
+n = 10: (con integer 55) | bước 216 {'var': 53, 'con': 23, 'lam': 13, 'app': 85, 'builtin': 31, 'case': 11} | hàm {'equalsInteger': 11, 'subtractInteger': 10, 'addInteger': 10} | cpu 6055923, mem 21751 | 1691.66 lovelace | flat 35 byte
+n = 11: (con integer 66) | bước 236 {'var': 58, 'con': 25, 'lam': 14, 'app': 93, 'builtin': 34, 'case': 12} | hàm {'equalsInteger': 12, 'subtractInteger': 11, 'addInteger': 11} | cpu 6630672, mem 23756 | 1848.79 lovelace | flat 35 byte
+n = 0: (con integer 0) | bước 16 {'var': 3, 'con': 3, 'lam': 3, 'app': 5, 'builtin': 1, 'case': 1} | hàm {'equalsInteger': 1} | cpu 308433, mem 1701 | 120.39 lovelace | flat 35 byte
+mỗi vòng thêm 574749 cpu, 2005 mem; số vòng tối đa trong một giao dịch: theo cpu 17398 , theo mem 8228
+n = 8228, hạn mức giao dịch: (con integer 33854106) | bước 164576 {'var': 41143, 'con': 16459, 'lam': 8231, 'app': 65829, 'builtin': 24685, 'case': 8229} | hàm {'equalsInteger': 8229, 'subtractInteger': 8228, 'addInteger': 8228} | cpu 4729343205, mem 16498841 | 1292968.77 lovelace | flat 37 byte
+n = 8229, hạn mức giao dịch: LỖI (HetNganSach: cpu 4729917954, mem 16500846) | bước 164596 {'var': 41148, 'con': 16461, 'lam': 8232, 'app': 65837, 'builtin': 24688, 'case': 8230} | hàm {'equalsInteger': 8230, 'subtractInteger': 8229, 'addInteger': 8229} | cpu 4729917954, mem 16500846 | 1293125.90 lovelace | flat 37 byte
+
+6. Vòng lặp vô hạn và trượt ngân sách, hạng [(lam x [x x]) (lam x [x x])]
+trượt 1, hạn mức giao dịch: LỖI (HetNganSach: cpu 2640000100, mem 16500100) | bước 165000 {'var': 109998, 'lam': 2, 'app': 55000} | hàm {} | cpu 2640000100, mem 16500100 | 1142399.78 lovelace | flat 12 byte
+   số lần trừ ngân sách: 165001 | vượt mem: 100
+trượt 200, hạn mức giao dịch: LỖI (HetNganSach: cpu 2640000100, mem 16500100) | bước 165000 {'var': 109998, 'lam': 2, 'app': 55000} | hàm {} | cpu 2640000100, mem 16500100 | 1142399.78 lovelace | flat 12 byte
+   số lần trừ ngân sách: 1652 | vượt mem: 100
+giá một bước máy: 6.9236 lovelace | bước tối đa theo mem: 165000 | theo cpu: 625000 | phí khi dùng hết hạn mức giao dịch: 1673050.0
+trượt không đổi kết luận, thử mọi hạn mức mem từ 0 tới 2000 với ví dụ xuyên suốt: True | hạn mức mem nhỏ nhất đủ chạy: 1304
+
+7. Giá của các hàm theo kích thước (số từ 64 bit)
+addInteger | 1x1: 101208/2; 2x1: 101628/3; 1x2: 101628/3; 4x4: 102468/5; 16x16: 107508/17; 64x64: 127668/65; 256x256: 208308/257
+multiplyInteger | 1x1: 90953/2; 2x1: 91472/3; 1x2: 91472/3; 4x4: 98738/8; 16x16: 223298/32; 64x64: 2216258/128; 256x256: 34103618/512
+divideInteger | 1x1: 132341/1; 2x1: 135188/1; 1x2: 135188/1; 4x4: 161159/1; 16x16: 297491/1; 64x64: 1179779/1; 256x256: 10100291/1
+equalsInteger | 1x1: 52333/1; 2x1: 52333/1; 1x2: 52333/1; 4x4: 54007/1; 16x16: 60703/1; 64x64: 87487/1; 256x256: 194623/1
+  kích thước của 0 = 1
+  kích thước của 1 = 1
+  kích thước của -1 = 1
+  kích thước của 18446744073709551615 = 1
+  kích thước của 18446744073709551616 = 2
+  kích thước của -18446744073709551616 = 2
+  kích thước của 340282366920938463463374607431768211455 = 2
+  kích thước của 340282366920938463463374607431768211456 = 3
+  chuỗi byte 0, 8, 9, 32, 64 byte: [1, 1, 2, 4, 8] | Data: (con data (Constr 0 [I 5, B #00000000000000000000000000000000000000000000000000000000])) = 17
+
+8. Phạm vi tĩnh và bài toán chữ ký
+phạm vi tĩnh: (con integer 1) | bước 13 {'var': 2, 'con': 3, 'lam': 4, 'app': 4} | hàm {} | cpu 208100, mem 1400 | 95.78 lovelace | flat 17 byte
+verifyEd25519Signature, thông điệp 32 byte: cpu 53441443 mem 10
+mỗi chữ ký kèm một vòng 300000 cpu, 3000 mem: tối đa 186 (cpu 186 , mem 5481 ) | phí mỗi chữ ký 4048.4
+nhân hai số 256 từ: cpu 34103618 mem 512 | bằng 2131 bước máy | số lần tối đa theo cpu 293 theo mem 32226

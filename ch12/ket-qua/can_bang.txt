@@ -1,0 +1,27 @@
+40 pool, 1000 người ủy thác, R = 1000, n_opt = 10, bão hòa 0.1; biên 2%; chi phí từ 1 tới 3, cam kết từ 0,05% tới 0,4% tổng cổ phần
+chia đúng theo cổ phần: dừng sau 1 vòng; 1 pool có người ủy thác; cổ phần lớn nhất 0.9304, nhỏ nhất trong số đó 0.9304; chi phí trung bình 1.10, cam kết trung bình 0.294%
+có trần, a0 = 0, thiển cận: dừng sau 2 vòng; 8 pool có người ủy thác; cổ phần lớn nhất 0.1189, nhỏ nhất trong số đó 0.1176; chi phí trung bình 1.30, cam kết trung bình 0.237%
+có trần, a0 = 0,3, thiển cận: dừng sau 1 vòng; 7 pool có người ủy thác; cổ phần lớn nhất 0.1361, nhỏ nhất trong số đó 0.1334; chi phí trung bình 1.29, cam kết trung bình 0.232%
+có trần, a0 = 0, không thiển cận: dừng sau 1 vòng; 10 pool có người ủy thác; cổ phần lớn nhất 0.1003, nhỏ nhất trong số đó 0.0473; chi phí trung bình 1.32, cam kết trung bình 0.198%
+có trần, a0 = 0,3, không thiển cận: dừng sau 1 vòng; 10 pool có người ủy thác; cổ phần lớn nhất 0.1008, nhỏ nhất trong số đó 0.0500; chi phí trung bình 1.38, cam kết trung bình 0.232%
+có trần, a0 = 5, không thiển cận: dừng sau 1 vòng; 10 pool có người ủy thác; cổ phần lớn nhất 0.1092, nhỏ nhất trong số đó 0.0233; chi phí trung bình 1.64, cam kết trung bình 0.301%
+  trung bình của cả 40 pool: chi phí 2.03, cam kết 0.181%
+
+Chiến lược hoàn hảo, a0 = 0,3: lợi nhuận tiềm năng thứ 11 là 75.5663
+  hạng, cam kết, chi phí, P(s, c), biên m*, lợi ích, lợi ích tốt nhất khi đổi biên (1000 mức)
+   1 0.345% 1.037 76.6817 1.455% 3.7212 3.6808
+   2 0.294% 1.103 76.4986 1.219% 3.1531 3.1392
+   3 0.283% 1.285 76.2915 0.951% 2.8656 2.8281
+   4 0.185% 1.061 76.2881 0.946% 2.1168 2.0822
+   5 0.228% 1.182 76.2676 0.919% 2.4251 2.4106
+   6 0.268% 1.327 76.2134 0.849% 2.6685 2.6322
+   7 0.334% 2.000 75.6928 0.167% 2.6469 2.5978
+   8 0.090% 1.470 75.6605 0.124% 0.7731 0.7547
+   9 0.123% 1.564 75.6433 0.102% 1.0071 1.0057
+  10 0.175% 1.726 75.6000 0.045% 1.3540 1.3209
+không pool nào trong nhóm được lợi khi đổi biên: ĐẠT
+
+Tách một lượng cam kết thành nhiều pool bão hòa: tổng thưởng tối đa (R = 1000, n_opt = 10), cam kết tổng 0,05
+  a0 = 0: 1 pool: 100.000 (100.000 mỗi pool); 2 pool: 200.000 (100.000 mỗi pool); 5 pool: 500.000 (100.000 mỗi pool)
+  a0 = 0.3: 1 pool: 88.462 (88.462 mỗi pool); 2 pool: 165.385 (82.692 mỗi pool); 5 pool: 396.154 (79.231 mỗi pool)
+  a0 = 1: 1 pool: 75.000 (75.000 mỗi pool); 2 pool: 125.000 (62.500 mỗi pool); 5 pool: 275.000 (55.000 mỗi pool)

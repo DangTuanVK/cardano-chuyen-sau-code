@@ -1,0 +1,12 @@
+độ dài slot 0.1 giây; kịch bản 1538 byte, mã băm 94ca8d05fa6b881f70cee4204784c33aceec0ef3fd06c69370178480
+datum của đơn: 108 byte
+Giao                                102877    45096275  2181 byte   phí 260533 (kịch bản 9188)   vào khối
+Giao, kịch bản tham chiếu           102877    45096275   676 byte   phí 217383 (kịch bản 9188)   vào khối
+Giao (đơn dùng cho HetKiem)         102877    45096275  2181 byte   phí 260533 (kịch bản 9188)   vào khối
+KhieuNai                            106311    45476138  2172 byte   phí 260362 (kịch bản 9413)   vào khối
+PhanXu, cho bên mua                  78087    30520999  2105 byte   phí 254708 (kịch bản 6707)   vào khối
+Nhan                                 58126    23793997  2100 byte   phí 252851 (kịch bản 5070)   vào khối
+TraLai                               59930    24338761  2100 byte   phí 252994 (kịch bản 5213)   vào khối
+HetKiem                              75747    31216741  1967 byte   phí 248551 (kịch bản 6622)   vào khối
+An có 100 ADA trong 2 đầu ra
+Bình có 100 ADA trong 2 đầu ra

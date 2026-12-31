@@ -1,0 +1,11 @@
+Ảnh chụp 0..3: {An: 60, Bình: 30, Cường: 10}; {An: 40, Bình: 50, Cường: 10}; {An: 20, Bình: 50, Cường: 30}; {An: 5, Bình: 65, Cường: 30}
+Mỗi ảnh có 3 chữ ký Ed25519, 192 byte
+  An đóng bằng ảnh 9 tự tạo: từ chối, chữ ký ảnh chụp sai
+  An đóng bằng ảnh 1 (cũ, có lợi cho An): nhận; trạng thái closed, ảnh 1, hạn 150
+  phân phát ở thời điểm 120: từ chối, chưa hết thời gian phản đối
+  Bình phản đối bằng ảnh 1: từ chối, ảnh 1 không mới hơn ảnh 1
+  Bình phản đối bằng ảnh 2: nhận; trạng thái closed, ảnh 2, hạn 250
+  Bình phản đối lần nữa bằng ảnh 3: từ chối, Bình đã phản đối một lần
+  Cường phản đối bằng ảnh 3: nhận; trạng thái closed, ảnh 3, hạn 350
+  An phản đối ở thời điểm 400: từ chối, quá hạn phản đối
+  phân phát ở thời điểm 351: nhận; phân phát {An: 5, Bình: 65, Cường: 30}

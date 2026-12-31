@@ -1,0 +1,95 @@
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Gov_conwayGovTransition1
+ 1016 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1024 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1080 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1136 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1320 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Certs_updateDormantDRepExpiries1
+  304 cardano-ledger-core-1.23.0.0_Cardano.Ledger.State.Account_isAccountRegistered2
+ 1488 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1496 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1552 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Gov_checkGuardrailsScriptHash
+ 1144 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1152 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1208 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1264 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1448 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_pulseDRepPulsingState
+  744 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  800 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  904 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1064 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1080 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1144 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_$wcomputeDRepDistr
+  152 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_pulseDRepPulsingState
+  920 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  976 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1080 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1240 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1256 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1320 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Certs_updateVotingDRepExpiries1
+   72 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Deleg_$sgo8
+  384 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance_$sintersection
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.Proposals_$wproposalsAddVote
+ 1064 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1072 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1128 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1184 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1368 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_$wfinishDRepPulser
+    0 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_pulseDRepPulsingState
+  752 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  808 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  912 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+ 1072 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+ 1088 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+ 1152 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.Internal_reorderActions
+  464 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+  472 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway_$fRunConwayRatifyConwayEra_$crunConwayRatify
+  480 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_$wfinishDRepPulser
+  552 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_pulseDRepPulsingState
+ 1304 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+ 1360 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1464 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.Proposals_$wproposalsApplyEnactment
+   48 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.Procedures_$fMonoidVotingProcedures_$sunion
+  168 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Deleg_poly_go15
+ 1560 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance_setFreshDRepPulsingState1
+  552 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+  608 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+  712 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  872 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Basics_$fFunctorLedgerResult_$cfmap
+  888 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$w$capplyChainTickLedgerResult
+  952 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Ledger_$fIsLedgerLedgerStateHardForkBlock_$capplyChainTickLedgerResult
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Ratify_$wcommitteeAccepted
+    0 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Ratify_acceptedByEveryone
+  488 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+  496 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway_$fRunConwayRatifyConwayEra_$crunConwayRatify
+  504 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_$wfinishDRepPulser
+  576 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_pulseDRepPulsingState
+ 1328 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+ 1384 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1488 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Ratify_$wspoAccepted
+    8 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Ratify_acceptedByEveryone
+  496 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+  504 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway_$fRunConwayRatifyConwayEra_$crunConwayRatify
+  512 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_$wfinishDRepPulser
+  584 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_pulseDRepPulsingState
+ 1336 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+ 1392 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1496 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Ratify_$wdRepAccepted
+  440 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+  448 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway_$fRunConwayRatifyConwayEra_$crunConwayRatify
+  456 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_$wfinishDRepPulser
+  528 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Governance.DRepPulser_pulseDRepPulsingState
+ 1280 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$w$capplyChainTickLedgerResult
+ 1336 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Ledger.Ledger_$fIsLedgerLedgerStateShelleyBlock_$capplyChainTickLedgerResult
+ 1440 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+Không gặp trong thời gian chờ: Epoch.returnProposalDeposits1, Epoch.updateCommitteeState1

@@ -1,0 +1,7 @@
+khối 14397094 14398093 | 30/12/2026 17:41:03 đến 30/12/2026 23:27:43 UTC
+giao dịch: 7695 | có redeemer: 2954
+giao dịch có ít nhất một redeemer thuộc mục đích: tiêu 2940, đúc 57, chứng chỉ 0, rút thưởng 801, bỏ phiếu 1, đề xuất 0
+số đầu vào khóa bằng kịch bản Plutus mỗi giao dịch: 0: 14, 1: 2111, 2: 638, 3: 80, 4: 17, 5: 49, 6: 1, 7: 3, 8: 3, 9: 1, 10: 2, 13: 1, 18: 2, 30: 32
+từ 2 đầu vào kịch bản trở lên: 829 | trong đó có rút thưởng 0 bằng kịch bản: 443
+rút thưởng bằng tài khoản kịch bản: 801 | trong đó có lượng rút bằng 0: 798
+có đầu ra trả cho khóa mang datum gắn trực tiếp: 7 | datum chứa mã giao dịch của một đầu vào: 3

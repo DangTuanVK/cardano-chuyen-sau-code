@@ -1,0 +1,13 @@
+1. Hình 5: w = 010100110, div_0(w) = 6
+   Hình 6, dựng từ các tập chỉ số trong chú thích ({1,5,7,8,14} trung thực, {3,6,12,13} nhiễm): 0⊥1⊥0100⊥⊥⊥110
+   rho_2 (điều kiện D slot trống) = 111110111
+   rho_3 (điều kiện D slot trống) = 111110111
+2. Truy hồi so với liệt kê, mọi xâu nhị phân dài 1..7, mọi cách tách: 1792 trường hợp, 0 chỗ khác
+3. Bổ đề rút gọn, mọi xâu trên {0, 1, ⊥} dài 1..7
+   D = 1, giữ 0 khi có 0 slot trống phía sau: 3279 xâu, 988 phản ví dụ ngắn nhất 00: div_1 = 1, rho = 00, div_0 = 0
+   D = 1, giữ 0 khi có 1 slot trống phía sau: 3279 xâu, 0 phản ví dụ 
+   D = 2, giữ 0 khi có 1 slot trống phía sau: 3279 xâu, 58 phản ví dụ ngắn nhất 0⊥0⊥: div_2 = 1, rho = 00, div_0 = 0
+   D = 2, giữ 0 khi có 2 slot trống phía sau: 3279 xâu, 0 phản ví dụ 
+   D = 3, giữ 0 khi có 2 slot trống phía sau: 3279 xâu, 5 phản ví dụ ngắn nhất 0⊥⊥0⊥⊥: div_3 = 1, rho = 00, div_0 = 0
+   D = 3, giữ 0 khi có 3 slot trống phía sau: 3279 xâu, 0 phản ví dụ 
+4. Slot rào cản, mọi xâu nhị phân dài 1..8: 18009 cặp (nhánh khả dĩ, rào cản đã qua), 0 nhánh không chứa khối rào cản

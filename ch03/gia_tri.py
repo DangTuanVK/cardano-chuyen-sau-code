@@ -28,9 +28,9 @@ class GiaTri:
     def __repr__(s): return f'({s.ada}, ' + str({(p.hex()[:4] if isinstance(p, bytes) else p): {(t.decode() if isinstance(t, bytes) else t): n for t, n in sorted(m.items())} for p, m in s.ts.items()}) + ')'
 
 def nen(ts):
-    """Năm vùng A..E của biểu diễn nén trong Value.hs: (danh sách bộ ba, chuỗi byte trước khi đệm)."""
-    ba = sorted(((t, p, n) for p, m in ts.items() for t, n in m.items()), key=lambda x: (x[0], x[1]), reverse=True)
-    cs = sorted({p for _, p, _ in ba}, reverse=True); ten = sorted({t for t, _, _ in ba}, reverse=True)
+    """Năm vùng A..E của biểu diễn nén trong Value.hs: (danh sách bộ ba, B, C, chuỗi byte). Theo hàm nén: tên giảm dần, mã chính sách tăng dần, không đệm."""
+    ba = sorted(((t, p, n) for p, m in sorted(ts.items()) for t, n in m.items()), key=lambda x: x[0], reverse=True)
+    cs = sorted({p for _, p, _ in ba}); ten = sorted({t for t, _, _ in ba}, reverse=True)
     d0 = 12 * len(ba); e0 = d0 + 28 * len(cs); E = b''.join(ten); vt = {}; k = e0
     for t in ten: vt[t] = k; k += len(t)
     A = b''.join(n.to_bytes(8, 'little') for _, _, n in ba)
@@ -63,7 +63,7 @@ if __name__ == '__main__':
     ghi('\n2. Dạng nén, ví dụ trong chú thích của Value.hs')
     p1, p2 = bytes.fromhex('f820a82c') + bytes(24), bytes.fromhex('a519f84e') + bytes(24)
     ba, B, C, r = nen({p1: {b'Snark': 1, b'Boojum': 1}, p2: {b'': 42}})
-    ghi('thứ tự:', [(t.decode(), p.hex()[:8], n) for t, p, n in ba]); ghi('B =', B, 'C =', C, '| dài', len(r), 'byte, đệm thành', -(-len(r) // 8) * 8)
+    ghi('thứ tự:', [(t.decode(), p.hex()[:8], n) for t, p, n in ba]); ghi('B =', B, 'C =', C, '| dài', len(r), 'byte')
     ghi('trần 44n + 28p <= 65535: một chính sách, n tối đa =', (65535 - 28) // 44, '; mỗi token một chính sách, n tối đa =', 65535 // 72)
     for L in (0, 4, 32):
         n = 0

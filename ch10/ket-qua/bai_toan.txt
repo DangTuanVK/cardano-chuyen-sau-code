@@ -1,0 +1,13 @@
+1. slot 207125112: chunk 9589, slot tương đối 2713, đọc byte 10853..10860 của .primary; tệp .primary đầy 86409 byte
+   mục phụ thứ i chiếm byte 56i..56i+55; vị trí đọc được 7616 và 7672 -> mục 136; chunk có trung bình 1080 khối, .secondary khoảng 60480 byte
+2. tệp gồm khối n..n+999 bị xóa khi khối n+1000 bất biến, tức khi đỉnh là n+3160, cộng 60..70 s: khối đầu ở lại 63260 s = 17.57 h, khối cuối 43280 s = 12.02 h
+   số khối nhiều nhất trong kho tạm (chuỗi thẳng): 3164, trong 4 tệp
+3. chuyển ở epoch 3: mốc slot 30, giây 600; t = 900 -> slot 60, epoch 4, slot thứ 14 trong epoch
+3. chuyển ở epoch 4: mốc slot 40, giây 800; t = 900 -> slot 50, epoch 4, slot thứ 10 trong epoch
+4. đỉnh 207125112: cuối đoán được epoch 678, slot 207532800
+   mốc cuối nhảy sang epoch sau khi đỉnh đạt slot 207403200: 207532800 -> 207964800
+5. slot bất biến [172750, 172771, 172803, 172815, 259190, 259201]: ảnh chụp ở [172771, 259190]; khoảng cách hai ảnh khoảng 4320 khối, cộng trễ tối đa 3600 s: 4500 khối phải áp lại
+6. cận (không tính vào) của dự báo khi điểm chuyển S* = 100 đã biết, w = w' = 30: đỉnh 53 -> 84, đỉnh 75 -> 106, đỉnh 98 -> 129, đỉnh 99 -> 130 ; nếu w' = 10: đỉnh 53 -> 84, đỉnh 75 -> 106, đỉnh 85 -> 110, đỉnh 98 -> 110, đỉnh 99 -> 110
+   mạng chính, S* = 133660800: đỉnh 133659800 -> 133789401; đỉnh 133660799 -> 133790400
+7. dải 1201 khối, đã trả 400 khối khi tệp bị xóa, đỉnh bất biến là khối n+1003: đọc từ kho bất biến 604 khối, sau đó từ kho tạm 197 khối
+8. LSM 80000000 mục, vùng đệm 20000, q = 4: 6 mức, nhiều nhất 16 dãy đã trộn xong; chặn hệ số ghi 7.5; mỗi thao tác 0.174 trang 4 KiB; kỳ vọng trang đọc khi có khóa 1.015

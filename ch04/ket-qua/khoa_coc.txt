@@ -1,0 +1,30 @@
+tiền cọc: tài khoản 400000 , DRep 1000000
+
+1. Tập khóa phải ký
+  chuẩn bị: vào khối
+  không chữ ký nào: ['MissingVKeyWitnessesUTXOW'] thiếu 6 khóa
+    đầu vào         phải ký
+    thế chấp        phải ký
+    tham chiếu      không cần
+    khóa 14         phải ký
+    đăng ký kiểu 7  phải ký
+    đăng ký kiểu 0  không cần
+    đăng ký DRep    phải ký
+    rút thưởng      phải ký
+    nhận tiền       không cần
+  ký thiếu một khóa bất kỳ: [1, 1, 1, 1, 1, 1] khóa bị báo thiếu ở mỗi lần
+  đủ 6 chữ ký, 971 byte: vào khối
+
+2. Tiền cọc theo thứ tự chứng chỉ
+  a. đăng ký X, hủy X: nộp 400000, hoàn 400000: nhận; quỹ tiền cọc đổi +0
+  b. đăng ký X, hủy X, đăng ký lại X: nộp 800000, hoàn 400000: nhận; quỹ tiền cọc đổi +400000
+  c. X đã có: hủy X, đăng ký X: nộp 400000, hoàn 400000: nhận; quỹ tiền cọc đổi +0
+  d. X đã có: đăng ký X: nộp 400000, hoàn 0: từ chối DelegAccountAlreadyRegistered
+  e. hủy Y chưa đăng ký: nộp 0, hoàn 0: từ chối StakeKeyNotRegisteredDELEG
+  f. như e, nhưng tự cộng tiền hoàn vào đầu ra: nộp 0, hoàn 0: từ chối StakeKeyNotRegisteredDELEG, ValueNotConservedUTxO
+  g. X đã có: hủy X, khai hoàn thừa 1: nộp 0, hoàn 400000: từ chối RefundIncorrectDELEG
+  h. X đã có: hủy X hai lần (kiểu 8 và kiểu 1): nộp 0, hoàn 800000: từ chối StakeKeyNotRegisteredDELEG
+  i. hai chứng chỉ giống hệt nhau: nộp 800000, hoàn 0: từ chối Command failed: transaction submit Error: Failed to decode the ledger's CDDL serialisation format. TextEnvelope decode error: DecoderErrorDeserialiseFailure "Shelley Tx" (DeserialiseFailure 175 "Final number of elements: 1 does not match the total count that was decoded: 2")
+  j. đăng ký Y kèm ủy quyền "luôn bỏ phiếu trắng": nộp 400000, hoàn 0: nhận; quỹ tiền cọc đổi +400000
+  k. rút 0 từ Y và hủy Y: nộp 0, hoàn 400000: nhận; quỹ tiền cọc đổi -400000
+  l. X đã có: hủy X, đăng ký X, hủy X (kiểu 1), đăng ký Y: nộp 800000, hoàn 800000: nhận; quỹ tiền cọc đổi +0

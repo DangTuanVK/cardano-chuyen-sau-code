@@ -1,0 +1,50 @@
+sẵn sàng
+== ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+  136 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Ledger_conwayLedgerTransition1
+  784 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+  792 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+  848 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+  904 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1088 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Ledger_validateWithdrawalsDelegated
+  800 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+  808 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+  864 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+  920 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1104 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Rules.Gov_conwayGovTransition1
+ 1016 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1024 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1080 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1136 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1320 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxow_babbageUtxowTransition1
+ 1048 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1056 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1112 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1168 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1352 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxow_validateVerifiedWits
+ 1192 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1200 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1256 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1312 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+ 1496 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxo_babbageUtxoValidation1
+ 1376 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1384 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1440 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1496 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+== cardano-ledger-allegra-1.10.2.0_Cardano.Ledger.Allegra.Rules.Utxo_validateOutsideValidityIntervalUTxO
+ 1504 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1512 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1568 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Tx_$wtierRefScriptFee
+   24 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.Tx_$fEraTxConwayEra1
+   56 cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxo_feesOK
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxo_updateUTxOState
+ 1368 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1376 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1432 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1488 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6

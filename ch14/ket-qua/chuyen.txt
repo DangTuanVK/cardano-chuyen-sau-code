@@ -1,0 +1,18 @@
+Khởi động: epoch 0, slot 7, Conway, giao thức 11.0, 31 tham số, sức chứa mempool 129024 byte
+  lô có một giao dịch con, gửi ở kỷ nguyên Conway: DeserialiseFailure: 23
+  cùng byte, khai là giao dịch Dijkstra: The era of the node and the tx do not match. The node is running in the Conway era, but the transaction is for the Dijkstra era.
+Gửi đề xuất nâng giao thức 11 -> 12 và phiếu của DRep, pool, ủy ban ở epoch 1
+Trong epoch phê chuẩn: epoch 2, slot 207, Conway, giao thức 11.0, 31 tham số, sức chứa mempool 129024 byte
+Sau ranh giới: epoch 3, slot 304, Dijkstra, giao thức 12.0, 54 tham số, sức chứa mempool 25294848 byte
+Tham số có thêm: leiosAnnouncementPeriodLength, leiosCommitteeSize, leiosDiffusionPeriodLength, leiosQuorumStakeThreshold, leiosVotePeriodLength, maxEndorserBlockExecutionUnits, maxEndorserBlockReferencesSize, maxEndorserBlockTxsSize, maxPledgeLeverage, maxRefScriptSizePerBlock, maxRefScriptSizePerEndorserBlock, maxRefScriptSizePerTx, minPoolMargin, perasBootstrapRound, perasCertBoost, perasHealingFactor, perasMinCandidateBlockAge, perasQuorumThresholdSafetyMargin, perasTargetCommitteeSize, refInputsCostPerDatumByte, refInputsCostPerMultiAssetPolicy, refScriptCostMultiplier, refScriptCostStride
+Tham số mất đi: không có
+Tham số đổi giá trị: costModels, protocolVersion
+Ngôn ngữ có mô hình chi phí: PlutusV1, PlutusV2, PlutusV3 -> PlutusV1, PlutusV2, PlutusV3, PlutusV4
+Đầu ra tạo ở kỷ nguyên Conway còn trong UTXO: 2 trên 2
+  gửi lại đúng các byte của lô: NHẬN
+Đầu ra của giao dịch con trong UTXO: 1 ; đầu ra cũ còn lại: 0
+Kết thúc: epoch 3, slot 344, Dijkstra, giao thức 12.0, 54 tham số, sức chứa mempool 25294848 byte
+Epoch 4, ủy ban Leios trong trạng thái sổ cái:
+  pstakeSet.leiosCommittee: 1 ghế, có khóa BLS: 0, trọng số [{'denominator': 1, 'numerator': 1}]
+era-history, Conway: epoch dài 100 slot, slot 100 ms, 4 trường
+era-history, Dijkstra: epoch dài 100 slot, slot 100 ms, 5 trường, vòng Peras 90 slot

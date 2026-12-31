@@ -1,0 +1,23 @@
+1. cây 7 nút, sửa 1 lá: 2 nút mới nhiều nhất 3
+   số mục n, số khóa sửa mỗi khối m, nút mới mỗi khối, chặn (2^(j+1) - 1) + m(h - j - 1) với h mức và j = [log2 m], k = 2160 khối: tỷ lệ nút thêm so với n
+   n =   1000000  m =  100    1233    1427  2.663
+   n =   1000000  m =  600    5918    7023  12.783
+   n =  10000000  m =  100    1592    1827  0.344
+   n =  10000000  m =  600    7932    9423  1.713
+
+2. LSM: ghi N mục vào bảng rỗng; hệ số ghi = mục ghi xuống đĩa / N; số dãy còn lại
+   N =    320000: hệ số ghi  3.00, chặn (L - 1) + (q + 1)/2 = 3.5; các mức [3, 1], mục mỗi mức [60000, 260000]
+   N =   1280000: hệ số ghi  3.73, chặn (L - 1) + (q + 1)/2 = 4.5; các mức [3, 3, 1], mục mỗi mức [60000, 240000, 980000]
+   N =  10000000: hệ số ghi  4.76, chặn (L - 1) + (q + 1)/2 = 6.5; các mức [3, 0, 3, 3, 1], mục mỗi mức [60000, 0, 960000, 3840000, 5140000]
+
+3. mục 94 byte: 43 mục mỗi trang 4 KiB. Khối có 600 thao tác ghi:
+   cây B+: 600 lần đọc trang và 600 lần ghi trang; LSM: ghi 600 x 4.76 / 43 = 66 trang, theo lô tuần tự
+
+4. bộ lọc Bloom với tỷ lệ báo nhầm p: bit mỗi khóa = log2(1/p)/ln 2
+   p = 0.02: 8.14 bit; 10 triệu khóa: 9.7 MiB
+   p = 0.001: 14.38 bit; 10 triệu khóa: 17.1 MiB
+   4 dãy, p = 0,001: kỳ vọng số trang đọc cho một khóa có trong bảng <= 1.003
+   8 dãy, p = 0,001: kỳ vọng số trang đọc cho một khóa có trong bảng <= 1.007
+   12 dãy, p = 0,001: kỳ vọng số trang đọc cho một khóa có trong bảng <= 1.011
+
+5. vùng đệm 20000 mục đầy sau 33 khối, tức 11 phút với 600 thao tác mỗi khối

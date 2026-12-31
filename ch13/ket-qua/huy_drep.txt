@@ -1,0 +1,4 @@
+đăng ký và bỏ phiếu trong một giao dịch: DRep D1 có trong sổ cái; tài khoản a1 chọn chưa chọn DRep; phiếu DRep của đề xuất: ['VoteYes']; tiền cọc của sổ cái 1 502 000 000
+a1 chọn D1: DRep D1 có trong sổ cái; tài khoản a1 chọn D1; phiếu DRep của đề xuất: ['VoteYes']; tiền cọc của sổ cái 1 504 000 000
+D1 hủy đăng ký: DRep D1 không trong sổ cái; tài khoản a1 chọn chưa chọn DRep; phiếu DRep của đề xuất: []; tiền cọc của sổ cái 1 004 000 000
+D1 đăng ký lại: DRep D1 có trong sổ cái; tài khoản a1 chọn chưa chọn DRep; phiếu DRep của đề xuất: []; tiền cọc của sổ cái 1 504 000 000

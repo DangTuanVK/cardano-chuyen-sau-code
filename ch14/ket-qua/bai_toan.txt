@@ -1,0 +1,21 @@
+1. Tài khoản 6 ADA; con #0 rút 2, con #1 gửi 5, đỉnh rút r
+  r = 3: các mức thấy [6, 4, 9]; số dư cuối 6; tổng rút 5, không vượt
+  r = 5: các mức thấy [6, 4, 9]; số dư cuối 4; tổng rút 7, vượt số dư gốc 6
+gửi 6 ADA                                                  NHẬN, 236 byte; số dư 6 ADA
+lô với r = 5                                               WithdrawalAmountsExceedingOriginalBalance
+lô với r = 3, mỗi mức khai khoảng một ADA quanh giá trị trên NHẬN, 1079 byte; số dư 6 ADA
+
+2. Leios với L_hdr = 1 s, L_vote = 4 s, Delta_reapply = 1 s, Delta_RB = 5 s: L_diff >= Delta_EB^W + 1 - 5 - 3 - 4
+  Delta_EB^W = 15 s: L_diff >= 4 s, khoảng cách 11 slot, xác suất chứng nhận 0.5987, trần 378.5 kB/s
+  Delta_EB^W = 20 s: L_diff >= 9 s, khoảng cách 16 slot, xác suất chứng nhận 0.4633, trần 293.9 kB/s
+  Delta_EB^W = 25 s: L_diff >= 14 s, khoảng cách 21 slot, xác suất chứng nhận 0.3585, trần 228.4 kB/s
+
+3. Mithril, phi_f = 0,2, m = 16948, k = 1944
+  cổ phần 0.001: phi = 0.000223, kỳ vọng 3.78 chỉ số thắng, P(không thắng chỉ số nào) = 0.0228
+  cổ phần 0.01: phi = 0.002229, kỳ vọng 37.78 chỉ số thắng, P(không thắng chỉ số nào) = 3.76e-17
+  cổ phần 0.05: phi = 0.011095, kỳ vọng 188.04 chỉ số thắng, P(không thắng chỉ số nào) = 7.56e-83
+
+4. Peras, trọng số B = 15 mỗi chứng chỉ, k = 2160, f = 0,05, U = 90
+  mỗi vòng thêm 4.5 khối và 15 trọng số; phần biến động dài khoảng 110.8 vòng = 498 khối = 2.77 giờ; không chứng chỉ: 2160 khối = 12 giờ
+
+3/3 phép thử đúng dự đoán

@@ -1,0 +1,10 @@
+tham số: a = 1 , b = 0
+đầu vào 347565ae…#0 : 15000003000000 lovelace
+  thử phí      0 -> 233 byte -> cần 233
+  thử phí    233 -> 234 byte -> cần 234
+  thử phí    234 -> 234 byte -> cần 234
+giao dịch: 235 byte; kích thước tính phí: 234
+thân: a300d9010281825820347565ae3067a9096f0f132174b8bbea7a3d369c9c10a14909218023de1d099c00018282581d600fab7d8e5a1e925a11b5d6196c792ccab1085c60b675ea31c996bd371a004c4b4082581d60dc1d2efb2554304d43681c8a8d6297acde0d2adc69ae2e54f2ecddc11b00000da4758d6a960218ea
+mã giao dịch tự tính khớp cardano-cli: True
+phí 233 : (ConwayUtxowFailure (UtxoFailure (FeeTooSmallUTxO Mismatch (RelGTEQ) {supplied: Coin 233, expected: Coin 234})) :| []))
+phí 234 : vào khối

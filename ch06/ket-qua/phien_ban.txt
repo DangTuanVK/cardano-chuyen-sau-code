@@ -1,0 +1,18 @@
+giao thức 9
+    đăng ký, loại 7: [0(0(#ba985e28…), 1())]
+    đăng ký kèm ủy phiếu, loại 12: [3(0(#ba985e28…), 1(1()), 400000)]
+    V2, đầu ra vừa tiêu vừa tham chiếu: BabbageNonDisjointRefInputs
+    V3, đầu ra vừa tiêu vừa tham chiếu: BabbageNonDisjointRefInputs
+    không có kịch bản, đầu ra vừa tiêu vừa tham chiếu: BabbageNonDisjointRefInputs
+giao thức 10
+    đăng ký, loại 7: [0(0(#ba985e28…), 0(400000))]
+    đăng ký kèm ủy phiếu, loại 12: [3(0(#ba985e28…), 1(1()), 400000)]
+    V2, đầu ra vừa tiêu vừa tham chiếu: BabbageNonDisjointRefInputs
+    V3, đầu ra vừa tiêu vừa tham chiếu: BabbageNonDisjointRefInputs
+    không có kịch bản, đầu ra vừa tiêu vừa tham chiếu: BabbageNonDisjointRefInputs
+giao thức 11
+    đăng ký, loại 7: [0(0(#ba985e28…), 0(400000))]
+    đăng ký kèm ủy phiếu, loại 12: [3(0(#ba985e28…), 1(1()), 400000)]
+    V2, đầu ra vừa tiêu vừa tham chiếu: ValidationTagMismatch PassedUnexpectedly
+    V3, đầu ra vừa tiêu vừa tham chiếu: CollectErrors: BadTranslation ReferenceInputsNotDisjointFromInputs
+    không có kịch bản, đầu ra vừa tiêu vừa tham chiếu: nhận

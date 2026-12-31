@@ -1,0 +1,27 @@
+A. số yêu cầu RequestRange qua từng đường; giữa chừng đường 0 tăng từ 20 lên 500 ms
+  đường 0, d = 20 ms: 65 trước, 0 sau
+  đường 1, d = 40 ms: 65 trước, 190 sau
+  đường 2, d = 80 ms: 0 trước, 68 sau
+  đường 3, d = 160 ms: 0 trước, 0 sau
+B. kết quả quyết định theo đường (trước / sau khi đổi trễ)
+  đường 0  FetchDeclineAlreadyFetched          77 /     0
+  đường 0  FetchDeclineChainNotPlausible      188 /  1012
+  đường 0  FetchDeclineInFlightThisPeer       117 /     0
+  đường 0  tải                                 65 /     0
+  đường 1  FetchDeclineAlreadyFetched          77 /   220
+  đường 1  FetchDeclineChainNotPlausible      294 /   381
+  đường 1  FetchDeclineInFlightThisPeer        11 /   221
+  đường 1  tải                                 65 /   190
+  đường 2  FetchDeclineAlreadyFetched           0 /    83
+  đường 2  FetchDeclineChainNotPlausible      447 /   846
+  đường 2  FetchDeclineInFlightThisPeer         0 /    15
+  đường 2  tải                                  0 /    68
+  đường 3  FetchDeclineChainNotPlausible      447 /  1012
+C. mẫu KeepAlive và G ước lượng (ms); cột cuối: tính lại bằng công thức
+  đường 0, giây  -17.4: rtt    40.9  G  20.43  tính lại  20.43
+  đường 0, giây   -7.4: rtt    40.8  G  20.43  tính lại  20.43
+  đường 0, giây    3.6: rtt  1001.8  G  25.25  tính lại  25.25
+  đường 0, giây   14.6: rtt  1001.4  G  30.48  tính lại  30.48
+  đường 0, giây   25.6: rtt  1001.5  G  35.66  tính lại  35.66
+  đường 0, giây   36.6: rtt  1001.6  G  40.77  tính lại  40.77
+  G cuối cùng của bốn đường: 40.77 41.37 81.59 160.57 ; lệch lớn nhất giữa công thức và nhật ký, mọi mẫu: 0.000 micro giây

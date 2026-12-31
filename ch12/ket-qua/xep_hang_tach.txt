@@ -1,0 +1,92 @@
+Ba pool cùng cổ phần 15 triệu ADA, mỗi pool một nút; P4 có 4 triệu ADA và không có nút. Nút của P3 bị dừng từ epoch 2. Epoch 110 slot, f = 0,5.
+
+Epoch 0: likelihood trong trạng thái khớp từng bit (0 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+  P2: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+
+Epoch 1: likelihood trong trạng thái khớp từng bit (3 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.835; khối của epoch trước: 25
+  P2: hiệu suất ước lượng 0.835; khối của epoch trước: 8
+  P3: hiệu suất ước lượng 0.835; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+
+Epoch 2: likelihood trong trạng thái khớp từng bit (3 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.895; khối của epoch trước: 17
+  P2: hiệu suất ước lượng 0.835; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.765; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+
+Epoch 3: likelihood trong trạng thái khớp từng bit (3 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.915; khối của epoch trước: 18
+  P2: hiệu suất ước lượng 0.755; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.675; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+
+Epoch 4: likelihood trong trạng thái khớp từng bit (4 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.925; khối của epoch trước: 14
+  P2: hiệu suất ước lượng 0.675; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.575; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.875; khối của epoch trước: 0
+
+Epoch 5: likelihood trong trạng thái khớp từng bit (4 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.925; khối của epoch trước: 22
+  P2: hiệu suất ước lượng 0.585; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.495; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.865; khối của epoch trước: 0
+
+Epoch 6: likelihood trong trạng thái khớp từng bit (4 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.935; khối của epoch trước: 24
+  P2: hiệu suất ước lượng 0.505; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.435; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.855; khối của epoch trước: 0
+
+14/14 phép so khớp
+
+Lần chạy thứ ba
+Ba pool cùng cổ phần 15 triệu ADA, mỗi pool một nút; P4 có 4 triệu ADA và không có nút. Nút của P3 bị dừng từ epoch 2. Epoch 110 slot, f = 0,5.
+
+Epoch 0: likelihood trong trạng thái khớp từng bit (0 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+  P2: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+
+Epoch 1: likelihood trong trạng thái khớp từng bit (3 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.835; khối của epoch trước: 9
+  P2: hiệu suất ước lượng 0.835; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.835; khối của epoch trước: 24
+  P4: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+
+Epoch 2: likelihood trong trạng thái khớp từng bit (3 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.835; khối của epoch trước: 30
+  P2: hiệu suất ước lượng 0.765; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.895; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+
+Epoch 3: likelihood trong trạng thái khớp từng bit (3 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.905; khối của epoch trước: 20
+  P2: hiệu suất ước lượng 0.675; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.855; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.885; khối của epoch trước: 0
+
+Epoch 4: likelihood trong trạng thái khớp từng bit (4 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.925; khối của epoch trước: 18
+  P2: hiệu suất ước lượng 0.575; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.805; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.875; khối của epoch trước: 0
+
+Epoch 5: likelihood trong trạng thái khớp từng bit (4 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.925; khối của epoch trước: 21
+  P2: hiệu suất ước lượng 0.495; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.725; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.865; khối của epoch trước: 0
+
+Epoch 6: likelihood trong trạng thái khớp từng bit (4 pool x 100 số); ước lượng của nút khớp
+  P1: hiệu suất ước lượng 0.935; khối của epoch trước: 15
+  P2: hiệu suất ước lượng 0.435; khối của epoch trước: 0
+  P3: hiệu suất ước lượng 0.645; khối của epoch trước: 0
+  P4: hiệu suất ước lượng 0.855; khối của epoch trước: 0
+
+14/14 phép so khớp

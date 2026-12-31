@@ -1,0 +1,28 @@
+Epoch 0, slot 28: đã đăng ký Q1, Q2, Q3; cả ba xin nghỉ hưu ở epoch 2. Tài khoản nhận thưởng của Q1, Q3 là A (đã đăng ký), của Q2 là C (chưa đăng ký)
+Q3 đăng ký lại; danh sách chờ nghỉ hưu: {'Q2': 2, 'Q1': 2}
+
+Lỗi của quy tắc POOL và DELEG (epoch 0)
+  phí cố định 169 ADA, tối thiểu 170 ADA: (ConwayCertsFailure (CertFailure (PoolFailure (StakePoolCostTooLowPOOL Mismatch (RelGTEQ) {supplied: Coin 169000000, expected: Coin 170000000}))) :| []))
+  khóa VRF đã thuộc pool Q1: (ConwayCertsFailure (CertFailure (PoolFailure (VRFKeyHashAlreadyRegistered (KeyHash {unKeyHash = "8c9a4e28…"}) (VRFVerKeyHash {unVRFVerKeyHash = "908110e5…"})))) :| []))
+  tài khoản nhận thưởng của mạng chính: (ConwayCertsFailure (CertFailure (PoolFailure (WrongNetworkPOOL Mismatch (RelEQ) {supplied: Mainnet, expected: Testnet} (KeyHash {unKeyHash = "8c9a4e28…"})))) :| []))
+  nghỉ hưu ngay ở epoch 0: (ConwayCertsFailure (CertFailure (PoolFailure (StakePoolRetirementWrongEpochPOOL Mismatch (RelGT) {supplied: EpochNo 0, expected: EpochNo 0} Mismatch (RelLTEQ) {supplied: EpochNo 0, expected: EpochNo 18}))) :| []))
+  nghỉ hưu ở epoch 19, eMax = 18: (ConwayCertsFailure (CertFailure (PoolFailure (StakePoolRetirementWrongEpochPOOL Mismatch (RelGT) {supplied: EpochNo 19, expected: EpochNo 0} Mismatch (RelLTEQ) {supplied: EpochNo 19, expected: EpochNo 18}))) :| []))
+  nghỉ hưu một pool không tồn tại: (ConwayCertsFailure (CertFailure (PoolFailure (StakePoolNotRegisteredOnKeyPOOL (KeyHash {unKeyHash = "8c9a4e28…"})))) :| []))
+  ủy thác vào pool không tồn tại: (ConwayCertsFailure (CertFailure (DelegFailure (DelegateeStakePoolNotRegisteredDELEG (KeyHash {unKeyHash = "8c9a4e28…"})))) :| []))
+  ủy thác từ tài khoản chưa đăng ký: (ConwayCertsFailure (CertFailure (DelegFailure (StakeKeyNotRegisteredDELEG (KeyHashObj (KeyHash {unKeyHash = "9497933a…"}))))) :| []))
+  đăng ký tài khoản hai lần: (ConwayCertsFailure (CertFailure (DelegFailure (DelegAccountAlreadyRegistered (AccountAlreadyRegistered (KeyHashObj (KeyHash {unKeyHash = "089531f7…"})))))) :| []))
+  nộp cọc 1 ADA thay vì 2 ADA: (ConwayCertsFailure (CertFailure (DelegFailure (DepositIncorrectDELEG Mismatch (RelEQ) {supplied: Coin 1000000, expected: Coin 2000000}))) :| [ConwayUtxowFailure (UtxoFailure (ValueNotConservedUTxO Mismatch (RelEQ) {supplied: MaryValue (Coin 15000003000000) (MultiAsset (fromList [])), expected: MaryValue (Coin 15000004000000) (MultiAsset (fromList []))}))]))
+
+Qua các ranh giới epoch: pool đã đăng ký; phân bố dùng để bốc thăm (nesPd); pool trong mark, set, go; pool mà B ủy thác; số dư A; ngân khố trừ phần deltaT
+  epoch 1: P1,Q1,Q2,Q3; P1; P1,Q1 | P1 | P1; Q1; 0; 0
+  epoch 2: P1,Q3; P1,Q1; P1,Q1 | P1,Q1 | P1; -; 500000000; 500000000
+  epoch 3: P1,Q3; P1,Q1; P1 | P1,Q1 | P1,Q1; -; 500000000; 500000000
+  epoch 4: P1,Q3; P1; P1 | P1 | P1,Q1; -; 500000000; 500000000
+  epoch 5: P1,Q3; P1; P1 | P1 | P1; -; 500000000; 500000000
+
+Rút thưởng ở epoch 5: X có 936599718 và chưa chọn DRep; G1 có 29589658130 và đã chọn DRep
+  G1 rút thiếu 1 lovelace: (ConwayIncompleteWithdrawals (NonEmptyMap (fromList [(AccountAddress {aaNetworkId = Testnet, aaId = AccountId {unAccountId = KeyHashObj (KeyHash {unKeyHash = "7237e8f9…"})}},Mismatch (RelEQ) {supplied: Coin 29589658129, expected: Coin 29589658130})])) :| []))
+  X rút đủ: (ConwayWdrlNotDelegatedToDRep (KeyHash {unKeyHash = "57ce64a3…"} :| []) :| []))
+  X hủy đăng ký khi còn thưởng: (ConwayCertsFailure (CertFailure (DelegFailure (StakeKeyHasNonZeroAccountBalanceDELEG (Coin 936599718)))) :| []))
+  X chọn DRep và rút trong cùng giao dịch: (ConwayWdrlNotDelegatedToDRep (KeyHash {unKeyHash = "57ce64a3…"} :| []) :| []))
+  G1 rút đủ: CHẤP NHẬN

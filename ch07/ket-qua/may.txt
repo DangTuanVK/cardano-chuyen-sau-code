@@ -1,0 +1,50 @@
+[1] Bước chuyển: trạng thái, hành động, quá hạn -> bên ký, kết quả
+    ChoGiao   Giao        trước hạn  ký: Bình     -> DaGiao
+    ChoGiao   Nhan        trước hạn  ký: An       -> trả Bình
+    ChoGiao   Nhan        sau hạn    ký: An       -> trả Bình
+    ChoGiao   TraLai      trước hạn  ký: Bình     -> trả An
+    ChoGiao   TraLai      sau hạn    ký: Bình     -> trả An
+    ChoGiao   Huy         sau hạn    ký: không ai -> trả An
+    DaGiao    Nhan        trước hạn  ký: An       -> trả Bình
+    DaGiao    Nhan        sau hạn    ký: An       -> trả Bình
+    DaGiao    TraLai      trước hạn  ký: Bình     -> trả An
+    DaGiao    TraLai      sau hạn    ký: Bình     -> trả An
+    DaGiao    KhieuNai    trước hạn  ký: An       -> TranhChap
+    DaGiao    HetKiem     sau hạn    ký: không ai -> trả Bình
+    TranhChap Nhan        trước hạn  ký: An       -> trả Bình
+    TranhChap Nhan        sau hạn    ký: An       -> trả Bình
+    TranhChap TraLai      trước hạn  ký: Bình     -> trả An
+    TranhChap TraLai      sau hạn    ký: Bình     -> trả An
+    TranhChap PhanXu bán  trước hạn  ký: Chi      -> trả Bình
+    TranhChap PhanXu bán  sau hạn    ký: Chi      -> trả Bình
+    TranhChap PhanXu mua  trước hạn  ký: Chi      -> trả An
+    TranhChap PhanXu mua  sau hạn    ký: Chi      -> trả An
+
+[2] Tiền có thể về ai, theo nhóm các bên chịu hành động
+    ChoGiao   {}: An
+    ChoGiao   {An}: An, Bình
+    ChoGiao   {Bình}: An, Bình
+    ChoGiao   {Chi}: An
+    ChoGiao   {An, Bình}: An, Bình
+    ChoGiao   {An, Chi}: An, Bình
+    ChoGiao   {Bình, Chi}: An, Bình
+    ChoGiao   {An, Bình, Chi}: An, Bình
+    DaGiao    {}: Bình
+    DaGiao    {An}: Bình
+    DaGiao    {Bình}: An, Bình
+    DaGiao    {Chi}: Bình
+    DaGiao    {An, Bình}: An, Bình
+    DaGiao    {An, Chi}: An, Bình
+    DaGiao    {Bình, Chi}: An, Bình
+    DaGiao    {An, Bình, Chi}: An, Bình
+    TranhChap {}: kẹt
+    TranhChap {An}: Bình
+    TranhChap {Bình}: An
+    TranhChap {Chi}: An, Bình
+    TranhChap {An, Bình}: An, Bình
+    TranhChap {An, Chi}: An, Bình
+    TranhChap {Bình, Chi}: An, Bình
+    TranhChap {An, Bình, Chi}: An, Bình
+
+[3] Đối chiếu với nút: mỗi tổ hợp một giao dịch, đủ chữ ký và đầu ra của hành động đó
+    48 tổ hợp, nút nhận 20, trùng mô hình 48
