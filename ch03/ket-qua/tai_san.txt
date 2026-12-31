@@ -1,0 +1,41 @@
+tham số: utxoCostPerByte 4310 , maxValueSize 5000 , phiên bản {'major': 11, 'minor': 0}
+chính sách P = 6cec03a714340b7dc31ec73b61ea552a2add85240fbf854c29a18db9 | hạn đúc: slot 732
+
+1. Đúc 1000 XU và 1 NHAN
+  đầu vào   (15000003000000, {})
+  đúc       (0, {'6cec': {'NHAN': 1, 'XU': 1000}})  đốt (0, {})
+  đầu ra + phí (15000003000000, {'6cec': {'NHAN': 1, 'XU': 1000}})  phí 475
+  tiêu thụ = tạo ra: True | nén: (15000003000000, {'6cec': {'NHAN': 1, 'XU': 1000}})
+  vào khối, kích thước 375 byte
+  khóa của thân giao dịch: [0, 1, 2, 3, 9] | trường đúc: a1581c6cec03a714340b7dc31ec73b61ea552a2add85240fbf854c29a18db9a2444e48414e014258551903e8
+
+2. An chuyển 250 XU cho Bình, 750 XU và NHAN trở về An
+  đầu vào   (15000002999525, {'6cec': {'NHAN': 1, 'XU': 1000}})
+  đúc       (0, {})  đốt (0, {})
+  đầu ra + phí (15000002999525, {'6cec': {'NHAN': 1, 'XU': 1000}})  phí 593
+  tiêu thụ = tạo ra: True | nén: (15000002999525, {'6cec': {'NHAN': 1, 'XU': 1000}})
+
+3. An đốt 100 XU
+  đầu vào   (15000001498932, {'6cec': {'NHAN': 1, 'XU': 750}})
+  đúc       (0, {})  đốt (0, {'6cec': {'XU': 100}})
+  đầu ra + phí (15000001498932, {'6cec': {'NHAN': 1, 'XU': 650}})  phí 605
+  tiêu thụ = tạo ra: True | nén: (15000001498932, {'6cec': {'NHAN': 1, 'XU': 750}})
+  tổng cung còn lại trong UTXO: (30000005998327, {'6cec': {'NHAN': 1, 'XU': 900}})
+
+4. Giao dịch cố ý sai (build-raw, phí 300000)
+a. đầu ra thừa 1 lovelace:
+    (ConwayUtxowFailure (UtxoFailure (ValueNotConservedUTxO Mismatch (RelEQ) {supplied: MaryValue (Coin 14999998498327) (MultiAsset (fromList [])), expected: MaryValue (Coin 14999998498328) (MultiAsset (fromList []))})) :| []))
+b. đầu ra có 1 XU không rõ nguồn:
+    (ConwayUtxowFailure (UtxoFailure (ValueNotConservedUTxO Mismatch (RelEQ) {supplied: MaryValue (Coin 14999998498327) (MultiAsset (fromList [])), expected: MaryValue (Coin 14999998498327) (MultiAsset (fromList [(PolicyID {policyID = ScriptHash "6cec03a7…"},fromList [("5855",1)])]))})) :| []))
+c. đầu ra 800000 lovelace:
+    (ConwayUtxowFailure (UtxoFailure (BabbageOutputTooSmallUTxO (((Addr Testnet (KeyHashObj (KeyHash {unKeyHash = "2a323dd1…"})) StakeRefNull,MaryValue (Coin 800000) (MultiAsset (fromList [])),NoDatum,SNothing),Coin 849070) :| []))) :| []))
+d. tiêu lại đầu vào đã tiêu:
+    (ConwayMempoolFailure "All inputs are spent. Transaction has probably already been included" :| []))
+d2. một đầu vào đã tiêu, một đầu vào còn:
+    (ConwayUtxowFailure (UtxoFailure (BadInputsUTxO (NonEmptySet (fromList [TxIn (TxId {unTxId = SafeHash "65f052f4…"}) (TxIx {unTxIx = 0})])))) :| [ConwayUtxowFailure (UtxoFailure (ValueNotConservedUTxO Mismatch (RelEQ) {supplied: MaryValue (Coin 14999998498327) (MultiAsset (fromList [])), expected: MaryValue (Coin 15000001498327) (MultiAsset (fromList [(PolicyID {policyID = ScriptHash "6cec03a7…"},fromList [("4e48414e",1),("5855",1000)])]))}))]))
+e. đúc 5 XU chỉ có chữ ký của Bình:
+    (ConwayUtxowFailure (ScriptWitnessNotValidatingUTXOW (NonEmptySet (fromList [ScriptHash "6cec03a7…"]))) :| []))
+f. đúc 5 XU, khoảng hiệu lực vượt hạn:
+    (ConwayUtxowFailure (ScriptWitnessNotValidatingUTXOW (NonEmptySet (fromList [ScriptHash "6cec03a7…"]))) :| []))
+g. đúc 5 XU, không đặt cận trên:
+    (ConwayUtxowFailure (ScriptWitnessNotValidatingUTXOW (NonEmptySet (fromList [ScriptHash "6cec03a7…"]))) :| []))

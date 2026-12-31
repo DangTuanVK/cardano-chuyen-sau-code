@@ -1,0 +1,11 @@
+name = "sach/bo-dem"
+version = "0.0.0"
+compiler = "v1.1.24"
+plutus = "v3"
+license = "MIT"
+description = "Bộ đếm trên chuỗi: datum giữ trạng thái, token duy nhất nhận diện phiên bản"
+
+[[dependencies]]
+name = "aiken-lang/stdlib"
+version = "v4.0.0"
+source = "github"

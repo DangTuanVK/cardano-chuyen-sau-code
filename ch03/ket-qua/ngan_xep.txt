@@ -1,0 +1,50 @@
+sẵn sàng
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxo_babbageUtxoValidation1
+ 1376 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1384 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1440 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+ 1496 ouroboros-consensus-5.5.0.0-cardano_Ouroboros.Consensus.Shelley.Eras_$fShelleyBasedEraConwayEra6
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_updateUTxOAndInstantStake1
+   16 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_validateInputSetEmptyUTxO
+ 1560 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1568 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_validateBadInputsUTxO
+ 1488 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1496 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1552 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_validateValueNotConservedUTxO
+ 1512 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1520 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1576 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+== cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.UTxO_$wgetConsumedMaryValue
+    8 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.UTxO_$fEraUTxOConwayEra6
+   32 cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.Value_$fEqCompactForm_$c==
+   48 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_validateValueNotConservedUTxO
+ 1576 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1584 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.UTxO_$w$sconwayProducedValue
+    0 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.UTxO_$fEraUTxOConwayEra_$sconwayProducedValue
+   24 cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.Value_$fEqCompactForm_$c==
+   48 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_validateValueNotConservedUTxO
+ 1576 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1584 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+== cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.UTxO_$wgetProducedMaryValue
+    0 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.UTxO_$w$sconwayProducedValue
+   16 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.UTxO_$fEraUTxOConwayEra_$sconwayProducedValue
+   40 cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.Value_$fEqCompactForm_$c==
+   64 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_validateValueNotConservedUTxO
+ 1592 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+== cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.UTxO_shelleyProducedValue
+    0 cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.UTxO_$wgetProducedMaryValue
+   40 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.UTxO_$w$sconwayProducedValue
+   56 cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.UTxO_$fEraUTxOConwayEra_$sconwayProducedValue
+   80 cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.Value_$fEqCompactForm_$c==
+  104 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.Rules.Utxo_validateValueNotConservedUTxO
+== cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxo_validateOutputTooSmallUTxO
+ 1504 small-steps-1.2.0.0_Control.State.Transition.Extended_applySTS2
+ 1512 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_ruleApplyTxValidation
+ 1568 cardano-ledger-shelley-1.20.0.1_Cardano.Ledger.Shelley.API.Mempool_defaultApplyTxWithValidation
+== cardano-ledger-conway-1.24.0.2_Cardano.Ledger.Conway.TxOut_$fEraTxOutConwayEra_$sbabbageMinUTxOValue
+   16 cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.Value_$fInjectCoinMaryValue_$cinject
+   40 cardano-ledger-mary-1.11.1.1_Cardano.Ledger.Mary.Value_$fValMaryValue_$cpointwise
+  112 cardano-ledger-babbage-1.15.0.1_Cardano.Ledger.Babbage.Rules.Utxo_validateOutputTooSmallUTxO

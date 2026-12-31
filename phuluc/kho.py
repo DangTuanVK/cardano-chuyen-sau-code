@@ -29,7 +29,7 @@ ROOTS.update(KHAC)
 # ngôn ngữ của khối minted -> các kho được dò, theo thứ tự ưu tiên
 LANG_REPOS = {
     "haskell": ("cons", "ledger", "lmary", "lprot", "node", "net", "plutus", "base", "cli", "api"),
-    "rust": ("stdlib",),      # Aiken in bằng bộ tô màu của Rust
+    "rust": ("stdlib", "sach"),      # Aiken in bằng bộ tô màu của Rust
     "python": ("sach",),
 }
 DAU = {"python": "#", "haskell": "--", "rust": "//"}  # dấu mở chú thích dòng

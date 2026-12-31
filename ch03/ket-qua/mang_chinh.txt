@@ -1,0 +1,7 @@
+khối 14398064 14398093 | 30/12/2026 23:14:17 đến 30/12/2026 23:27:43 UTC | giao dịch: 246
+đầu ra: 526 | dạng mã hóa: {'ánh xạ': 150, 'mảng': 376}
+datum: {'trực tiếp': 85, 'không': 436, 'băm': 5} | đầu ra có kịch bản tham chiếu: 0
+giao dịch: {'có thế chấp': 65, 'có trường đúc': 4, 'có đúc': 1, 'có đầu vào tham chiếu': 48, 'có đốt': 3}
+đầu ra có token: 206 (39.2%) | số loại token: trung vị 1 , lớn nhất 30 | đúng một loại: 142
+kích thước đầu ra (byte): trung vị 69 , lớn nhất 976
+ADA trong đầu ra trừ min-UTXO: âm 0 | đúng bằng 0: 34 | dưới 1 ADA: 116

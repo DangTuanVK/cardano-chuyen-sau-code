@@ -5,3 +5,4 @@ __pycache__/
 build/
 ch02/bip39-english.txt
 ch02/du-lieu/giao_dich.json
+ch03/du-lieu/

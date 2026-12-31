@@ -2,7 +2,7 @@
 
 Mã nguồn đi kèm sách **Cardano chuyên sâu -- Từ mô hình EUTXO đến Ouroboros Praos và quản
 trị trên chuỗi: giao thức, mã nguồn và thực nghiệm** (TS. Đặng Minh Tuấn). Sách đang được
-viết; hiện kho có mã của Chương 1 và Chương 2. Số liệu in trong sách do các chương trình ở đây sinh ra,
+viết; hiện kho có mã của Chương 1 đến Chương 3. Số liệu in trong sách do các chương trình ở đây sinh ra,
 đầu ra gốc lưu ở `chNN/ket-qua/`. Trong sách, đường dẫn bắt đầu bằng `code/` tính từ thư
 mục gốc của kho này.
 
@@ -27,6 +27,12 @@ ch02/giao_dich.py   đọc từng byte của một giao dịch, tính mã giao d
 ch02/mang_chinh.py  mã và chữ ký của 100 giao dịch mạng chính (đọc qua Koios)
 ch02/lay_khoi.py, khoi.py   kiểm chứng chỉ vận hành, KES, VRF, thân khối
 ch02/lan_theo.sh, ngan_xep.py   ngăn xếp Haskell của nút khi tính VRF (gdb)
+ch03/gia_tri.py     đại số giá trị đa tài sản, dạng nén, min-UTXO, vân tay CIP-0014
+ch03/tai_san.py     đúc, chuyển, đốt tài sản; tám giao dịch cố ý sai (mạng cục bộ)
+ch03/bo-dem/, bo_dem.py   bộ đếm Aiken: datum, token trạng thái, kịch bản tham chiếu
+ch03/lan_theo.py, vet.py  ngăn xếp Haskell của nút ở quy tắc UTXO (gdb)
+ch03/mang_chinh.py  đầu ra và tài sản trong 30 khối mạng chính (đọc qua Koios)
+thuvien/mang.py     mở, dùng và đóng mạng cục bộ từ Python
 thuvien/            Ed25519 và ECVRF, KES, CBOR, Bech32 bằng Python thuần
 mang/mang.sh        mạng cục bộ một nút ở kỷ nguyên Conway, giao thức 11
 phuluc/             công cụ kiểm mã trích của sách và tra cứu mã Haskell
@@ -51,6 +57,9 @@ danh sách từ BIP-39, lệnh tải ghi ở đầu tệp.
 KES=100 bash mang/mang.sh chay /tmp/mang-ch02 &
 python3 ch02/lay_khoi.py /tmp/mang-ch02 && python3 ch02/khoi.py
 ```
+
+Các chương trình mạng của `ch03/` tự mở và đóng mạng; tham số là thư mục chưa tồn tại, có đường dẫn ngắn.
+`bo_dem.py` cần `aiken` 1.1.24 và chạy `aiken build` trong `ch03/bo-dem/` trước.
 
 Các script trong `phuluc/` chạy từ thư mục gốc của sách, với các kho mã tải về theo
 `VERSIONS.md`; `tra_haskell.py` cần gói `tree-sitter` và `tree-sitter-haskell`.
