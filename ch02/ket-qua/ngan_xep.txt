@@ -1,0 +1,19 @@
+== crypto_vrf_ietfdraft03_prove
+   72 cardano-crypto-praos-2.2.4.0_Cardano.Crypto.VRF.Praos_$wprove
+   80 cardano-crypto-praos-2.2.4.0_Cardano.Crypto.VRF.Praos_$w$cevalVRF
+   96 cardano-crypto-praos-2.2.4.0_Cardano.Crypto.VRF.Praos_$fVRFAlgorithmPraosVRF_$cevalVRF
+  168 cardano-crypto-class-2.6.0.1_Cardano.Crypto.Hash.Blake2b_$fHashAlgorithmBlake2b_256_$cdigest
+  200 cardano-protocol-0.2.0.3_Cardano.Protocol.Praos.VRF_$wvrfLeaderValue
+  256 non-integral-1.0.0.0_Cardano.Ledger.NonIntegral_taylorExpCmp
+  368 cardano-protocol-0.2.0.3_Cardano.Protocol.TPraos.BlockHeader_$wcheckLeaderNatValue
+  376 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$ccheckIsLeader
+  400 strict-sop-core-0.1.4.0_Data.SOP.Strict.NS_ap_NS
+  456 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.HardFork.Combinator.Protocol_$w$ccheckIsLeader
+== crypto_vrf_ietfdraft03_verify
+   88 cardano-crypto-praos-2.2.4.0_Cardano.Crypto.VRF.Praos_$wverify
+   96 cardano-crypto-praos-2.2.4.0_Cardano.Crypto.VRF.Praos_$fVRFAlgorithmPraosVRF_$cverifyVRF
+  104 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_doValidateVRFSignature
+  160 ouroboros-consensus-5.5.0.0-protocol_Ouroboros.Consensus.Protocol.Praos_$w$cupdateChainDepState
+  328 sop-extras-0.4.2.0_Data.SOP.Telescope_$fHApkListTelescope_go
+  576 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Extended_applyHelper
+  632 ouroboros-consensus-5.5.0.0_Ouroboros.Consensus.Ledger.Abstract_tickThenApplyLedgerResult

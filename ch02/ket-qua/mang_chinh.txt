@@ -1,0 +1,6 @@
+khối 14398074 14398093 | số giao dịch: 100
+H(byte gốc của thân) khớp mã giao dịch: 100
+mã hóa lại bằng cbor.ma cho mã khác: 0
+tập đầu vào có thẻ 258: 70
+chữ ký khóa:  129 đúng / 129
+kiểu địa chỉ của đầu ra: {0: 131, 1: 6, 3: 3, 6: 39, 7: 14, 'Byron': 9} tổng 202

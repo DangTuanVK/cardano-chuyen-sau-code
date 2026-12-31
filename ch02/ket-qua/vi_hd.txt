@@ -1,0 +1,19 @@
+câu ghi nhớ: eight country switch draw meat scout mystery blade tip drift useless good keep usage title
+entropy: 46e62370a138a182a498b8e2885bc032379ddf38 (160 bit, 15 từ)
+khóa gốc khớp CIP-0003 (không mật khẩu): True
+khóa gốc khớp CIP-0003 (mật khẩu foo)  : True
+m/1852'/1815'/0'       A = 7f376415131590bf8cc88e8466fd24a6f95eebd6c2271d89cb51a81402618c9b
+m/1852'/1815'/0'/0/0   A = cc9809944150c00f3913cd2b103e9b42fe6243fc36a76f9eb800692e2bda3f2e
+m/1852'/1815'/0'/2/0   A = 6162765320c93ad3c82cc28b9578be31a791f03a37dcae056343cc25bbcb3b31
+nhánh công khai cho cùng khóa .../0/0: True
+chữ ký bằng khóa con kiểm được bằng Ed25519 thường: True
+địa chỉ 0: addr1qyv7qlaucathxkwkc503ujw0rv9lfj2rkj96feyst2rs9ey4tr5knj4fu4adelzqhxg8adu5xca4jra0gtllfrpcawyqzajfkn
+địa chỉ 1: addr1qy245684mdhpwzs0p37jz8pymn5g9v37rqjy78c59f06xau4tr5knj4fu4adelzqhxg8adu5xca4jra0gtllfrpcawyqdqef6t
+địa chỉ 2: addr1qyfl5ls0gy5p2hzanxtfu5nqt2ga426rw083as7ddvgqrwu4tr5knj4fu4adelzqhxg8adu5xca4jra0gtllfrpcawyq3gs4ck
+địa chỉ phần thưởng: stake1ux2436tfe25727kul3qtnyr7k72rvw6ep7h59ll53suwhzq05v5j9
+cardano-cli, khóa chi trả: tiền tố addr_xsk, 128 byte, khớp True
+cardano-cli, khóa ủy quyền: tiền tố stake_xsk, 128 byte, khớp True
+cardano-cli, khóa DRep: tiền tố drep_xsk, 128 byte, khớp True
+cardano-cli, khóa ủy ban, khóa lạnh: tiền tố cc_cold_xsk, 128 byte, khớp True
+cardano-cli, khóa ủy ban, khóa nóng: tiền tố cc_hot_xsk, 128 byte, khớp True
+từ khóa con riêng chỉ số 0 và (A, c) của cha tính lại được kL của cha: True

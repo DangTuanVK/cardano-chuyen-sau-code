@@ -1,0 +1,23 @@
+mạng cục bộ: epoch 1, nonce 1a95a3a0e9a1742c..., 100 slot mỗi chu kỳ KES, tối đa 60 chu kỳ
+
+khối   slot   t  OCert  KES    VRF    thân   H(L||beta)/2^256
+  21    525   5  True   True   True   True   0.011479
+  23    604   6  True   True   True   True   0.045131
+  27    711   7  True   True   True   True   0.012256
+  32    807   8  True   True   True   True   0.016094
+  38    909   9  True   True   True   True   0.030610
+ngưỡng của bể nắm toàn bộ stake: f = 0.05
+
+khối 38: 857 byte cả vỏ kỷ nguyên; đầu khối 850 byte, phần được ký 398 byte, thân 4 byte
+giao thức [11, 6] | mã khối H(đầu khối) = 3e9582fa5da218f63e075cd1306dd912f9a414c58e2ac17261a908281cbd60d5
+  khóa lạnh        32 byte  0ab306fd695f4285...
+  khóa VRF         32 byte  c3fea7b67e2a64f7...
+  đầu ra VRF       64 byte  33836f1eed8572bc...
+  chứng minh VRF   80 byte  6f23d516cb115b37...
+  khóa nóng KES    32 byte  736ca2878b189d4f...
+  chữ ký KES      448 byte  f20b618f7ea29ae1...
+
+đổi một dữ kiện của khối này:
+  kiểm KES ở chu kỳ t + 1: False
+  sửa một bit của phần được ký: False
+  VRF với slot + 1: None

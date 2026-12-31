@@ -3,3 +3,5 @@ __pycache__/
 *.log
 .DS_Store
 build/
+ch02/bip39-english.txt
+ch02/du-lieu/giao_dich.json

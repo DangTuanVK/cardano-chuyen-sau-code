@@ -1,0 +1,24 @@
+d = 2, hạt 000102...1f, khóa kiểm tra a8d2054c
+chu kỳ 0: lá 213d96c5  r1 tầng 1 75940512  r1 tầng 2 302abf71  | vk lá bd7c6e24 a1d71a2c | vk nhánh da7c11e2 baa94996
+   chữ ký 192 byte; kiểm ở chu kỳ 0..3: [True, False, False, False]
+chu kỳ 1: lá 75940512  r1 tầng 1 (đã xóa)  r1 tầng 2 302abf71  | vk lá bd7c6e24 a1d71a2c | vk nhánh da7c11e2 baa94996
+   chữ ký 192 byte; kiểm ở chu kỳ 0..3: [False, True, False, False]
+chu kỳ 2: lá e84768f5  r1 tầng 1 69800b2f  r1 tầng 2 (đã xóa)  | vk lá 0a031802 71074ade | vk nhánh da7c11e2 baa94996
+   chữ ký 192 byte; kiểm ở chu kỳ 0..3: [False, False, True, False]
+chu kỳ 3: lá 69800b2f  r1 tầng 1 (đã xóa)  r1 tầng 2 (đã xóa)  | vk lá 0a031802 71074ade | vk nhánh da7c11e2 baa94996
+   chữ ký 192 byte; kiểm ở chu kỳ 0..3: [False, False, False, True]
+cập nhật sau chu kỳ 3: None
+hạt của lá 0, 1 còn trong khóa ở chu kỳ 2? False False
+
+kích thước theo d: số chu kỳ, khóa bí mật, khóa kiểm tra, chữ ký (byte)
+  d = 0:    1    32   32    64
+  d = 1:    2   128   32   128
+  d = 2:    4   224   32   192
+  d = 3:    8   320   32   256
+  d = 4:   16   416   32   320
+  d = 5:   32   512   32   384
+  d = 6:   64   608   32   448
+  d = 7:  128   704   32   512
+d = 6 đo được: 608 32 448
+khóa do cardano-cli sinh: 608 byte; khớp cấu trúc cây ở cả 6 tầng: True
+tiến hóa khóa đó qua 64 chu kỳ, chữ ký đúng ở t = 0, 1, 31, 32, 63: 5 / 5; sau chu kỳ 63: None

@@ -2,12 +2,13 @@
 
 Mã nguồn đi kèm sách **Cardano chuyên sâu -- Từ mô hình EUTXO đến Ouroboros Praos và quản
 trị trên chuỗi: giao thức, mã nguồn và thực nghiệm** (TS. Đặng Minh Tuấn). Sách đang được
-viết; hiện kho có mã của Chương 1. Số liệu in trong sách do các chương trình ở đây sinh ra,
+viết; hiện kho có mã của Chương 1 và Chương 2. Số liệu in trong sách do các chương trình ở đây sinh ra,
 đầu ra gốc lưu ở `chNN/ket-qua/`. Trong sách, đường dẫn bắt đầu bằng `code/` tính từ thư
 mục gốc của kho này.
 
 > **Cảnh báo.** Script `mang/mang.sh` sinh khóa cho mạng thử cục bộ; không dùng các khóa đó
-> trên mạng công khai.
+> trên mạng công khai. Các mô-đun mật mã trong `thuvien/` phục vụ minh họa, không chạy trong thời
+> gian hằng; không dùng với khóa giữ tiền thật.
 
 ## Cấu trúc
 
@@ -17,6 +18,16 @@ ch01/tham_so.py     tham số giao thức và đề xuất hard fork (đọc qua
 ch01/thoi_gian.py   đổi slot sang epoch và giờ UTC, xác suất tạo khối
 ch01/phan_bo.py     phân bố khoảng cách khối so với phân bố hình học
 ch01/vong_doi.py    gửi một giao dịch trên mạng cục bộ, lần theo nhật ký của nút
+ch02/bam_ky.py      Blake2b, Ed25519, đối chiếu khóa của cardano-cli
+ch02/duong_cong_nho.py  nhóm điểm trên đường cong nhỏ p = 73, dùng trong các ví dụ tính tay
+ch02/tien_hoa_kes.py    tiến hóa khóa KES dạng tổng, 2 tầng và 6 tầng
+ch02/vi_hd.py       từ câu ghi nhớ tới khóa và địa chỉ (CIP-0003, CIP-1852)
+ch02/dia_chi.py     mã hóa, giải mã địa chỉ, vector của CIP-0019
+ch02/giao_dich.py   đọc từng byte của một giao dịch, tính mã giao dịch
+ch02/mang_chinh.py  mã và chữ ký của 100 giao dịch mạng chính (đọc qua Koios)
+ch02/lay_khoi.py, khoi.py   kiểm chứng chỉ vận hành, KES, VRF, thân khối
+ch02/lan_theo.sh, ngan_xep.py   ngăn xếp Haskell của nút khi tính VRF (gdb)
+thuvien/            Ed25519 và ECVRF, KES, CBOR, Bech32 bằng Python thuần
 mang/mang.sh        mạng cục bộ một nút ở kỷ nguyên Conway, giao thức 11
 phuluc/             công cụ kiểm mã trích của sách và tra cứu mã Haskell
 VERSIONS.md         phiên bản mã nguồn mà sách đối chiếu
@@ -24,12 +35,21 @@ VERSIONS.md         phiên bản mã nguồn mà sách đối chiếu
 
 ## Chạy
 
-Cần Python 3.7 trở lên. `vong_doi.py` và `mang.sh` cần thêm `cardano-node`, `cardano-cli` và
+Cần Python 3.8 trở lên. `vong_doi.py` và `mang.sh` cần thêm `cardano-node`, `cardano-cli` và
 `cardano-testnet` của bản phát hành cardano-node 11.2.4 trên `PATH`.
 
 ```bash
 cd ch01 && python3 thoi_gian.py && cd ..   # không cần mạng
 python3 ch01/vong_doi.py /tmp/mang-ch01    # tham số là thư mục chưa tồn tại
+```
+
+Mạng cho `lay_khoi.py` và `lan_theo.sh` (cần `gdb` có Python) mở bằng `mang/mang.sh`; `vi_hd.py` cần
+danh sách từ BIP-39, lệnh tải ghi ở đầu tệp.
+`mang_chinh.py` tự tải các giao dịch của đúng những khối trong sách ở lần chạy đầu.
+
+```bash
+KES=100 bash mang/mang.sh chay /tmp/mang-ch02 &
+python3 ch02/lay_khoi.py /tmp/mang-ch02 && python3 ch02/khoi.py
 ```
 
 Các script trong `phuluc/` chạy từ thư mục gốc của sách, với các kho mã tải về theo

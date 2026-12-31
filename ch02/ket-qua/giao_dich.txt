@@ -1,0 +1,37 @@
+giao dịch: 203 byte
+84a400d9010281825820abababababababababababababababababababababababababababababababab01018182581d619493315cd92eb5d8c4304e67b7e16ae36d61d34502694657811a2c8e1a001e8480021a00029810031a000f4240a100d9010281825820cc9809944150c00f3913cd2b103e9b42fe6243fc36a76f9eb800692e2bda3f2e5840fded5d2d8dcb9f8e55eb43945943bed039f48d95f613729659e0246f0e3af8cb44b7aed8c7bbd86eb0862423e5a9e5c4d240dfb050deda96b41656ef14b5a90ef5f6
+   0  84           mảng: 4 phần tử
+   1    a4         ánh xạ: 4 cặp
+   2      00       khóa, số không âm: 0
+   3      d90102   thẻ: 258
+   6        81     mảng: 1 phần tử
+   7          82   mảng: 2 phần tử
+   8            5820 chuỗi byte: 32 byte abababababab...
+  42            01 số không âm: 1
+  43      01       khóa, số không âm: 1
+  44      81       mảng: 1 phần tử
+  45        82     mảng: 2 phần tử
+  46          581d chuỗi byte: 29 byte 619493315cd9...
+  77          1a001e8480 số không âm: 2000000
+  82      02       khóa, số không âm: 2
+  83      1a00029810 số không âm: 170000
+  88      03       khóa, số không âm: 3
+  89      1a000f4240 số không âm: 1000000
+  94    a1         ánh xạ: 1 cặp
+  95      00       khóa, số không âm: 0
+  96      d90102   thẻ: 258
+  99        81     mảng: 1 phần tử
+ 100          82   mảng: 2 phần tử
+ 101            5820 chuỗi byte: 32 byte cc9809944150...
+ 135            5840 chuỗi byte: 64 byte fded5d2d8dcb...
+ 201    f5         đơn: True
+ 202    f6         đơn: None
+thân giao dịch: 93 byte, từ 1 tới 93
+H(thân) = 1d6ae8dfbb01126e79d9d8292abd1bf4cca31caf1a0468a1919ff7722a9f6073
+khớp transaction txid: True
+chữ ký trên H(thân): True | chữ ký trên thân: False
+đầu ra: địa chỉ kiểu 6 | lovelace 2000000
+
+cách mã hóa thứ hai: 94 byte; cùng giá trị: True
+H = ebfadcae7cdc57cbaf6d53fa58e4d4cb8c22371348f6ae7b7854bfbd82b2ab50
+chữ ký cũ còn đúng: False
