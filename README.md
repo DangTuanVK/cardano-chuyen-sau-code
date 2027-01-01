@@ -98,6 +98,7 @@ ch08/tre.py         khối bị loại khi liên kết có trễ (bốn mạng c
 ch08/tre_mo_hinh.py mô phỏng ba pool với độ trễ trọn slot, để so với tre.py
 ch08/doi_chung.py   cắt mạng, so (k, N) = (5, 3), (5, 7), (40, 7); hai_k: genesis Byron và Shelley ghi k khác nhau
 ch08/chi_hai_lan.py chi hai lần trên mạng bị cắt, người bán chờ 3 và 6 xác nhận (mạng cục bộ)
+ch08/gui_lai.py     lặp thí nghiệm trên ở nhiều mạng, xem giao dịch gửi lại có ở lại trên chuỗi không (mạng cục bộ)
 ch08/chia_cat.py    bản thử đầu: hai lần cắt trên cùng một mạng với k = 5 (sách dùng doi_chung.py)
 ch08/lan_theo.py    ngăn xếp Haskell của phép bốc thăm (gdb)
 ch08/mang_chinh.py  phân bố cổ phần và số khối mỗi epoch của mạng chính (đọc qua Koios)
@@ -228,17 +229,17 @@ Với `ch07/`, chạy `bien_the.py` và `them.py` (cần `aiken`) trước `chun
 `ch05/hop_chuan.py` cần kho `plutus` tải về theo `VERSIONS.md`, đường dẫn đặt ở biến `KHO_PLUTUS`; `ch05/chi_phi.py` cần `aiken`.
 
 Trong `ch08/`, `nguong.py` đọc `du-lieu/mang_chinh.json` do `mang_chinh.py` tải; `lan_theo.py` cần `gdb` có Python.
-Trong `ch09/`, `nghien_lan2.txt`, `nhip_lan2.txt` và `chung_chi_lan2.txt` là kết quả lần chạy lại của `nghien.py`, `nhip.py` và `chung_chi.py` (tệp cuối có thêm phần trích nhật ký các lần ngắt, nối và đổi nhánh); với `nhip.py`, nếu số khối có header ở nút nhận nhỏ hơn nhiều so với số khối đã tạo thì hai nút đã tách nhau lúc khởi động (nhật ký có `NoMoreIntersection`), cần chạy lại; `kiem_dau.py` đọc dữ liệu và thư mục mạng do `boc_tham.py` để lại; `lan_theo.py` cần `gdb` có Python.
+Trong `ch09/`, `nghien_lan2.txt`, `nhip_lan2.txt` và `chung_chi_lan2.txt` là kết quả lần chạy lại của `nghien.py`, `nhip.py` và `chung_chi.py` (tệp cuối có thêm phần trích nhật ký các lần ngắt, nối và đổi nhánh); với `nhip.py`, nếu số khối có header ở nút nhận nhỏ hơn nhiều so với số khối đã tạo thì hai nút đã tách nhau lúc khởi động (nhật ký có `NoMoreIntersection`), cần chạy lại; `nonce.py` mở mạng khác (thư mục thêm đuôi -1, -2...) khi chuỗi ngừng; `kiem_dau.py` đọc dữ liệu và thư mục mạng do `boc_tham.py` để lại; `lan_theo.py` cần `gdb` có Python.
 Trong `ch10/`, tham số của `anh_chup.py`, `chan_troi.py`, `doc_dai.py` và `giet.py` là tiền tố thư mục; `tat_dinh.py` cần thêm `db-synthesizer`; `dinh_dang.py` và `hieu.py` cần `db-analyser`; `lan_theo.py` cần `gdb` có Python.
 Trong `ch11/`, `sai.py` nhận thêm tham số `lau`, `ngang_hang.py` nhận thêm tham số `xacdinh`; `mang_chinh.py`, `lan_mang.py` và `bai_toan.py` không cần nút.
 Trong `ch12/`, `chung.py` đặt tham số giao thức của mạng thử qua biến `THAMSO`; `lan_theo.py` cần `gdb` có Python; `can_bang.py`, `mang_chinh.py`, `dao_dong.py`, `tach_pool.py` và `bai_toan.py` không cần nút; `xep_hang.py` không có tham số chỉ chạy phần tính tay; tham số của `don.py` là tiền tố của hai thư mục mạng; `xep_hang_tach.txt` là kết quả hai lần chạy khác của `xep_hang.py`, khi các nút tách chuỗi sớm.
 Trong `ch13/`, `chung.py` đặt genesis Conway của mạng thử qua biến `CONWAY`; `hang_rao.py` dùng `hang-rao/plutus.json` đã có sẵn; `lan_theo.py` cần `gdb` có Python; `mang_chinh.py`, `chuoi_goc.py` và `bai_toan.py` không cần nút.
 Trong `ch14/`, `chung.py` chọn kỷ nguyên của mạng thử qua biến `DIJKSTRA`; `lan_theo.py` cần `gdb` có Python; `peras.py`, `leios.py`, `mithril.py` và `hydra.py` không cần nút; `leios.py` đọc `ch08/du-lieu/mang_chinh.json`.
 
-Chạy lại toàn bộ ví dụ (khoảng 10 phút với 7 chương song song trên máy 96 lõi), hoặc một phần:
+Chạy lại toàn bộ ví dụ (khoảng 14 phút với 14 chương song song trên máy 96 lõi), hoặc một phần:
 
 ```bash
-SONG=7 python3 phuluc/chay_lai.py /tmp/cl1        # mọi nhóm: tinh, koios, mang, gdb
+SONG=14 python3 phuluc/chay_lai.py /tmp/cl1        # mọi nhóm: tinh, koios, mang, gdb
 python3 phuluc/chay_lai.py /tmp/cl2 tinh ch02     # chọn nhóm và chương
 ```
 

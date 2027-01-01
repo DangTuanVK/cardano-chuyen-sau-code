@@ -29,7 +29,10 @@ with Mang(sys.argv[1], epoch=2000) as m:
     def co(i, tx): return 'có' if cli(i, 'query', 'utxo', '--tx-in', tx + '#0', '--output-json') else 'không'
     def dinh(i): return cli(i, 'query', 'tip')['block']
     def cho_vao(i, tx):
-        while co(i, tx) == 'không': time.sleep(.1)
+        t = time.time()
+        while co(i, tx) == 'không':
+            if time.time() - t > 60: raise Loi('giao dịch không vào khối')     # khối chứa giao dịch đã thua khối khác cùng độ cao
+            time.sleep(.1)
         return dinh(i)
     def dung(ten, vao, *ra):
         r = [x for a, v in ra for x in ('--tx-out', f'{a}+{v}')]; m.tx('build-raw', '--tx-in', vao, *r, '--fee', 200000, '--out-file', f'{m.d}/{ten}')
@@ -48,6 +51,7 @@ with Mang(sys.argv[1], epoch=2000) as m:
     while True:
         c.doc(); a, _, b = c.dinh_cuoi(); x, y, g = c.tach(a, b)
         if dinh(3) - ba >= xn and x > y: break
+        if time.time() - t0 > 90: raise Loi('nhánh của nút 1 và 2 không dài hơn')
         time.sleep(.05)
     ghi(f'  sau {time.time()-t0:.1f} giây: tách sau khối {g}, nhánh nút 1 và 2 dài {x}, nhánh nút 3 dài {y}; có ít nhất {xn} khối nối sau khối chứa A')
     ghi(f'  trước khi nối lại, trong UTXO của nút 3: A {co(3, A[1])}, B {co(3, B[1])}, C {co(3, C[1])}; của nút 1: A {co(1, A[1])}, B {co(1, B[1])}, C {co(1, C[1])}')

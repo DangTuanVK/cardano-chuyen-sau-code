@@ -7,7 +7,7 @@ Nhóm: tinh (chỉ cần Python, vài chương trình cần cardano-cli hoặc a
 Tệp chay_lai.txt chỉ được ghi khi chạy đủ bốn nhóm của mọi chương. Đặt GHI_LENH=1 để ghi thêm mọi lệnh cardano-cli mà các chương trình đã chạy vào phuluc/ket-qua/lenh.txt (dùng cho Phụ lục F).
 Các chương chạy song song (biến SONG, mặc định 5), chương trình trong một chương chạy lần lượt.
 Cột cuối: 'trùng' = giống từng byte; 'trùng dạng' = giống sau khi che số và mã băm; còn lại là số dòng khác dạng."""
-import difflib, glob, os, re, shutil, subprocess, sys, time
+import difflib, glob, os, re, shutil, ssl, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # chương -> [(nhóm, tệp, tham số)]; @ là thư mục mạng riêng của chương trình, @x là thư mục của chương trình trước đó, tham số khác giữ nguyên
@@ -19,7 +19,7 @@ DS = {
  'ch05': 'tinh vi_du|tinh hop_chuan|tinh chi_phi|tinh bo_sung|koios mo_hinh|koios mang_chinh|koios moi_truong|mang nut @|mang nut_them @|gdb lan_theo @',
  'ch06': 'mang the_chap @|mang loi_pha_1 @|mang ngu_canh @|mang tu_xa @|gdb dem_chay @|gdb lan_theo @|koios mang_chinh|tinh bai_toan|mang muc_dich @|mang phien_ban @|mang tham_chieu @|mang khoi @',
  'ch07': 'tinh bien_the|tinh kiem_thu|tinh rut_gon|mang vong_doi @|mang may @|mang tan_cong @|mang datum_hong @|mang gom_chi_phi @|tinh them|mang chung_nhan @|mang gom_tach @|mang vet @|gdb lan_theo|koios mang_chinh|tinh bai_toan',
- 'ch08': 'koios mang_chinh|tinh nguong|tinh xau|tinh chot|tinh mo_phong|tinh rao_can|tinh toi_uu|tinh tre_mo_hinh|mang ba_pool @|mang tre @|mang chia_cat @|mang doi_chung @|mang doi_chung @ 3 hai_k|mang chi_hai_lan @|gdb lan_theo @|tinh bai_toan',
+ 'ch08': 'koios mang_chinh|tinh nguong|tinh xau|tinh chot|tinh mo_phong|tinh rao_can|tinh toi_uu|tinh tre_mo_hinh|mang ba_pool @|mang tre @|mang chia_cat @|mang doi_chung @|mang doi_chung @ 3 hai_k|mang chi_hai_lan @|gdb lan_theo @|tinh bai_toan|mang gui_lai @',
  'ch09': 'mang nonce @|mang boc_tham @|mang kiem_dau @boc_tham|mang chung_chi @|tinh so_chuoi|mang hoa @|tinh chon_chuoi|gdb lan_theo @|koios mang_chinh|tinh bai_toan|tinh bai_toan_nonce|mang nghien @|mang nhip @',
  'ch10': 'mang dinh_dang @|mang chuyen_kho @|mang phuc_hoi @|mang anh_chup @|mang hieu @|mang ky_nguyen @|mang chan_troi @|gdb lan_theo @|koios moc_mainnet|tinh bai_toan|tinh cay|mang doc_dai @|mang giet @|mang tat_dinh @|mang sau_ky_nguyen @',
  'ch11': 'mang chuoi @|mang tre_khoi @|mang sai @|mang giao_dich @|mang ngang_hang @|mang lan_theo @|koios mang_chinh|tinh bai_toan|mang lui @|mang chon_tai @|mang hai_chieu @|tinh lan_mang',
@@ -54,6 +54,9 @@ def chuong(c, nhom, T):
 
 def main():
     if len(sys.argv) < 2 or os.path.exists(sys.argv[1]): sys.exit(__doc__)
+    if not ssl.create_default_context().cert_store_stats()['x509_ca'] and 'SSL_CERT_FILE' not in os.environ:   # Python không thấy kho chứng chỉ của hệ thống
+        for f in ('/etc/pki/tls/cert.pem', '/etc/ssl/certs/ca-certificates.crt', '/etc/ssl/cert.pem'):
+            if os.path.exists(f): os.environ['SSL_CERT_FILE'] = f; break
     T0 = time.time(); T = os.path.abspath(sys.argv[1]); chon = sys.argv[2:]; nhom = [x for x in chon if x in NHOM] or NHOM; cs = [x for x in chon if x in DS] or list(DS)
     os.makedirs(T); shutil.copytree(G, T + '/code', ignore=shutil.ignore_patterns('.git', '__pycache__')); os.environ.setdefault('KHO_PLUTUS', G + '/../code-cardano/plutus')
     if os.path.isdir(G + '/../code-cardano'): os.symlink(os.path.realpath(G + '/../code-cardano'), T + '/code-cardano')

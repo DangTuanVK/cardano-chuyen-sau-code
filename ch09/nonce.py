@@ -34,15 +34,31 @@ def lay(m):
         a = m.cli('query', 'tip', js=True); p = m.cli('conway', 'query', 'protocol-state', js=True)
         if m.cli('query', 'tip', js=True)['hash'] == a['hash']: return a, p
 
+def chay(d, n):
+    """Mở mạng, lấy mẫu tới epoch n -> (mẫu, chuỗi, nonce gốc); None nếu chuỗi ngừng.
+    Quá 3k/f slot không có khối thì nút không dự báo được phân bố cổ phần (NoLedgerView) và mạng không tự chạy tiếp được."""
+    mau, moi = [], time.time()
+    try:
+        with Mang(d, epoch=E) as m:
+            while True:
+                a, p = lay(m)
+                if not mau or a['hash'] != mau[-1][0]['hash']: moi = time.time()
+                mau.append((a, p))
+                if a['epoch'] >= n and a['slotInEpoch'] > 100: break
+                if time.time() - moi > W3 * .1 + 3: return None
+                time.sleep(1.5)
+            return mau, chuoi(doc_kho(m.d), bytes.fromhex(a['hash'])), H(open(m.d + '/shelley-genesis.json', 'rb').read())
+    except Loi: return None
+
 if __name__ == '__main__':
     os.environ.update(NUT='2', HESO='0.2', K='3', KES='100')
-    n = int(sys.argv[2]) if len(sys.argv) > 2 else 5; mau = []
-    with Mang(sys.argv[1], epoch=E) as m:
-        while True:
-            a, p = lay(m); mau.append((a, p))
-            if a['epoch'] >= n and a['slotInEpoch'] > 100: break
-            time.sleep(1.5)
-        kho = doc_kho(m.d); goc = H(open(m.d + '/shelley-genesis.json', 'rb').read()); c = chuoi(kho, bytes.fromhex(a['hash']))
+    n = int(sys.argv[2]) if len(sys.argv) > 2 else 4
+    for lan in range(6):                                                       # chuỗi ngừng thì mở mạng khác, thư mục thêm đuôi -1, -2...
+        kq = chay(sys.argv[1] + (f'-{lan}' if lan else ''), n)
+        if kq: break
+        print('chuỗi ngừng, mở mạng khác', flush=True)
+    else: sys.exit('sáu mạng đều ngừng')
+    mau, c, goc = kq
     json.dump([(a, p) for a, p in mau], open(G + '/du-lieu/mau.json', 'w'))
     ghi(f'mạng: k = {K}, f = {F}, epoch {E} slot; 3k/f = {W3}, 4k/f = {W4}; chuỗi {len(c)} khối, tới slot {c[-1].slot}')
     ghi('nonce gốc = Blake2b-256 của tệp genesis Shelley:', h8(goc))

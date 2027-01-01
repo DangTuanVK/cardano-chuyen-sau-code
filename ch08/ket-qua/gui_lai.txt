@@ -1,0 +1,21 @@
+40 mạng, 36 mạng chạy hết; C có trên chuỗi của nút 1: 33, không có sau 10 giây: 3
+thời gian tới khi C có trên chuỗi: từ 0.1 tới 5.2 giây, trung vị 0.8 giây
+nút 2 hoặc 3 nhận C vào vùng chờ sau lần gửi lại: 0/36 mạng
+không tới bước gửi lại C: 4 mạng, mang.Loi: giao dịch không vào khối
+mạng 2, nút 1, tính từ lúc nhận C:
+      0 ms  AddedTx
+    486 ms  ForgedBlock khối 13
+    488 ms  AddedToCurrentChain khối 13
+    488 ms  RemoveTxs
+    491 ms  SwitchedToAFork khối 13
+mạng 13, nút 1, tính từ lúc nhận C:
+      0 ms  AddedTx
+   1261 ms  ForgedBlock khối 16
+   1263 ms  AddedToCurrentChain khối 16
+   1263 ms  RemoveTxs
+   1265 ms  SwitchedToAFork khối 16
+mạng 17, nút 1, tính từ lúc nhận C:
+      0 ms  AddedTx
+    160 ms  ForgedBlock khối 42
+    162 ms  RemoveTxs
+    164 ms  SwitchedToAFork khối 42

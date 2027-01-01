@@ -1,34 +1,30 @@
-mạng: k = 3, f = 0.2, epoch 300 slot; 3k/f = 45, 4k/f = 60; chuỗi 282 khối, tới slot 1302
-nonce gốc = Blake2b-256 của tệp genesis Shelley: b3788f3d
+mạng: k = 3, f = 0.2, epoch 300 slot; 3k/f = 45, 4k/f = 60; chuỗi 259 khối, tới slot 1313
+nonce gốc = Blake2b-256 của tệp genesis Shelley: 2481f0e5
 
 Mẫu protocol-state lấy khi nút chạy: 85
-  mã nguồn: cửa sổ 4k/f, khối áp chót: 85 mẫu; khớp evolvingNonce 85, candidateNonce 85, epochNonce 85, labNonce 85, lastEpochBlockNonce 85
-  cửa sổ 3k/f: 85 mẫu; khớp evolvingNonce 85, candidateNonce 73, epochNonce 40, labNonce 85, lastEpochBlockNonce 85
-  khối cuối của epoch: 85 mẫu; khớp evolvingNonce 85, candidateNonce 85, epochNonce 39, labNonce 0, lastEpochBlockNonce 20
+  mã nguồn: cửa sổ 4k/f, khối áp chót: 84 mẫu; khớp evolvingNonce 84, candidateNonce 84, epochNonce 84, labNonce 84, lastEpochBlockNonce 84
+  cửa sổ 3k/f: 84 mẫu; khớp evolvingNonce 84, candidateNonce 68, epochNonce 17, labNonce 84, lastEpochBlockNonce 84
+  khối cuối của epoch: 84 mẫu; khớp evolvingNonce 84, candidateNonce 84, epochNonce 37, labNonce 0, lastEpochBlockNonce 17
 
 Diễn biến ở hai đầu cửa sổ và ở ranh giới epoch 1 -> 2:
 khối  slot  trong epoch  tiến hóa  ứng viên  epoch     lab       cuối epoch trước
- 110   524          224  ffa01194  ffa01194  fa0f919a  5bd50fb5  b9e14fa7
- 111   525          225  875c4a64  875c4a64  fa0f919a  973f8228  b9e14fa7
- 112   526          226  27144621  27144621  fa0f919a  f9281b94  b9e14fa7
- 113   535          235  c5ff9581  c5ff9581  fa0f919a  ec2cbfb8  b9e14fa7
- 114   541          241  1b95defa  c5ff9581  fa0f919a  311a7203  b9e14fa7  đóng băng
- 115   543          243  d89c7749  c5ff9581  fa0f919a  193b41f5  b9e14fa7  đóng băng
- 116   545          245  e74cf43b  c5ff9581  fa0f919a  e0c19999  b9e14fa7  đóng băng
- 117   547          247  94617104  c5ff9581  fa0f919a  749be0db  b9e14fa7  đóng băng
- 118   548          248  ecd88726  c5ff9581  fa0f919a  7eaa1d4c  b9e14fa7  đóng băng
- 119   553          253  080c13e6  c5ff9581  fa0f919a  d0513942  b9e14fa7  đóng băng
- 127   579          279  ab7942e4  c5ff9581  fa0f919a  6bb35a8f  b9e14fa7  đóng băng
- 128   587          287  4dd588dd  c5ff9581  fa0f919a  bacf57a6  b9e14fa7  đóng băng
- 129   599          299  f0dbad00  c5ff9581  fa0f919a  636c1a89  b9e14fa7  đóng băng
- 130   604            4  719eb656  719eb656  905e480a  fd2d6b55  636c1a89
- 131   606            6  e14bc5c0  e14bc5c0  905e480a  92625f2e  636c1a89
- 132   607            7  bea316a1  bea316a1  905e480a  51d7c0aa  636c1a89
+  90   517          217  ebfdad66  ebfdad66  4c05f381  3026b494  d4490fae
+  91   537          237  032428b7  032428b7  4c05f381  105e4f30  d4490fae
+  92   539          239  416db59e  416db59e  4c05f381  8f3fdabb  d4490fae
+  93   543          243  1492b725  416db59e  4c05f381  c30bb614  d4490fae  đóng băng
+  94   544          244  76454940  416db59e  4c05f381  edd79658  d4490fae  đóng băng
+  95   547          247  0c0ed4e2  416db59e  4c05f381  da3ae3fc  d4490fae  đóng băng
+ 105   588          288  49d2d012  416db59e  4c05f381  da107927  d4490fae  đóng băng
+ 106   589          289  cfe787c9  416db59e  4c05f381  080291ea  d4490fae  đóng băng
+ 107   593          293  106b524a  416db59e  4c05f381  1fd1ddfd  d4490fae  đóng băng
+ 108   608            8  67cc93e8  67cc93e8  8e27107d  64a95c4c  1fd1ddfd
+ 109   616           16  57356bf3  57356bf3  8e27107d  aa004ab6  1fd1ddfd
+ 110   618           18  7f5ba9d0  7f5ba9d0  8e27107d  0c81d8cb  1fd1ddfd
 
 Nonce của từng epoch = ứng viên ⭒ băm ghi ở ranh giới epoch trước đó:
-  epoch 1: fa0f919a ⭒ Neutral  = fa0f919a
-  epoch 2: c5ff9581 ⭒ b9e14fa7 = 905e480a; băm đó là mã của khối 70, khối cuối của epoch 0 là khối 71
-  epoch 3: 3a91065b ⭒ 636c1a89 = 9e56667a; băm đó là mã của khối 128, khối cuối của epoch 1 là khối 129
-  epoch 4: 5f30af6f ⭒ 88abe425 = 43b1c6d0; băm đó là mã của khối 199, khối cuối của epoch 2 là khối 200
+  epoch 1: 4c05f381 ⭒ Neutral  = 4c05f381
+  epoch 2: 416db59e ⭒ d4490fae = 8e27107d; băm đó là mã của khối 47, khối cuối của epoch 0 là khối 48
+  epoch 3: 82a9e1de ⭒ 1fd1ddfd = 6dc3b0d7; băm đó là mã của khối 106, khối cuối của epoch 1 là khối 107
+  epoch 4: cf153f1a ⭒ f074293d = 6bac3817; băm đó là mã của khối 167, khối cuối của epoch 2 là khối 168
 
 Bộ đếm chứng chỉ vận hành: nút trả [0, 0] | tính lại [0, 0] | khóa trùng: True
